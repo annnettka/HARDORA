@@ -23,7 +23,19 @@ export default async function setup() {
   }
   execFileSync('fc-cache', ['-f'])
   const fonts = execFileSync('fc-list', ['--format', '%{file}|%{family}\n'], { encoding: 'utf8' })
-  assert(fonts.split('\n').filter(Boolean).every(line => line.startsWith(resolve(folder, 'fonts') + '/')), 'Uncontrolled font directory')
+  const containerFonts = environment.containerFonts.map(font => {
+    const sha256 = createHash('sha256').update(readFileSync(font.path)).digest('hex')
+    if (font.sha256) assert.equal(sha256, font.sha256, 'Container font drift')
+    const copyright = readFileSync(font.copyright, 'utf8')
+    assert(/OFL-1.1|SIL Open Font License|SIL OPEN FONT LICENSE/.test(copyright), 'Container emoji OFL notice missing')
+    return { ...font, sha256 }
+  })
+  assert(fonts.split('\n').filter(Boolean).every(line => line.startsWith(resolve(folder, 'fonts') + '/') ||
+    containerFonts.some(font => line.startsWith(font.path + '|'))), 'Uncontrolled font directory')
+  const fontFiles = [...environment.fonts.filter(font => font.name.endsWith('.ttf')).map(font => resolve(folder, 'fonts', font.family, font.name)),
+    ...containerFonts.map(font => font.path)]
+  const glyphRanges = fontFiles.flatMap(file => execFileSync('fc-query', ['--format', '%{charset}', file], { encoding: 'utf8' }).trim().split(/\s+/)
+    .map(range => { const [first, last = first] = range.split('-'); return [parseInt(first, 16), parseInt(last, 16)] }))
   const match = execFileSync('fc-match', ['--format', '%{file}|%{family}', 'Segoe UI'], { encoding: 'utf8' })
   assert(match.includes('Noto Sans') && match.startsWith(resolve(folder, 'fonts') + '/'))
   const browser = await chromium.launch({ channel: 'chromium', args: ['--force-color-profile=srgb'] })
@@ -31,7 +43,7 @@ export default async function setup() {
   await browser.close()
   assert.equal(browserVersion, environment.browserVersion)
   mkdirSync(resolve(root, '.artifacts'), { recursive: true })
-  writeFileSync(resolve(root, '.artifacts/visual-environment.json'), JSON.stringify({ ...environment, browserVersion,
+  writeFileSync(resolve(root, '.artifacts/visual-environment.json'), JSON.stringify({ ...environment, containerFonts, glyphRanges, browserVersion,
     os: readFileSync('/etc/os-release', 'utf8'), fontMatch: match, discoveredFonts: fonts,
     viewport: '1440x960 desktop / 390x844 mobile', deviceScaleFactor: 1, colorProfile: 'sRGB',
     locale: 'uk-UA', timezone: 'Europe/Kyiv', reducedMotion: 'reduce', clock: '2026-01-02T12:00:00Z' }, null, 2))

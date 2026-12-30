@@ -40,7 +40,32 @@
       "bytes": 4382,
       "sourceSha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
       "normalization": "Upstream trailing whitespace removed; copyright and license wording unchanged."
+    },
+    {
+      "family": "notosanssymbols",
+      "name": "NotoSansSymbols[wght].ttf",
+      "revision": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+      "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosanssymbols/NotoSansSymbols%5Bwght%5D.ttf",
+      "sha256": "f7e7e04b4a24b6c78893d50cbfd2b2f6cae49617ab047bfef668d252adb128f7",
+      "bytes": 372684
+    },
+    {
+      "family": "notosanssymbols",
+      "name": "OFL.txt",
+      "revision": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+      "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosanssymbols/OFL.txt",
+      "sha256": "e87c2ed7ff174c637d55fa381939ebb96f43f0415ad94605a37589228f4cbf4f",
+      "bytes": 4382,
+      "sourceSha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
+      "normalization": "Upstream trailing whitespace removed; license wording/copyright unchanged."
     }
   ],
-  "browserVersion": "145.0.7632.6"
+  "browserVersion": "145.0.7632.6",
+  "containerFonts": [
+    {
+      "path": "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",
+      "copyright": "/usr/share/doc/fonts-noto-color-emoji/copyright",
+      "source": "Unmodified fonts-noto-color-emoji from the digest-pinned Ubuntu image; OFL-1.1"
+    }
+  ]
 }

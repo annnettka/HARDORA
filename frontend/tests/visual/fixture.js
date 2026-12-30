@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { test as base, expect } from '@playwright/test'
 
 export { expect }
@@ -86,6 +87,13 @@ export async function recordVisualReadiness(page, testInfo) {
     }).toBe(0)
   }
   const state = await page.evaluate(inspectRendering)
+  if (testInfo.config.metadata.canonicalVisual) {
+    const { glyphRanges } = JSON.parse(readFileSync(fileURLToPath(new URL('../../../.artifacts/visual-environment.json', import.meta.url)), 'utf8'))
+    const characters = [...new Set(await page.locator('body').innerText())].filter(character => !/[\p{Cc}\p{Cf}\uFE0E\uFE0F]/u.test(character))
+    state.missingGlyphs = characters.filter(character => !glyphRanges.some(([first, last]) => character.codePointAt(0) >= first && character.codePointAt(0) <= last))
+    assert.deepEqual(state.missingGlyphs, [], 'Canonical fonts lack visible UI glyphs.')
+    state.visibleGlyphsVerified = characters.length
+  }
   writeFileSync(testInfo.outputPath('capture-readiness.json'), JSON.stringify(state, null, 2))
   if (testInfo.config.metadata.canonicalVisual) {
     assert.equal(state.dpr, 1)
