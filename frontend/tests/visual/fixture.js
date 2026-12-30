@@ -22,6 +22,22 @@ export function inspectRendering() {
     runningAnimations: document.getAnimations().filter(animation => animation.playState === 'running').length }
 }
 
+// Match Playwright's existing animations:'disabled' capture policy, before readiness is asserted.
+export function settleAnimations() {
+  let finished = 0, paused = 0
+  for (const animation of document.getAnimations()) {
+    if (Number.isFinite(animation.effect?.getComputedTiming().endTime) && animation.playbackRate !== 0) {
+      animation.finish()
+      finished++
+    } else {
+      animation.pause()
+      animation.currentTime = 0
+      paused++
+    }
+  }
+  return { finished, paused }
+}
+
 export const test = base.extend({
   visualDiagnostics: [async ({ page, browser }, use, testInfo) => {
     const failedAssets = []
@@ -56,8 +72,10 @@ export const test = base.extend({
 export async function recordVisualReadiness(page, testInfo) {
   if (testInfo.config.metadata.canonicalVisual) {
     await page.evaluate(() => document.fonts.ready)
+    await page.evaluate(settleAnimations)
     await expect.poll(async () => (await page.evaluate(inspectRendering)).incompleteImages).toEqual([])
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    await page.evaluate(settleAnimations)
   }
   const state = await page.evaluate(inspectRendering)
   if (testInfo.config.metadata.canonicalVisual) {

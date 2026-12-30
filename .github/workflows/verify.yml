@@ -125,13 +125,16 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with: {persist-credentials: false}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: '24'}
+      - run: npm --prefix frontend ci
       - name: Offline Semgrep CE and positive/negative rule regressions
         run: bash scripts/run-sast.sh
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
           name: local-sast-results
-          path: ${{ runner.temp }}/hardora-sast/*.json
+          path: ${{ runner.temp }}/hardora-sast/reports/*.json
           retention-days: 7
           if-no-files-found: error
   visual:

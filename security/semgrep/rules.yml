@@ -1,7 +1,7 @@
 # Original, locally reviewed HARDORA security policies. No remote rules or autofixes.
 rules:
   - id: hardora.dynamic-code
-    languages: [javascript, typescript, vue]
+    languages: [javascript, typescript]
     severity: ERROR
     message: Dynamic code execution is prohibited; parse data rather than executing strings.
     metadata: {category: security, cwe: CWE-95, scope: syntactic-policy}
@@ -11,7 +11,7 @@ rules:
       - pattern: Function(...)
 
   - id: hardora.dynamic-dom-html
-    languages: [javascript, typescript, vue]
+    languages: [javascript, typescript]
     severity: ERROR
     message: Dynamic HTML injection bypasses Vue escaping; use textContent or escaped templates.
     metadata: {category: security, cwe: CWE-79, scope: syntactic-policy}
@@ -25,7 +25,7 @@ rules:
       - pattern-not: $NODE.insertAdjacentHTML($POSITION, "...")
 
   - id: hardora.shell-command-string
-    languages: [javascript, typescript, vue]
+    languages: [javascript, typescript]
     severity: ERROR
     message: Shell command strings require review; use execFile/spawn with an argument array and no shell.
     metadata: {category: security, cwe: CWE-78, scope: syntactic-policy}
@@ -36,25 +36,28 @@ rules:
       - pattern: execSync(...)
 
   - id: hardora.spawn-shell
-    languages: [javascript, typescript, vue]
+    languages: [javascript, typescript]
     severity: ERROR
     message: Explicit shell execution is prohibited in Node process helpers.
     metadata: {category: security, cwe: CWE-78, scope: syntactic-policy}
     pattern-either:
-      - pattern: spawn(..., { ..., shell: true, ... })
-      - pattern: spawnSync(..., { ..., shell: true, ... })
+      - pattern: |
+          spawn(..., { ..., shell: true, ... })
+      - pattern: |
+          spawnSync(..., { ..., shell: true, ... })
 
   - id: hardora.tls-verification-disabled
-    languages: [javascript, typescript, vue]
+    languages: [javascript, typescript]
     severity: ERROR
     message: Do not disable TLS certificate validation.
     metadata: {category: security, cwe: CWE-295, scope: syntactic-policy}
     pattern-either:
       - pattern: process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0"
-      - pattern: new $AGENT({ ..., rejectUnauthorized: false, ... })
+      - pattern: |
+          new $AGENT({ ..., rejectUnauthorized: false, ... })
 
   - id: hardora.wildcard-postmessage
-    languages: [javascript, typescript, vue]
+    languages: [javascript, typescript]
     severity: ERROR
     message: Supply an explicit recipient origin to postMessage.
     metadata: {category: security, cwe: CWE-346, scope: syntactic-policy}
