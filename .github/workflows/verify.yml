@@ -99,15 +99,24 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with: {node-version: '24'}
       - run: bash scripts/install-ci-tools.sh
-      - run: actionlint -color
+      - name: ShellCheck CI installer
+        run: |
+          shellcheck --version
+          shellcheck scripts/install-ci-tools.sh
+      - name: actionlint with required inline ShellCheck
+        run: actionlint -color -shellcheck=shellcheck
       - run: node scripts/check-public-tree.mjs
+      - run: node scripts/check-public-media.mjs
+      - name: Verify frozen initial publication provenance
+        run: python3 scripts/check-ci-publication.py
       - run: python3 scripts/test-release-validator.py
       - name: Redacted current source scan
         run: gitleaks dir . --redact=100 --no-banner
       - name: Full proposed history (old private ancestry is expected to fail)
         run: gitleaks git . --log-opts=--all --redact=100 --no-banner
   package:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    # Manual runs can validate a reviewed feature artifact; delivery only accepts push-to-main runs.
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
     needs: [backend, frontend, security]
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -126,7 +135,10 @@ jobs:
           npm --prefix frontend/admin run build -- --outDir ../../release/admin
           node scripts/check-release.mjs release
           printf '%s' "$REVISION" > release/REVISION
-          (cd release && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+          checksum_file="$(mktemp)"
+          trap 'rm -f -- "$checksum_file"' EXIT
+          (cd release && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum) > "$checksum_file"
+          mv -- "$checksum_file" release/SHA256SUMS
           tar -czf hardora.tgz -C release .
         env:
           REVISION: ${{ github.sha }}

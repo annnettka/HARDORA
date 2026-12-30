@@ -17,3 +17,9 @@ jobs:
       - run: npm.cmd --prefix frontend run test:visual
         env:
           PLAYWRIGHT_CHANNEL: msedge
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: failure()
+        with:
+          name: windows-visual-diagnostics-${{ github.sha }}
+          path: frontend/test-results
+          retention-days: 7

@@ -6,14 +6,47 @@ on:
 permissions:
   contents: read
 jobs:
+  availability:
+    if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+      security-events: read
+    steps:
+      - name: Require working private code-scanning access
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          response_file="$(mktemp)"
+          trap 'rm -f -- "$response_file"' EXIT
+          status="$(curl --silent --show-error --output "$response_file" --write-out '%{http_code}' \
+            --header "Authorization: Bearer $GH_TOKEN" \
+            --header 'Accept: application/vnd.github+json' \
+            --header 'X-GitHub-Api-Version: 2022-11-28' \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/code-scanning/analyses?per_page=1")"
+          if [[ "$status" != 200 ]]; then
+            echo '::error::CodeQL BLOCKED: code-scanning feature/access unavailable. See docs/devops/PHASE_5_2_HOSTED_CI.md. No analysis or SARIF success is claimed.'
+            {
+              echo '## CodeQL blocked — owner action required'
+              echo "Code-scanning capability probe returned HTTP $status."
+              echo 'Keep this repository private. Confirm Code Security entitlement/settings and token permissions before rerunning.'
+              echo 'This failed gate is not a successful scan; analysis jobs are skipped.'
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
   analyze:
-    if: github.ref == 'refs/heads/main'
+    needs: availability
+    if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
       contents: read
+      actions: read
       security-events: write
     strategy:
+      fail-fast: false
       matrix:
         language: [csharp, javascript-typescript]
     steps:
