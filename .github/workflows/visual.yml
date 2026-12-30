@@ -1,10 +1,61 @@
-name: Reviewed Windows visual baselines
+name: Canonical visual comparisons
 on:
+  workflow_call:
+    inputs:
+      target: {type: string, default: canonical}
+      record: {type: boolean, default: false}
   workflow_dispatch:
+    inputs:
+      target:
+        description: Canonical gate or historical Windows reference
+        type: choice
+        options: [canonical, windows]
+        default: canonical
+      record:
+        description: Capture NEW canonical expectations for separate review; this is not comparison verification
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
-  visual:
+  canonical:
+    if: inputs.target != 'windows'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container:
+      image: mcr.microsoft.com/playwright:v1.58.2-noble@sha256:6446946a1d9fd62d9ae501312a2d76a43ee688542b21622056a372959b65d63d
+      options: --ipc=host --platform linux/amd64
+    env:
+      HARDORA_VISUAL_IMAGE: mcr.microsoft.com/playwright:v1.58.2-noble@sha256:6446946a1d9fd62d9ae501312a2d76a43ee688542b21622056a372959b65d63d
+      FONTCONFIG_FILE: ${{ github.workspace }}/frontend/tests/visual/fonts.conf
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: '24'}
+      - run: npm --prefix frontend ci
+      - run: npm --prefix frontend/admin ci
+      - name: Record separately reviewable expectations (NOT a comparison pass)
+        if: github.event_name == 'workflow_dispatch' && inputs.record
+        run: |
+          echo '::notice::Recording a new canonical target for review. This run is NOT verification against approved expectations.'
+          npm --prefix frontend run test:visual:canonical -- --update-snapshots=all
+      - name: Compare every canonical visual expectation (no updates)
+        if: '!inputs.record'
+        run: npm --prefix frontend run test:visual:canonical -- --update-snapshots=none
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: canonical-visual-${{ github.run_id }}-${{ github.sha }}
+          path: |
+            frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1
+            frontend/test-results
+            .artifacts/visual-environment.json
+          include-hidden-files: true
+          retention-days: 7
+          if-no-files-found: error
+  windows:
+    if: github.event_name == 'workflow_dispatch' && inputs.target == 'windows'
     runs-on: windows-2022
     timeout-minutes: 20
     steps:

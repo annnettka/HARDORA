@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, waitForCanonicalAssets } from '../visual/fixture.js'
 import { adminUrl, fixtureProduct as originalProduct, frontendFixture } from './fixtures/frontend.js'
 
 // Conceptual local demo media for design review; no real product is substituted in the application.
@@ -19,6 +19,7 @@ async function screenshot(page, name, testInfo) {
     }
     window.scrollTo(0, 0)
   })
+  if (testInfo.config.metadata.canonicalVisual) await waitForCanonicalAssets(page)
   await page.screenshot({ path: testInfo.outputPath('viewport.png'), animations: 'disabled' })
   const expectation = name.startsWith('admin-') && name !== 'admin-login' ? ['phase-5', name + '.png'] : name + '.png'
   await expect(page).toHaveScreenshot(expectation, {
