@@ -1,2 +1,3 @@
 # Intentionally no exclusions: targets are explicitly prepared first-party source or scanner controls.
 # Override Semgrep's built-in test-directory exclusions so controls cannot silently disappear.
+!**

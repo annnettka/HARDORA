@@ -16,7 +16,7 @@ run_scan() {
     -v "$PWD:/src:ro" -v "$output/application:/targets/application:ro" \
     -v "$output/controls:/targets/controls:ro" -v "$output/reports:/out:rw" \
     -v "$PWD/security/semgrep/scan-ignore:/targets/.semgrepignore:ro" -w /targets "$image" \
-    scan --oss-only --metrics off --disable-version-check --disable-nosem --strict --error --no-git-ignore \
+    scan --oss-only --metrics off --disable-version-check --disable-nosem --strict --error --no-git-ignore --project-root /targets \
     --no-rewrite-rule-ids --config /src/security/semgrep/rules.yml --json --output "/out/$1.json" "${@:2}"
 }
 set +e
