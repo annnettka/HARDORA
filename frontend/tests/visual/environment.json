@@ -58,6 +58,24 @@
       "bytes": 4382,
       "sourceSha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
       "normalization": "Upstream trailing whitespace removed; license wording/copyright unchanged."
+    },
+    {
+      "family": "notosansmath",
+      "name": "NotoSansMath-Regular.ttf",
+      "revision": "823468bd7825152bce2b8fd2cf740432ad2fce8d",
+      "url": "https://raw.githubusercontent.com/google/fonts/823468bd7825152bce2b8fd2cf740432ad2fce8d/ofl/notosansmath/NotoSansMath-Regular.ttf",
+      "sha256": "3f495fe933c06786e4d5f6d86b8ee70b6753a68ee3b9d87528726de0f6e2c47d",
+      "bytes": 1015396
+    },
+    {
+      "family": "notosansmath",
+      "name": "OFL.txt",
+      "revision": "823468bd7825152bce2b8fd2cf740432ad2fce8d",
+      "url": "https://raw.githubusercontent.com/google/fonts/823468bd7825152bce2b8fd2cf740432ad2fce8d/ofl/notosansmath/OFL.txt",
+      "sha256": "5b18c06210e575a638ec293b5c824a4e1084a7ec5a3d67098b15dae51d2df24b",
+      "bytes": 4379,
+      "sourceSha256": "403a95275b469061b7d4371c328e0ada3bc7d63328abe2e88aad5cd243b2fe21",
+      "normalization": "Trailing whitespace only; license wording/copyright unchanged."
     }
   ],
   "browserVersion": "145.0.7632.6",
