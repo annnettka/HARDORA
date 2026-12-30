@@ -77,6 +77,21 @@ Review order: verified urgent advisories first; then low-risk patch updates (#6/
 
 Baseline SC2094 was reproduced locally using checksum-verified ShellCheck 0.12.0 and actionlint 1.7.12. The revised workflow and installer pass both tools, without suppressions. Publication provenance, current source/media checks and six archive-security tests run locally; checksum generation is exercised with filenames containing spaces and a stale checksum file. Negative manifest controls verify tampered/unmanifested source is rejected.
 
-The associated PR/final private evidence report records actual new hosted run URLs and completed outcomes. No hosted pass is inferred from local checks. Manual feature Verification validates packaging; manual CodeQL reports the current entitlement block; the Windows workflow is exercised separately without updating image expectations. Failure-only private visual artifacts aid diagnosis.
+The first CI fix commit `405fbaff9486729b935e18dd6449b92658c00fd0` has these completed hosted results:
 
-Remaining public-release gates include successful complete hosted Verification/package checks, an owner-approved CodeQL/SAST decision, Windows visual portability, source/media license approval, historical credential rotation and documented real staging/TLS/backup/restore validation. No rotation, license approval or operational success is implied by this CI change.
+| Run | Observed result |
+| --- | --- |
+| [PR Verification](https://github.com/annnettka/HARDORA/actions/runs/52840788243) | Backend, frontend and security pass; package intentionally skipped on PR events |
+| [Manual feature Verification](https://github.com/annnettka/HARDORA/actions/runs/52840824237) | Backend, frontend, security and package all pass |
+| [CodeQL capability](https://github.com/annnettka/HARDORA/actions/runs/52840838003) | Failed/blocked capability gate; analysis skipped; no SARIF success |
+| [Windows visual](https://github.com/annnettka/HARDORA/actions/runs/52840851501) | **7 passed, 37 failed, 0 skipped**; comparison failure retained |
+
+Completed hosted totals are 73 backend tests (TRX independently inspected), 75 frontend units, 93 browser fixtures and nine live API/PostgreSQL journeys, all with zero failed/skipped tests in those suites. Both Debug/Release builds have zero warnings/errors, both SPA production builds succeed, EF reports no pending model change, and both npm graphs and the NuGet audit report zero vulnerable entries. Security runs all stated gates including six archive regression tests. These results belong to the recorded commit, not an untested future source tree.
+
+The manual package artifact's GitHub ZIP digest matches its metadata. Separate local inspection of the downloaded artifact passes the existing metadata/path validator, verifies all **103** content digests across **104** regular files, confirms the API/storefront/admin and revision, and finds no forbidden private paths or populated runtime-secret fields. No artifact is executed or deployed.
+
+Windows diagnostics contain all 37 expected/actual/diff image sets. Each failed pair has matching dimensions. Application source and all frozen images are byte-identical to the initial commit; the failures are stable nonzero pixel differences under the strict existing `maxDiffPixels: 0` comparisons, not missing baselines or failed browser startup. Host/local rendering parity is not established, and a particular browser/font cause is not yet proven. The workflow records Edge/OS versions and font digests for investigation and preserves failure-only diagnostic artifacts. No image, threshold, screenshot assertion or application styling is changed. Treat hosted Windows visual portability as unresolved rather than accepting a new baseline automatically.
+
+The associated PR/final private evidence report records subsequent exact-commit runs after the diagnostic addition. No hosted pass is inferred from local checks; the unchanged CodeQL workflow remains blocked unless owner settings/entitlement change.
+
+Remaining public-release gates include an owner-approved CodeQL/SAST decision, Windows visual portability, source/media license approval, historical credential rotation and documented real staging/TLS/backup/restore validation. No rotation, license approval or operational success is implied by this CI change. PR review/merge remains an explicit owner decision.

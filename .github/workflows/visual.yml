@@ -12,6 +12,20 @@ jobs:
         with: {persist-credentials: false}
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with: {node-version: '24'}
+      - name: Record rendering environment
+        shell: pwsh
+        run: |
+          $edgePaths = @("${env:ProgramFiles(x86)}/Microsoft/Edge/Application/msedge.exe", "$env:ProgramFiles/Microsoft/Edge/Application/msedge.exe")
+          $edgePath = $edgePaths | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
+          if (-not $edgePath) { throw 'Microsoft Edge is required for the reviewed Windows baselines.' }
+          $windows = Get-ItemProperty 'HKLM:/SOFTWARE/Microsoft/Windows NT/CurrentVersion'
+          [pscustomobject]@{ Edge = (Get-Item -LiteralPath $edgePath).VersionInfo.ProductVersion; Windows = $windows.ProductName; Build = $windows.CurrentBuild; Revision = $windows.UBR } | ConvertTo-Json -Compress
+          @('segoeui.ttf', 'seguisym.ttf', 'seguiemj.ttf', 'arial.ttf') | ForEach-Object {
+            $fontPath = Join-Path "$env:WINDIR/Fonts" $_
+            if (Test-Path -LiteralPath $fontPath) {
+              [pscustomobject]@{ Font = $_; SHA256 = (Get-FileHash -LiteralPath $fontPath -Algorithm SHA256).Hash } | ConvertTo-Json -Compress
+            }
+          }
       - run: npm.cmd --prefix frontend ci
       - run: npm.cmd --prefix frontend/admin ci
       - run: npm.cmd --prefix frontend run test:visual
