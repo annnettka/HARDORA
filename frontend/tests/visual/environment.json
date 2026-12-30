@@ -83,7 +83,8 @@
     {
       "path": "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",
       "copyright": "/usr/share/doc/fonts-noto-color-emoji/copyright",
-      "source": "Unmodified fonts-noto-color-emoji from the digest-pinned Ubuntu image; OFL-1.1"
+      "source": "Unmodified fonts-noto-color-emoji from the digest-pinned Ubuntu image; OFL-1.1",
+      "sha256": "93cdc4ee9aa40e2afceecc63da0ca05ec7aab4bec991ece51a6b52389f48a477"
     }
   ]
 }

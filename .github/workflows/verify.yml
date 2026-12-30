@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
 concurrency:
   group: verify-${{ github.ref }}
   cancel-in-progress: true
@@ -114,6 +116,10 @@ jobs:
       - run: node scripts/check-public-media.mjs
       - name: Verify frozen initial publication provenance
         run: python3 scripts/check-ci-publication.py
+      - name: Verify canonical and historical image inventories
+        run: |
+          python3 scripts/check-canonical-assets.py
+          python3 scripts/test-canonical-assets.py
       - run: python3 scripts/test-release-validator.py
       - name: Redacted current source scan
         run: gitleaks dir . --redact=100 --no-banner

@@ -42,7 +42,9 @@ jobs:
           npm --prefix frontend run test:visual:canonical -- --update-snapshots=all
       - name: Compare every canonical visual expectation (no updates)
         if: '!inputs.record'
-        run: npm --prefix frontend run test:visual:canonical -- --update-snapshots=none
+        run: |
+          python3 scripts/check-canonical-assets.py
+          npm --prefix frontend run test:visual:canonical -- --update-snapshots=none
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:

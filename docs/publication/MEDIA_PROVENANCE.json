@@ -395,6 +395,266 @@
       "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/storefront-mobile-win32.png",
       "sha256": "38bfd50d029cf6adf888af5d3dd9322090e00fd9575e0edb7afb771c8f10400a",
       "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/about-linux.png",
+      "sha256": "094fb42d581c50be765955e605d275e8a333389ba40513f4d8cc422fe70f75f8",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/admin-login-linux.png",
+      "sha256": "35bedbde92bcfd5335f96594d6f29f54d20df2afd0388bfebd5068188691bcc0",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/cart-linux.png",
+      "sha256": "e1ea55dda03568c2b7ba7304c4648c92fbdd8705f3d3044d11bce755f3fdad12",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/chat-linux.png",
+      "sha256": "d27857123a1d013b21ed1c20baa51c38cb1970efdca2a1ecb3a154d03e783b8f",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/comparison-linux.png",
+      "sha256": "3ee6d1a4bf60461fb027454614a459dc4d4e7ae88a212cde2c6647d14c543eba",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/configurator-linux.png",
+      "sha256": "fd106458254cea480bb0cb7d2c50ddc4fd75e839601c6baf00d0916ebbda4562",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/contacts-linux.png",
+      "sha256": "8bb7994a562d9b3ded2e34c2b29e50d2a809b7d0ead41619b96679c757b2f35d",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/favorites-linux.png",
+      "sha256": "078ca9d7e0973e28ece77f115433eb9c3245a452aaa454f5b2db60520082ccd0",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/home-desktop-linux.png",
+      "sha256": "16826adf45415dbaa0b979e7e09e0bef480a81ebceac1e32ad1eea28a078432e",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/home-mobile-linux.png",
+      "sha256": "927891ef2b3274cfae3d16ed90c92e5092b8055a789e0525cd3346fe158e206c",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/parts-linux.png",
+      "sha256": "3f39b8b0a5e37ef2b9468ced71fc8c034545854d3b98b3a3d9947adb57568445",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/peripherals-linux.png",
+      "sha256": "a899a18ee57f57bc5088945624ca2b190f36476db9b99c257ecc93924957823f",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/phase-5/admin-editor-linux.png",
+      "sha256": "d2865429f0cf6372d8f4223b9aa732f16b7769c44882c609c35aa7a70f8428cf",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/phase-5/admin-excel-linux.png",
+      "sha256": "c46c3ab50bd76e8294904950fe6beaa1bd5b00129f0723d19cde7911b7c76a39",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/phase-5/admin-mobile-linux.png",
+      "sha256": "ed6da2d06401bf2603f6d5a42c1d5a01d7c428b478abe1e131b59d3c111a316b",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/phase-5/admin-order-linux.png",
+      "sha256": "507445f460bc9dfbdaffc466e4ff33a2cd6621bb1be402387d4c4107c3051d69",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/phase-5/admin-part-linux.png",
+      "sha256": "07795907e6b53abd8ad797d3f3d1f59ec78f57f1fa42d6934c582b1832df35eb",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/phase-5/admin-peripheral-linux.png",
+      "sha256": "a2851ea3ac9e2ca3b909a1aac84068ffb9e5fd787664ae1591508dbdc7643014",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/product-detail-linux.png",
+      "sha256": "c091085a3a2ec8264c814012eb86aa69d7d960a27326246db20bde5fd3f7769f",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/product-mobile-linux.png",
+      "sha256": "f972764d435eafeb67894aaf145007c4d5597903751fc8e818677453ab8c4177",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/storefront-desktop-linux.png",
+      "sha256": "27bc6027ad58b986b25eafbb51f6be77733063e7cd02a210abf31e07a75ed59e",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/dark/storefront-mobile-linux.png",
+      "sha256": "de24428e11cb7eea73cff9616467d7ef3bed4d0c4bd3cb358679d1af89dd50ce",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/about-linux.png",
+      "sha256": "e47738d3346474a7513c6a09d99726571466753eb1ce66227cb8a44089765490",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/admin-login-linux.png",
+      "sha256": "892db0d8d26d58c0a1ffa2f9930a996d25664981fce862b770c873774af8fe79",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/cart-linux.png",
+      "sha256": "ae57cf85ac3922cb42f60079e00431b0e4b23a32e3f8ba48e4cb00836693fb20",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/chat-linux.png",
+      "sha256": "a4aee80327346d6dcaca88398d6987b1cca6d0872cb628e99eeaa1e2db6f37aa",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/comparison-linux.png",
+      "sha256": "1ab001f481d0d0b8ffe2b22f4c442987cf4dd84e77d07ea5896cd35e323ac918",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/configurator-linux.png",
+      "sha256": "965768c738748dc3cef20152c24048ed3b64d3b23070558158c00d0005e090d3",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/contacts-linux.png",
+      "sha256": "2134b6ec6fab8bb3cbf0d1925fb7956ee47fb1cf08155aa776c19395844590fd",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/favorites-linux.png",
+      "sha256": "75c857fa7b09d22258cc79b2d185cfc9771a456224a4ff3488c36b4f7ee355e5",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/home-desktop-linux.png",
+      "sha256": "0ad1924a943e1856b4c956642ec7c7e4d0f7d6c69fbd57190a41d701d5503dd4",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/home-mobile-linux.png",
+      "sha256": "88240cb1a54c0515370e43a4556aaef28d60e0def3015faea70a107f2a95474f",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/parts-linux.png",
+      "sha256": "cd98882899c2d4addd7bbb240270ac45d406f67fd7e7780081ca7b7a5d92231a",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/peripherals-linux.png",
+      "sha256": "b7def82ab76c07d79ee9887a2b6e1a43986a9325005f4d134013fcaf71a85ec7",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/phase-5/admin-editor-linux.png",
+      "sha256": "2c10bb0b41c4984aef1ba9d4cfb88f43d9b12f008e6deeb335158514f5c9f918",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/phase-5/admin-excel-linux.png",
+      "sha256": "38674f648ea0daa0f002084a80ab422725cb065d8ac2042e571cdf9dd68b17b9",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/phase-5/admin-mobile-linux.png",
+      "sha256": "feea065d1385684b721099356829edf620329572f7ca60781602fbade5dd0ec2",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/phase-5/admin-order-linux.png",
+      "sha256": "2be2c41e84462aeeae53a829ad18d34e9ce8fd23444c47a78f138938a2aa83d7",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/phase-5/admin-part-linux.png",
+      "sha256": "5d85ee25554773fdaefa13991ad5177d7f5967570da5a6e31254ca30eadce2b2",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/phase-5/admin-peripheral-linux.png",
+      "sha256": "97e213de0fbd406fcb599e0ce48e7e3e9cb9cd3e23f0950c457c48693c461a55",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/product-detail-linux.png",
+      "sha256": "3f7883b1e79140398a3bc934cdf355edb2906a406c51b8316ddadea2a04c1aae",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/product-mobile-linux.png",
+      "sha256": "36a78278c07319874c4d38dfaea03f68885cad8b33f8399fa67b60760c5eec53",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/storefront-desktop-linux.png",
+      "sha256": "0849bba98dc7d4a0184c617e279b453218d9cd4e30ac26c5308138cdeea4984f",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-canonical-v1/light/storefront-mobile-linux.png",
+      "sha256": "af1c220fad7eac9a9dc3edf307569e328301af73a34d33c739ed45d7e5313595",
+      "provenance": "Synthetic hosted canonical capture; run 52861404301, engineering side-by-side review in PHASE_5_3_VISUAL_REVIEW.html; owner source/media licensing decision pending."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosans/NotoSans[wdth,wght].ttf",
+      "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosans/OFL.txt",
+      "sha256": "e2e177a32561584d4fc13aaa3cd8e53758a12910f013fe9ca125419111722029",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosanssymbols2/NotoSansSymbols2-Regular.ttf",
+      "sha256": "7d5fb73b7ca67a6798101741f5d280a3d016a56a197afcd4199dbb57b4b82a21",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosanssymbols2/OFL.txt",
+      "sha256": "e87c2ed7ff174c637d55fa381939ebb96f43f0415ad94605a37589228f4cbf4f",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosanssymbols/NotoSansSymbols[wght].ttf",
+      "sha256": "f7e7e04b4a24b6c78893d50cbfd2b2f6cae49617ab047bfef668d252adb128f7",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosanssymbols/OFL.txt",
+      "sha256": "e87c2ed7ff174c637d55fa381939ebb96f43f0415ad94605a37589228f4cbf4f",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosansmath/NotoSansMath-Regular.ttf",
+      "sha256": "3f495fe933c06786e4d5f6d86b8ee70b6753a68ee3b9d87528726de0f6e2c47d",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
+    },
+    {
+      "path": "frontend/tests/visual/fonts/notosansmath/OFL.txt",
+      "sha256": "5b18c06210e575a638ec293b5c824a4e1084a7ec5a3d67098b15dae51d2df24b",
+      "provenance": "Google Fonts, SIL Open Font License 1.1; exact upstream revision/URL, original hashes and whitespace-only license normalization in frontend/tests/visual/environment.json; bundled copyright/license in same directory."
     }
   ]
 }

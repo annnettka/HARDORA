@@ -4,7 +4,8 @@ import { adminUrl, fixtureProduct as originalProduct, frontendFixture } from './
 // Conceptual local demo media for design review; no real product is substituted in the application.
 const fixtureProduct = { ...originalProduct, mainImage: '/images/hardora-studio.png', images: ['/images/hardora-studio.png', '/icons/hardora-placeholder.svg'] }
 
-test.use({ viewport: { width: 1440, height: 960 }, timezoneId: 'Europe/Kyiv', locale: 'uk-UA', reducedMotion: 'reduce' })
+// Motion is set through supported context options in the canonical config; the old top-level field was ignored.
+test.use({ viewport: { width: 1440, height: 960 }, timezoneId: 'Europe/Kyiv', locale: 'uk-UA' })
 test.beforeEach(async ({ page }, testInfo) => {
   await page.addInitScript(theme => localStorage.setItem('hardora:theme', theme), testInfo.project.name === 'dark' ? 'dark' : 'light')
 })

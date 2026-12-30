@@ -17,7 +17,7 @@ A Ukrainian PC-commerce portfolio application: ready-made systems, components an
 | Support | Expiring guest chat capability; durable outgoing Telegram jobs and coordinated incoming polling/checkpoints |
 | Presentation | Vue 3, Vue Router, Vite, selected TypeScript helpers, native system typography and a shared restrained Tiffany/neutral theme |
 | Persistence/runtime | ASP.NET Core / EF Core 10, Npgsql EF 10, PostgreSQL 16, official Identity EF stores, JWT bearer auth; internal CompZona names remain compatible |
-| Verification | xUnit + real PostgreSQL, Node units, Playwright fixtures/production API journeys, deterministic Windows/Edge images, dependency/secret/workflow checks |
+| Verification | xUnit + disposable PostgreSQL, Node units, Playwright fixtures/live API journeys, pinned Linux/Chromium visual target, bounded offline SAST, dependency/secret/workflow checks |
 
 No payment gateway is implemented: checkout records the selected payment method and order. Catalog sale semantics remain `SalePrice ?? Price`, including valid zero and above-base legacy values. Real order totals are calculated by the backend. Modern PATCH distinguishes omitted fields from explicit null and requires the current row version.
 
@@ -136,7 +136,9 @@ npm.cmd --prefix frontend audit
 npm.cmd --prefix frontend/admin audit
 ```
 
-Backend PostgreSQL facts/theories require the disposable setting; missing infrastructure is not a passed integration suite. Windows/Edge visual comparisons use `$env:PLAYWRIGHT_CHANNEL='msedge'` and `npm.cmd --prefix frontend run test:visual`; other platforms need separately reviewed expectations. The `hardora-publication` namespace is captured from the sanitized candidate with its explicit demo notice; old private image sets remain unchanged and are excluded from export. `test:publication` captures the synthetic documentation set using actual application assets. Separate private/candidate results and exploratory failures are recorded in [Phase 5.1 evidence](docs/refactoring/PHASE_5_1_PUBLICATION_REMEDIATION.md).
+Backend PostgreSQL facts/theories require the disposable setting; missing infrastructure is not a passed integration suite. The owner-selected canonical visual target uses the digest-pinned Playwright/Chromium Linux container and controlled OFL Noto fonts. Use the **Canonical visual comparisons** Actions workflow with target `canonical`, record `false`, or normal Verification. Its 44 images have a separate `hardora-canonical-v1` namespace; comparison cannot refresh them. [Environment and commands](frontend/tests/visual/README.md), [Phase 5.3 scope/evidence](docs/devops/PHASE_5_3_VISUAL_AND_SAST.md).
+
+The historical `hardora-publication` Windows images remain unchanged. Their diagnostic uses workflow target `windows`, or `$env:PLAYWRIGHT_CHANNEL='msedge'` and `npm.cmd --prefix frontend run test:visual` on the original platform; cross-platform pixel equality is not claimed. `test:publication` captures synthetic documentation using actual application assets. [Independent initial candidate results](docs/refactoring/PHASE_5_1_PUBLICATION_REMEDIATION.md) and [hosted Phase 5.2 results](docs/devops/PHASE_5_2_HOSTED_CI.md) remain separate records.
 
 Before publication, scan a **frozen source-only export**, keeping installs/builds/logs in a separate verification copy:
 
@@ -149,7 +151,7 @@ python scripts/verify-public-manifest.py '<frozen-export-path>'
 
 ## CI and delivery
 
-PR/push/manual Verification restores/builds both apps, runs PostgreSQL/security/browser tests, lint/types/format/model/dependency checks and redacted scans. Actions are SHA-pinned with least privilege. Trusted-main CodeQL and separate Windows visuals are prepared. The original private history deliberately fails the history secret gate, and its tracked runtime uploads fail source hygiene; the separate export excludes both. No hosted success is claimed. [CI/CD design](docs/devops/CI_CD_ARCHITECTURE.md).
+PR/push/manual Verification restores/builds both apps, runs PostgreSQL/browser tests, lint/types/format/model/dependency checks, canonical visuals and redacted scans. Actions are SHA-pinned with least privilege. Bounded SAST adds Roslyn Security/All and pinned Semgrep CE/local JS/TS/Vue-script policies; the source-mounted scanner has no network or telemetry. Native private CodeQL remains explicitly blocked by account entitlement and is not reported as successful. Exact hosted outcomes belong to the commits/runs linked in [Phase 5.3](docs/devops/PHASE_5_3_VISUAL_AND_SAST.md). Original private history/uploads remain excluded. [CI/CD design](docs/devops/CI_CD_ARCHITECTURE.md).
 
 Delivery is manual, consumes a verified immutable main artifact, stages it first and checks production reviewer protection before promotion. Nginx/systemd/SSH templates retain the existing VPS topology and persistent data/uploads. Production credentials, environment rules, TLS, backup/restore and deployment have not been configured or executed here.
 

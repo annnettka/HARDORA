@@ -1,25 +1,27 @@
 # Verification and delivery architecture
 
-## Implemented and locally validated
+## Verification gates
 
-Phase 5.1 updates all backend/CodeQL/package SDK setup steps to the stable .NET 10 line. `global.json` selects SDK 10.0.405 or a newer stable 10.0 feature band; applications require .NET/ASP.NET Core 10.0.16 or newer servicing patches. Frontend verification additionally checks approved media digests and static asset resolution. The separate Windows visual job uses the synthetic `hardora-publication` expectations; historic private images are excluded from the source export. Local candidate results are reported separately in [Phase 5.1](../refactoring/PHASE_5_1_PUBLICATION_REMEDIATION.md); these changes do not establish a hosted run.
+The .NET 10 line remains: `global.json` selects SDK 10.0.405 or a newer stable 10.0 feature band; applications require .NET/ASP.NET Core 10.0.16 or newer servicing patches. Frontend verification checks approved media digests and asset resolution. Phase 5.3 establishes the owner-selected Linux/Chromium/Noto canonical visual target, preserving the historical Windows images. Initial independent export results remain in [Phase 5.1](../refactoring/PHASE_5_1_PUBLICATION_REMEDIATION.md); completed hosted outcomes are separately recorded in [Phase 5.2](PHASE_5_2_HOSTED_CI.md) and [Phase 5.3](PHASE_5_3_VISUAL_AND_SAST.md).
 
 `verify.yml` runs on pull requests, main/develop/codex branch pushes and manual dispatch. Jobs have read-only repository access. Checkout does not persist credentials; all external actions are pinned to official-publisher commit SHAs resolved from their maintained tags. npm caches contain dependency downloads, not operational credentials.
 
 | Job | Checks |
 | --- | --- |
-| Backend | Restore; Debug and Release/analyzer builds; all tests against an isolated PostgreSQL 16 service; scoped whitespace formatting; pinned EF CLI/model/snapshot/idempotent-script checks; official NuGet vulnerability JSON checked for findings |
+| Backend | Restore; Debug/Release analyzer builds; Security/All warnings-as-errors build and supported diagnostic controls; all tests against isolated PostgreSQL 16; scoped formatting; EF CLI/model/script checks; official NuGet vulnerability JSON |
 | Frontend | Both deterministic installations, all units, lint, Vue types, scoped formatting, official npm audits, Chromium fixtures and real API/PostgreSQL journeys; live verification builds both production SPAs |
-| Security | Checksum-pinned Gitleaks/actionlint downloads, workflow validation, candidate-tree hygiene, redacted source scan and full proposed-history scan |
-| Package | Only successful verified pushes to main; publish API/static SPAs, check artifact hygiene, record exact revision and per-file digests, upload an immutable SHA-named archive with seven-day retention |
+| Security | Checksum-pinned Gitleaks/actionlint, explicit ShellCheck, source hygiene, media digests, frozen initial provenance, canonical/historical image inventories, archive regressions, redacted source/full-history scans |
+| SAST | Digest-pinned Semgrep CE, local reviewed JS/TS and Vue-script/template policies, positive/negative controls, exact source-target inventory, strict parser/findings failures; no network/token/telemetry during scanning |
+| Visual | Reusable digest-pinned Linux/amd64 Playwright/Chromium job, checked OFL fonts, complete separate image namespace, capture readiness/glyph checks and zero-pixel comparison without updates |
+| Package | Requires backend/frontend/security/SAST/visual success; main pushes or explicit maintainer manual verification; publish API/SPAs, check hygiene, record revision/digests, upload SHA-named archive with seven-day retention |
 
-`codeql.yml` analyzes C# and JavaScript on trusted main pushes/manual main runs. Its isolated job has `security-events: write`; untrusted fork PR code never runs in that write-enabled context. PR builds retain ordinary analyzers/read-only checks. CodeQL availability/licensing and repository feature settings require owner confirmation.
+`codeql.yml` has scoped `actions: read`/`security-events: write` for future licensed C#/JS analysis and a fail-closed capability gate. The private personal Free repository returns disabled-scanning HTTP 403; native analysis/SARIF is not operational. Untrusted fork PRs do not run that write-enabled workflow. The separate bounded SAST job is usable without paid Code Security; its scope and limitations are explicit in Phase 5.3, not represented as CodeQL parity.
 
 The old private ancestry **must fail** the full-history secret gate. The original private source also deliberately fails corrected hygiene checks on 78 tracked runtime-upload paths; none were deleted from the owner's working tree. The separate candidate excludes all of them. Do not add a blanket exception or copy the old data/history into the new public repository to make CI green. A clean public export starts a genuinely new proposed history after owner approval.
 
-`visual.yml` is an explicit Windows/Edge workflow for platform-specific reviewed expectations. Linux Chromium fixture tests are separate; Windows PNGs are not silently regenerated on Linux. A hosted Windows run is still required before its visual environment can be certified.
+`visual.yml` defaults to the selected canonical Linux target and is called by Verification. Browser version, OS image digest, fonts, glyph coverage, DPR, scaling, viewport, motion, font/image readiness and animation state are controlled or asserted. Explicit manual recording creates separate review artifacts and is never comparison evidence. Historical Windows/Edge target selection remains available as a reference diagnostic; its incompatible historical expectations are not silently rewritten or certified portable.
 
-Local evidence includes actual command executions and actionlint, not an `act` simulation or a GitHub-hosted run. No hosted Actions run was triggered/observed during this task. Final pass/fail/skip counts and exceptions are in Phase 5 (private historical reference omitted from this source export).
+Exact pass/fail/skip counts and complete hosted run links belong to their recorded commits in Phase 5.2/5.3 reports and PRs. Local lint or recording a new image set never substitutes for an observed hosted comparison run. Feature/manual artifacts cannot pass the unchanged delivery preflight, which requires a successful push-to-main run.
 
 ## Delivery — implemented, not hosted or deployed
 
