@@ -1,0 +1,13 @@
+name: Bug report
+description: Report a reproducible application defect using synthetic data
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Include reproduction steps, environment and non-sensitive errors. Never submit credentials or customer data.
+    validations: {required: true}
+  - type: textarea
+    id: checks
+    attributes:
+      label: Verification and affected version

@@ -1,0 +1,400 @@
+{
+  "licenseApproval": "Owner decision required; no blanket license assigned",
+  "assets": [
+    {
+      "path": "docs/screenshots/admin.png",
+      "sha256": "351debe30e2cd661a57c38459e856c34e032aaffca257d2721dbbd918b2d9714",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "docs/screenshots/cart.png",
+      "sha256": "3bc0210f7c214465d5785e67a03b82d7b171bb4b23d530fb711dec8d860bd2d4",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "docs/screenshots/catalog.png",
+      "sha256": "7214227cf09745eb32b3cc186b541a168512ba64ad49d3b02b825eb0223ab413",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "docs/screenshots/configurator.png",
+      "sha256": "cb286785d7048452f3bae49e97afe47fcb0accbb890c2cfe07ce99ceb1cae6d9",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "docs/screenshots/home-dark.png",
+      "sha256": "083e25f179dd8b7efbedc9c3cd7b7af6fb4d9efe704cbd89d4741acf33ec7313",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "docs/screenshots/home-light.png",
+      "sha256": "6d2dda1e134740c129e546c78face04cb4ec0b90ca4438445136916701b33010",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "docs/screenshots/product.png",
+      "sha256": "8b4f9f4d04ddb7e81cc0a4c4849f39eaaa81385577433d3321db4702aefba182",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/hardora-mark.svg",
+      "sha256": "1f6044e7ecf132f9898c11d8264930f203c0ec7f1e0e1f9960e5c6ee412c23e6",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/hardora-placeholder.svg",
+      "sha256": "a0a838f8d2406c3d24ee6e08ff5e571b2fa3877c1851d6d7cb2c93e5126c7423",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/cable.svg",
+      "sha256": "765698bdce53ff7a9a1f7a3195c372f7afeb94a34067425dd8bf5663344ef9f4",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/camera.svg",
+      "sha256": "b6ab7d4dce3b79758b5421c4d79db790594e94924c1fd06152841360af1099e8",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/compare.svg",
+      "sha256": "6df72b38e13d7c09cae49257f6a8271d2ecc1b872d4ad3487c3485322e8ca63f",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/computer.svg",
+      "sha256": "c2092e6975fb53e41e0bb2acff2e5db7a96bdd98de05a4473196d5a742a103fd",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/cooling.svg",
+      "sha256": "29dac8e6a383c4cbb4bcaede0b5b41c9310ba577b93ab6321843a307394786cb",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/delivery.svg",
+      "sha256": "78135325495dd6d5c08c0d3678fe744c1eab2827ca2b6fdbdfee03b30396de2a",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/description.svg",
+      "sha256": "975a30520f87dd379d3e428379a46d3ca6647f19a4ca84ea9b83476db049e9b1",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/disk.svg",
+      "sha256": "d52dc2048294ce92f2b1c39cb0789320ee142919c0be1efe28b933c27fecf01b",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/graphics.svg",
+      "sha256": "6b474b4273b4386db2b447db5ad02dc489196c5aeaeb52c82f491ab3badf7697",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/heart.svg",
+      "sha256": "1e122c5f9c54d065e477072af09998e1d77e0ce717a149f1130190244d3c67c8",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/memory.svg",
+      "sha256": "20b54b14d563b0d1ea7b9f808ed019bfcb7a1a6421ba0f2876671eb30d1cd875",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/message.svg",
+      "sha256": "662b29de4d2679eefdb6fc6e63cb4458a2c9fa79bdcb4392391e62e4acfbf030",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/motherboard.svg",
+      "sha256": "7f8973a2d0294b78cd4d4e4f6d896a48d21daf40155c12427dbc6315e43b1518",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/payment-card.svg",
+      "sha256": "9f365176537315594eb3a71e27b49a818f558159990b7f91b5047f076faf46b9",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/phone.svg",
+      "sha256": "7c672ea2fc15f49bd1cccb724a0219534d6036d8bceb0b53729b1dc0d4443591",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/power.svg",
+      "sha256": "4a4b464052211be2cfd0e9e19adc4d61086deceb5ca44bbf39f43cd32f70b780",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/processor.svg",
+      "sha256": "2a3475442842661be19a3a52341c36e0ff8b5a30a1c012124455c2a9e6808085",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/shield.svg",
+      "sha256": "857ba3219ef647f1aacd433cfee5b1fe71e46730b4cbe8ce1e4ac4b317673767",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/sliders.svg",
+      "sha256": "696f161b74bfda93384aedc092c7b06302c4f7166a50e71486ced6d887094be4",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/software.svg",
+      "sha256": "5210194d4e4d7c32543469fc94799dd523da82c43416639627d91527778cda40",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/speed.svg",
+      "sha256": "34ac4e6fd6e2784b32c8c4a946274f8562a4ab44fbddb1965f4488cb55a28a2e",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/ssd.svg",
+      "sha256": "a9a81ec2ee7da144a488c5ec9ad7003d4a8a3715297cbc6ab487b22e9808cfc0",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/tuning.svg",
+      "sha256": "a0f692ae7c46f6f94a9b99410d5dfb078e20a472d988dda082114e853066f471",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/wallet.svg",
+      "sha256": "c2ecaaf165fd6de008480e043134ae2d5d7fa7005823819cb6c3beb2aaed33bb",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/icons/ui/wifi.svg",
+      "sha256": "4507f28d44f218ffe2789458d3cde4a31ff5ff01c1116e85b2bb39b1d66b5f18",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/public/images/hardora-studio.png",
+      "sha256": "b5cba52cd66de5fd9f11803273d49b774b15452fa7d0795315124bfc5044acff",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/about-win32.png",
+      "sha256": "3b02fdd3117083eafe01dd2fb91aff3e1daf8dd9b475f579792554149ce0dd0b",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/admin-login-win32.png",
+      "sha256": "33f01fb6beac9656075666e995bb0ff567d9ec0db4d758a60a7a1aa7020e985d",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/cart-win32.png",
+      "sha256": "113a23a331bbcae0e283381bfd36d2bdc8c61e33c1f520a6fb878dc1c3b18733",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/chat-win32.png",
+      "sha256": "ada9c38a78bef512f8b12a6a2defbf8019eff2f1366f755b27ca94c2ebf2f2a6",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/comparison-win32.png",
+      "sha256": "8a6757caf9a6465599cb92ddd31835e4ac05153da3f235a8c4cbb5ab2ee6bf55",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/configurator-win32.png",
+      "sha256": "02a694bd50682109c940e5e708670ea0d546ffd4a7e5ce43d33669ddac9fc769",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/contacts-win32.png",
+      "sha256": "508efa8156143d72cd085beb136c5cb077d2902280b57c6ce8b50653181350e1",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/favorites-win32.png",
+      "sha256": "067460bc8e66eab4c8deb09ed6d385bd3f42dfceb9bec6a41b626c2be0905670",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/home-desktop-win32.png",
+      "sha256": "7855b6362a6fda64a1077415b993759d0ab082baa7d999810c8aa0d14064fb56",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/home-mobile-win32.png",
+      "sha256": "0fd3eb947282455406862818c8cb111a637d115a71fef4d16bf157abb7bb55ab",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/parts-win32.png",
+      "sha256": "7076599e38958594825e34494277b8b9fdd35440eabaa7b950afda91cb9c88ca",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/peripherals-win32.png",
+      "sha256": "5fd38c36f9a0a672156b2465d9ffc70b2eff74ea93c91c7f01be1a980f6d35a6",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-editor-win32.png",
+      "sha256": "fa42b071cfa4635afc92df2eb91f702f7f437756f21aa67040bedd681022af09",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-excel-win32.png",
+      "sha256": "c87eaf2c2a12d8e64c2745b7cc7dea88fd70f02091fd5b0557863b299caa2bb3",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-mobile-win32.png",
+      "sha256": "4779fd25bda719a256d9d5955441ebfeccfc2063b6e904533c4038dbda541faf",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-order-win32.png",
+      "sha256": "0c6d1f46ffe0bdf7ad9b99a7598cc07b5c72b2807c50cf628d0ed88b72a4f765",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-part-win32.png",
+      "sha256": "a65b61569c4b8953bcd831e5adc794e30684e953083c668393c494009e184731",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-peripheral-win32.png",
+      "sha256": "fce4f1bd9bc7bb59490aa0e449826ab642c72e87ee7525c1a6f94639ed41510e",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/product-detail-win32.png",
+      "sha256": "90fd29e38db7378a1d776ab83fa3ec8053ff4e7845acd8cb3eb93d4f45b999cb",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/product-mobile-win32.png",
+      "sha256": "bcf6df213edf6d66d06a543b1b0ccd38a4cd6f823aa852e484d09b822fb259c3",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/storefront-desktop-win32.png",
+      "sha256": "d29b2fed3de034381bea8d0b4761308d5cd64504e66d0e9fdf8b957236281d90",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/storefront-mobile-win32.png",
+      "sha256": "2d296d061f70e8a30163b647419bc7261e84c7de73fa5e2ffc3db33449d62ee5",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/about-win32.png",
+      "sha256": "18b2498bc016f1bf4f93e9c4fb748e3dcb387d27c421d5a19d0bacf5c7d52d7b",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/admin-login-win32.png",
+      "sha256": "ce479e0f1fdd5775c2c2cb4b9eebbbb16f5e314561df3f813866f200c4140c20",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/cart-win32.png",
+      "sha256": "bf8fee6f11c0f79c2b5c6acb185ec346fa0ab1aa1ba9b67e7a4160121eb52d74",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/chat-win32.png",
+      "sha256": "66e548a700ba9b77c23fb16b3b488853031d4dc69869e9c2bfbf8d9a4b615c14",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/comparison-win32.png",
+      "sha256": "97a671e5b1b2f0bcc57493c9cb0008f71d90d88a79137776610630ddccfb7649",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/configurator-win32.png",
+      "sha256": "725c2cd6335470aaf44c98ee8b6d9c9311a9b0f414c79875fd0a4c695001cf51",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/contacts-win32.png",
+      "sha256": "65af5d30f62f82acfad481ef336387c2352eb5217c9bc4c8749883a41792713d",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/favorites-win32.png",
+      "sha256": "4b82f9f238d49ae8774b58dc0c1b1b8b75c62a51dbc8de055e2b12439ccc6348",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/home-desktop-win32.png",
+      "sha256": "1b3d5a2de55f18044f640805cbf1be2d96a732703c2415a0fd5223959b89c8be",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/home-mobile-win32.png",
+      "sha256": "b2ba6a70b684b96594950fa184410515dcb457fc44c70682717cfa34b49c474b",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/parts-win32.png",
+      "sha256": "b1141c570091ff624b4cb284809b12b4e8ceff8a15cae851bc258633d23cec78",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/peripherals-win32.png",
+      "sha256": "62839d8b8413b6301cb660c2bc79fd670fb69e88de1cdd20f2449e2db9d63e22",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-editor-win32.png",
+      "sha256": "b685e4abd0af0a20cf4968ed62e9223bd2defe6799940ba52fc8f4a55cb79583",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-excel-win32.png",
+      "sha256": "4dbe2746f38d138c0ae5b92b900a9161b17c24b93ba068fa4b9c1646d508e27d",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-mobile-win32.png",
+      "sha256": "e0d1392aff367be4042aaeecebae2468b7624a7a74fc72e7e7930de953d3d2d6",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-order-win32.png",
+      "sha256": "b50078cf317f5008e1ed79485a8d53d4b442a545f046f96b3b7636237abe3b25",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-part-win32.png",
+      "sha256": "5f96f60374c2f375109cd015e174b80de5acc8a19b5d4932383319602f57cc20",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-peripheral-win32.png",
+      "sha256": "325dd71b23435e2bde1a0e030aff0c8acef1dd04d5f5dec0cf3f3780d32fbaf4",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/product-detail-win32.png",
+      "sha256": "da767e4e814f92a77c300f1195261a8833a167584b022ec9ba24a29f08b4e74b",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/product-mobile-win32.png",
+      "sha256": "f01c702364306d5c5fc8f11115c4a4fb6a1e939a1f87136d5eb70c0f1284eb7c",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/storefront-desktop-win32.png",
+      "sha256": "787883ea8f339f601437be06c25ea7c9ae33bcaab8c91677d3ddb690961a93ee",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/storefront-mobile-win32.png",
+      "sha256": "38bfd50d029cf6adf888af5d3dd9322090e00fd9575e0edb7afb771c8f10400a",
+      "provenance": "Original authored artwork or synthetic candidate capture; see MEDIA.md; owner license approval pending"
+    }
+  ]
+}

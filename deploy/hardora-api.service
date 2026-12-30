@@ -1,0 +1,27 @@
+[Unit]
+Description=HARDORA API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Requires current .NET and ASP.NET Core 10 LTS runtime (10.0.16 minimum).
+User=hardora
+Group=hardora
+WorkingDirectory=/srv/hardora/current/api
+ExecStart=/usr/bin/dotnet /srv/hardora/current/api/CompZona.Api.dll
+EnvironmentFile=/etc/hardora/runtime.env
+Environment=ASPNETCORE_URLS=http://127.0.0.1:5249
+Environment=ASPNETCORE_ENVIRONMENT=Production
+Environment=APPLY_MIGRATIONS=false
+Environment=APPLY_SEED=false
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/hardora/uploads
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,3 @@
+# Portfolio candidate — owner approval required
+
+No original .git directory, refs, history, ignored files, runtime uploads, databases or credentials were copied. Only hash-reviewed original media and synthetic documentation/visual fixtures are included. Both SPAs identify this as a demonstration; reviews are explicitly synthetic. Local results and remaining owner/hosted gates are recorded in docs/refactoring/PHASE_5_1_PUBLICATION_REMEDIATION.md. Source ownership/license, exposure rotation and hosted/infrastructure approval are not inferred from passing local tests. No repository was initialized or published.

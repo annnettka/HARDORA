@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /favorites
+Disallow: /search
+
+Sitemap: https://hardora.example/sitemap.xml

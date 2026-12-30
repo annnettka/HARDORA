@@ -1,0 +1,138 @@
+name: Verification
+on:
+  push:
+    branches: [main, develop, 'codex/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: compzona_test
+          POSTGRES_USER: compzona_test
+          POSTGRES_PASSWORD: disposable-ci-only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U compzona_test -d compzona_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      COMPZONA_TEST_POSTGRES: Host=127.0.0.1;Port=5432;Database=compzona_test;Username=compzona_test;Password=disposable-ci-only
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with: {dotnet-version: '10.0.x'}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: '24'}
+      - run: dotnet restore CompZona.sln
+      - run: dotnet build CompZona.sln -c Debug --no-restore -p:EnableNETAnalyzers=true
+      - run: dotnet build CompZona.sln -c Release --no-restore -p:EnableNETAnalyzers=true
+      - run: dotnet test CompZona.sln --no-build --no-restore --logger 'trx;LogFileName=backend.trx' --results-directory results
+      - run: dotnet format whitespace CompZona.sln --no-restore --verify-no-changes --include backend/CompZona.Api/Features/AdminAuth backend/CompZona.Api/Hosting backend/CompZona.Api.Tests
+      - run: dotnet tool restore
+      - run: dotnet ef migrations has-pending-model-changes --project backend/CompZona.Api
+      - run: dotnet ef migrations script --idempotent --project backend/CompZona.Api --output migration-review.sql
+      - run: dotnet list CompZona.sln package --vulnerable --include-transitive --format json > nuget-audit.json
+      - run: node scripts/check-nuget-audit.mjs nuget-audit.json
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: backend-test-results
+          path: results/*.trx
+          retention-days: 7
+  frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: compzona_live_test
+          POSTGRES_USER: compzona_test
+          POSTGRES_PASSWORD: disposable-ci-only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U compzona_test -d compzona_live_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      COMPZONA_LIVE_POSTGRES: Host=127.0.0.1;Port=5432;Database=compzona_live_test;Username=compzona_test;Password=disposable-ci-only
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with: {dotnet-version: '10.0.x'}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            frontend/package-lock.json
+            frontend/admin/package-lock.json
+      - run: dotnet build backend/CompZona.Api
+      - run: npm --prefix frontend ci
+      - run: npm --prefix frontend/admin ci
+      - run: npm --prefix frontend run lint
+      - run: npm --prefix frontend run typecheck
+      - run: node scripts/check-frontend-format.mjs
+      - run: node scripts/check-public-media.mjs
+      - run: npm --prefix frontend run test:frontend
+      - run: npm --prefix frontend audit --audit-level=low
+      - run: npm --prefix frontend/admin audit --audit-level=low
+      - run: npm --prefix frontend exec -- playwright install --with-deps chromium
+      - run: npm --prefix frontend run test:browser
+      - run: npm --prefix frontend run test:live
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: '24'}
+      - run: bash scripts/install-ci-tools.sh
+      - run: actionlint -color
+      - run: node scripts/check-public-tree.mjs
+      - run: python3 scripts/test-release-validator.py
+      - name: Redacted current source scan
+        run: gitleaks dir . --redact=100 --no-banner
+      - name: Full proposed history (old private ancestry is expected to fail)
+        run: gitleaks git . --log-opts=--all --redact=100 --no-banner
+  package:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [backend, frontend, security]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with: {dotnet-version: '10.0.x'}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: '24'}
+      - run: |
+          dotnet publish backend/CompZona.Api -c Release -o release/api
+          npm --prefix frontend ci
+          npm --prefix frontend/admin ci
+          npm --prefix frontend run build -- --outDir ../release/storefront
+          npm --prefix frontend/admin run build -- --outDir ../../release/admin
+          node scripts/check-release.mjs release
+          printf '%s' "$REVISION" > release/REVISION
+          (cd release && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+          tar -czf hardora.tgz -C release .
+        env:
+          REVISION: ${{ github.sha }}
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: hardora-${{ github.sha }}
+          path: hardora.tgz
+          retention-days: 7
+          if-no-files-found: error

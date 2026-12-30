@@ -1,0 +1,3545 @@
+{
+  "snapshot": "6751215c4ec459f1a4e06d43dda0178fcc61eddea237219fe0b247e269d69cc3",
+  "source": "reviewed current working tree; original Git ancestry excluded",
+  "files": [
+    {
+      "path": ".config/dotnet-tools.json",
+      "sha256": "03ef3c8db4fc2295efa85498ac466f2da37e0c5533f69fb6a55989d76a66e1b3",
+      "bytes": 140
+    },
+    {
+      "path": ".editorconfig",
+      "sha256": "023796e8ff80aa70082b993368c9d2e7f2d6f7b87f563d8054673461ae9b19c8",
+      "bytes": 207
+    },
+    {
+      "path": ".env.example",
+      "sha256": "dad4e1619cac21b8ebc776de22706d861d938a1a2bb98b85722c90c121790867",
+      "bytes": 966
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "861be65432c5d2be7b08b4be3c9c9d57fc5e017f1a6bd8de22e515075aec37ee",
+      "bytes": 207
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "sha256": "e315bf38d9aa24fe70df160b514d61d4a58d55e94932072ee3ddf18f8545d353",
+      "bytes": 451
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "61ece51712bae8aae31a9693f82ed4ba8dc40a811f5fd3f9a99cb04dc7135040",
+      "bytes": 360
+    },
+    {
+      "path": ".github/actions/deploy/action.yml",
+      "sha256": "dc1b699ec18623e77c7470b2aeda6c49498ec53f189c22e624e80c2fab1d712d",
+      "bytes": 1675
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "sha256": "a8c254ec26fc568e92a1e248c7fda954cb40ed2078ff960bc3078092f303842d",
+      "bytes": 383
+    },
+    {
+      "path": ".github/workflows/codeql.yml",
+      "sha256": "2fd505e941f1069478a7244f6313237209a9984252ac3b0bb142f3ee20be58b1",
+      "bytes": 880
+    },
+    {
+      "path": ".github/workflows/delivery.yml",
+      "sha256": "faed04db0fda88f5211b772e42701ba6edfeae9982fc7578838bb741aad1f3b2",
+      "bytes": 3507
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "1a421fd9c91bde3780bd1f03c5901d3913b4ca3416b6b5cd6b7fa28a94e11e75",
+      "bytes": 6422
+    },
+    {
+      "path": ".github/workflows/visual.yml",
+      "sha256": "59a87c94e32068f63091118eebaaaea407500058a12b730947e872972c38b3a1",
+      "bytes": 620
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "f17764f7da7d24b41c5ed4c553467aa89f0577c9c62acf3a718dc519d12e880b",
+      "bytes": 1218
+    },
+    {
+      "path": ".gitleaks.toml",
+      "sha256": "ddb4a899f60b00946826d17d13de585a5eaf826e2e282974dd23eecaa9dc1c02",
+      "bytes": 331
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "fa7900f372c539ad60396c8a1097fa6a74b6d7e8fdf54e96811b6c933eaf3dc9",
+      "bytes": 1282
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "335b8eb5c4c64cfa631473bc14776599d031b0a0c4a1d21078d7adea2e054910",
+      "bytes": 1568
+    },
+    {
+      "path": "CompZona.sln",
+      "sha256": "1d82f6d503c4cbaaac3aa2b68dd9e69bb058a4069f6b02de726d73b392ad39de",
+      "bytes": 3391
+    },
+    {
+      "path": "README.md",
+      "sha256": "7996535686a0ce1a2a1723ffe14bcf3e8bf70d13166a1d25904a13c1aa03c7cc",
+      "bytes": 15251
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "84c3911afc84bd24a369246e0e1b4790a43afdb9d40029ab688e2d0212dce35b",
+      "bytes": 1220
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/AdminSecurityTests.cs",
+      "sha256": "8d54258ca9d89ab0455a720910ca7acfed408213c9911bfe9809b4ab7b60d02d",
+      "bytes": 16988
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/ApiContractTests.cs",
+      "sha256": "0db0aed6ba90ecd78f08c7c95d5f10313bd5f20652add192f7340c8d5547dff3",
+      "bytes": 58173
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogContractTests.cs",
+      "sha256": "4981faa8b535daa8e0eab6f5e2dba8495b685e7cbed67e30b3f25d691a41fb1f",
+      "bytes": 13829
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogLegacyDataTests.cs",
+      "sha256": "f01bf75b79f470b82789b7fd0ebaac03c91697f375bb0319ca414e04b0c82cb5",
+      "bytes": 3083
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogMutationTests.cs",
+      "sha256": "4850a7bce566c69b2af0df15823c391ddb1ab547f0b13861c224d3975a2216b1",
+      "bytes": 17022
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogQueryPlanTests.cs",
+      "sha256": "1532306b944ceb7bf4076976c4412bf83f432477b9a38e1efc038577edc10d73",
+      "bytes": 5860
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogQueryRegressionTests.cs",
+      "sha256": "4374e744d7fc1c866a287d733bcd2fc92cb6c2ccd558e36d5db3395e681d25d0",
+      "bytes": 8041
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogSnapshots/intentional-corrections.json",
+      "sha256": "5b50a021f1cd922193964b6fd5ee0e52a355e570bdcddaaf97470a90fd5adddf",
+      "bytes": 277
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogSnapshots/public-and-legacy.json",
+      "sha256": "cd40955fcdcdd5ab22a229c40bf94a27780a58375b81cca810dce4a895366291",
+      "bytes": 65449
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CatalogWorkbookTests.cs",
+      "sha256": "a97dacfe00eb0bf244105c20d2573189d5a5f884230e7a632248707114d06468",
+      "bytes": 9616
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/CompZona.Api.Tests.csproj",
+      "sha256": "a1087ef8a82a2b233d1ceed067c2e40aeb19beb63c07cf2d6a53036bc5531109",
+      "bytes": 794
+    },
+    {
+      "path": "backend/CompZona.Api.Tests/TelegramPollingTests.cs",
+      "sha256": "21c830f0f95f56a26c93c259f4511407bedcb7e5bee3c0e8b99de29c0b35c6ba",
+      "bytes": 20598
+    },
+    {
+      "path": "backend/CompZona.Api/CompZona.Api.csproj",
+      "sha256": "e22179e131d4a6ade7f9fc6e7adf7903796c9784d27fe317236f616b6ee3d647",
+      "bytes": 2153
+    },
+    {
+      "path": "backend/CompZona.Api/CompZona.Api.http",
+      "sha256": "dca3d694be057239ac7e92e5e0ca0967ecf3e125acfc5ae4a5bca3b4eaa549b0",
+      "bytes": 266
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/AdminAuthController.cs",
+      "sha256": "c1f71383aef395782fb5ccc7ef39ea58de9d513762a3b3390cce3ca33cb06ff8",
+      "bytes": 1501
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/CartController.cs",
+      "sha256": "933f085ccbeb89b766c4b6278b8b031d813b5bfdbfef156162acedfb103a24fb",
+      "bytes": 2647
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/ChatController.cs",
+      "sha256": "0c00f14335ccd2cddb6a41722215b02c97c6def41c8afb7db3034aecd08d0d75",
+      "bytes": 3205
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/MetaController.cs",
+      "sha256": "dcb27d16c481e70acb19a7e06d0356973770cc6ac570a212abbcd5110e23d2e6",
+      "bytes": 310
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/OrdersController.cs",
+      "sha256": "6e6bcf3c6dbaff514d54fe709ec716798baba69cce2073e305261ee637c20ccd",
+      "bytes": 3586
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/PeripheralsController.cs",
+      "sha256": "f5d66a83aa07b0d9a7df002cc989ceb3c9e7465d1134139e7081d0fc3b12a408",
+      "bytes": 787
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/ProductsController.cs",
+      "sha256": "b3fcf63e3767b3abd8c5ad0a0df48c2892be691794b1cba3448f05f2b1205977",
+      "bytes": 6082
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/SystemsController.cs",
+      "sha256": "49fd2e1d1132de75e6ea050e407d958b616229abcdd53a2f1b60ae685b3edb30",
+      "bytes": 852
+    },
+    {
+      "path": "backend/CompZona.Api/Controllers/UploadsController.cs",
+      "sha256": "25d2162af801f7cafa024fd4397738ff2bc9117da174c13d377c8a1e48411d88",
+      "bytes": 2283
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/AdminLoginDto.cs",
+      "sha256": "f7d52e58b7f7290308e7e4d705c3a05dc1a3b1ef42e90f6a29f18e33eecdc31f",
+      "bytes": 358
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/AdminOrderMutation.cs",
+      "sha256": "92b351bfcde554b816f9ed7f5e1aa9941550efe107602a757c555d9583b06d17",
+      "bytes": 335
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/AdminSaveDto.cs",
+      "sha256": "427ff485029dae7b87ad0d9296ecbd3ba824083d7d549822f68bec12b1833e01",
+      "bytes": 5257
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/CartDtos.cs",
+      "sha256": "77dcd724c6056b982d5bb2cca0a3c08ffe4b0c442ce5ebcaa8755d72e455237d",
+      "bytes": 587
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/ChatDtos.cs",
+      "sha256": "fc0e6fc6b6c6ac81099bfc67ed9d04e982597d75157a9dd105b7c9aea355256e",
+      "bytes": 1104
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/CreateOrderDto.cs",
+      "sha256": "1eb1f62a63a89291fb52f10f056b0d0c1d33710160a8f8710d0df2f6e3471f8c",
+      "bytes": 1325
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/ExportProductsExcelDto.cs",
+      "sha256": "3f9e380c311ee7a318f2597a6ec760e587f2f8f312b4ab5453e3355e23bdd946",
+      "bytes": 212
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/OrderDtos.cs",
+      "sha256": "32fa33540f5408ce7e0a1f603d5890c22ed3491c84e6ae198ff23b19cb0cb5a7",
+      "bytes": 545
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/OrderUpdateDto.cs",
+      "sha256": "88ac9865a2038f9ac90b2ab7924d0259c6ec8a57fadcf6f15106525a5504c52a",
+      "bytes": 416
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/ProductDtos.cs",
+      "sha256": "1fa8b266bfd41fecea3a1766333a64fbdf2cc8969cc0c448c33a135481b1643f",
+      "bytes": 3863
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/ProductSearchModels.cs",
+      "sha256": "e19c71bbc7eb20163384336a3deb167cf3848fa38b0fafabe111394c069d4522",
+      "bytes": 1783
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/ProductSpecificationDtos.cs",
+      "sha256": "583b24eebe582047df89a648a626b9ded1cfc6dc23738e9db2be5a24fd13e664",
+      "bytes": 8180
+    },
+    {
+      "path": "backend/CompZona.Api/DTO/SystemsDtos.cs",
+      "sha256": "fe3065ad5cba5536f1a18726edff29be6d6918850db61218e9eb4110b8eb02ab",
+      "bytes": 2719
+    },
+    {
+      "path": "backend/CompZona.Api/Data/AppDbContext.cs",
+      "sha256": "adcdee5ed6ec53b858eaff214a0714612bdabb8023fa2a79bb5da3dd1a26b40a",
+      "bytes": 7840
+    },
+    {
+      "path": "backend/CompZona.Api/Data/AppDbContextFactory.cs",
+      "sha256": "3b75555e55b77125e4254a2bdde586abfdb7a35a85a0070a77d34801efdb98ff",
+      "bytes": 698
+    },
+    {
+      "path": "backend/CompZona.Api/Data/Configurations/ProductConfiguration.cs",
+      "sha256": "423bb078ffe0a376fad24d2f2d386f3db4e7cf1b03cd0a2d03fe68e46818c6d7",
+      "bytes": 3122
+    },
+    {
+      "path": "backend/CompZona.Api/Data/Seed.cs",
+      "sha256": "9e7130279fe0586bc4c8220ed6ffec039646afc84d67406358e1eed31a7c4e1d",
+      "bytes": 3307
+    },
+    {
+      "path": "backend/CompZona.Api/Features/AdminAuth/AdminAuthentication.cs",
+      "sha256": "d64933be4013bede55cfdb077ccbf957dd467712430af7145797d2b4bf415b09",
+      "bytes": 3785
+    },
+    {
+      "path": "backend/CompZona.Api/Features/AdminAuth/AdminCredentials.cs",
+      "sha256": "e348b1094ef8a29103617db8ec40ef6acd1e5fb90d8da315d577411ea3dca525",
+      "bytes": 7118
+    },
+    {
+      "path": "backend/CompZona.Api/Features/AdminAuth/AdminProvisioning.cs",
+      "sha256": "a1bc9f171d4f763d5ba2d2c422310f1b39d26784f5b8a6319ac567e8148f656f",
+      "bytes": 4473
+    },
+    {
+      "path": "backend/CompZona.Api/Features/AdminAuth/AdminUser.cs",
+      "sha256": "e7487eb4f74fd3308f2023883a85d89b7399d4cf3786edc25a583f1206918b4d",
+      "bytes": 760
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Carts/BuildCompatibility.cs",
+      "sha256": "eaa364929c2d4bc6f20ef98473a6c3e38747d06ca9e6178bccacb02de1011a40",
+      "bytes": 2590
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Carts/CartCookie.cs",
+      "sha256": "227b25e135c3eb4c63a87f95398ad36be9840d72982d145f845f1714b1a525b4",
+      "bytes": 242
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Carts/CartService.cs",
+      "sha256": "67085999da04498c21fedec6668cb5b11f931eef6ec85545e56c95910a829832",
+      "bytes": 8555
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogFacetFields.cs",
+      "sha256": "387a938471024e218d55d1a7cf77380e0706cd12a6930d781b1ca1326a8d2b24",
+      "bytes": 7168
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogFilters.cs",
+      "sha256": "6bf1e8c3aebe6d278e585a662f5e2f1189692b3cddcccf6e615d12372f893900",
+      "bytes": 5984
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogLimits.cs",
+      "sha256": "2a2486aac748641dfd00194f7c6a5aded82afdb7091befd20479538768b10f19",
+      "bytes": 189
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogMutation.cs",
+      "sha256": "c83f082268718611650d5d17eb9513b8c28ae9eff55cc7442a661a656bc83df7",
+      "bytes": 2558
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogMutationValidation.cs",
+      "sha256": "d5a4324b7ba8186b9d956bc47b07f35130ac27735a25f9ba6046f4d609b54ec3",
+      "bytes": 2671
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogReader.cs",
+      "sha256": "b7497f8aa180a7af37405e17b306ea948426d7a9a7cec1ff617608d1a1a433c9",
+      "bytes": 4378
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogTaxonomy.cs",
+      "sha256": "d7fd97bd7a5c635456cbb9889b78f5d027b1a98e212ee9bae7a2c5052fde42af",
+      "bytes": 4027
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogWorkbookExport.cs",
+      "sha256": "ad752362307370696949d1cbaa4ef0a92c768346571110bc233508142b51be7f",
+      "bytes": 3411
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogWorkbookFormat.cs",
+      "sha256": "c9f113328843229abff4d18a38778a631549cacbbbed0f3bba949816b7c0eabb",
+      "bytes": 1857
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogWorkbookImport.cs",
+      "sha256": "65fb3a9dd5c864735e8f9a9e106fb50d44a8f0eda08e746ba31878c15866ab6d",
+      "bytes": 2535
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogWorkbookRows.cs",
+      "sha256": "1d16f7469b86c0e69bb28953165d9c14308972ef62f57770e8d2169c540d0933",
+      "bytes": 4076
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogWorkbookText.cs",
+      "sha256": "6102f73a32202b86804edaaecff2de8f15042ca9617155f87ac611f665173334",
+      "bytes": 413
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/CatalogWriter.cs",
+      "sha256": "5a72042bb3b5ce401620adac2694bab8a3cc32ba5f5b87fdd6ba8cad27e3cb8f",
+      "bytes": 4499
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/LegacyCatalogQueries.cs",
+      "sha256": "5e1a691a36b6bc21aa79f79764d09cf08e3beb928a6f9825efef73d2b7ea23d4",
+      "bytes": 4312
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/ProductDetails.cs",
+      "sha256": "85fde655ba29fb36e66d1891d7635dc70ece559a28f181580508b2e743926208",
+      "bytes": 4903
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/ProductMutationFields.cs",
+      "sha256": "df4971bfc5c2e4861bb5900321f2ec940bc0f91e3a3510362b37ae3ed61c4517",
+      "bytes": 7290
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/ProductPrice.cs",
+      "sha256": "053032c058f8e34ccb07ddbb62942b1528bc5e3964081f3bc069d08be58a28e9",
+      "bytes": 210
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/ProductSpecifications.cs",
+      "sha256": "2818691299ff6fa311c5ee57013cebc2f98a470d279a2cecf2c7805eae535796",
+      "bytes": 35035
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Catalog/ProductStock.cs",
+      "sha256": "c76e23ab967d1291c6b6669c59841c9d899ac38735b0daf539cf1d518d9f38fb",
+      "bytes": 1350
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Chat/GuestChat.cs",
+      "sha256": "b00ab376c45201dc718fe3c4b13ca330766e98713ae9975d5ee57c0ee9c0c334",
+      "bytes": 4137
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Chat/TelegramPollingSession.cs",
+      "sha256": "ce7075176ecba6eb7fe90144a7b72e2cf17f2988a9f3b2ab6235d485722b0d32",
+      "bytes": 5062
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Chat/TelegramPollingStore.cs",
+      "sha256": "f1051c71d70c9759b4be0da7e2406196467ab56b220664c76a603fecc9caa66c",
+      "bytes": 2495
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Chat/TelegramReplyWriter.cs",
+      "sha256": "b053619995b75154a200346a08670feadaa4fb65f1023ede1c9be5a1a5a299c3",
+      "bytes": 1599
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Media/ProductImage.cs",
+      "sha256": "f0eee209f1d05e2e0ebf548a856b264e3f06b9c514ba988a36ae3f2bb93a4ae8",
+      "bytes": 2149
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Notifications/NotificationQueue.cs",
+      "sha256": "8c5d15988d445ac1158bb9123a0370827e69d37e43639b17aa57b568414a2ba2",
+      "bytes": 715
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Notifications/NotificationWorker.cs",
+      "sha256": "21bb1dac2cc6e15d2fecf4e61b7fb3a674f4996bf21f27ef4e4d162920535039",
+      "bytes": 3670
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Orders/AdminOrderService.cs",
+      "sha256": "94d4022888a2bf5f52f9a8cb2de4ab146d3f95981a5073e8892657e5d87c92e9",
+      "bytes": 8279
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Orders/CheckoutFulfillmentRules.cs",
+      "sha256": "c8b50a43516ddf8b990f716d68ffead433b48b4284d5f3a9a491ed428adf73ee",
+      "bytes": 3197
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Orders/CheckoutPricing.cs",
+      "sha256": "2b9f3b7209c0931bcad5aa0b92eff67ac695382aa1a5c0986169f5e067c4c0bd",
+      "bytes": 2373
+    },
+    {
+      "path": "backend/CompZona.Api/Features/Orders/CheckoutService.cs",
+      "sha256": "0c1389db80e16ea7e160597030a74af15d0f4fed9f5dfc41679878d71b463f97",
+      "bytes": 6511
+    },
+    {
+      "path": "backend/CompZona.Api/Hosting/AdminCommand.cs",
+      "sha256": "d2e0bdfc4095fa882dfd33b4cda282bf24a72a558d47aaa88f5901a4297391fe",
+      "bytes": 2239
+    },
+    {
+      "path": "backend/CompZona.Api/Hosting/ApiApplication.cs",
+      "sha256": "68bb1c89d54f4061a1f35d4789b1fb2290c535b6c287113a52dfc0863ebdda98",
+      "bytes": 9617
+    },
+    {
+      "path": "backend/CompZona.Api/Hosting/ApiLimits.cs",
+      "sha256": "24be27bdd6e81135d8396be8bed37af12b9ac3facdb1f969f04a9a314aef97dc",
+      "bytes": 422
+    },
+    {
+      "path": "backend/CompZona.Api/Hosting/PersistenceErrors.cs",
+      "sha256": "c5ec27fc3b8efb10c43233236e7887141449ce6d1bfeaa634ed3c3b335b88374",
+      "bytes": 2303
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20250913131020_InitPg.Designer.cs",
+      "sha256": "bb282680c5398a4882fce88809c39298d3e94b2c4a464fa8f8eb66dd7b6b3797",
+      "bytes": 8651
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20250913131020_InitPg.cs",
+      "sha256": "3dca839369c34ed7d6e39144f12be99cb15a288c1f3abe6a7a0fbfac65843003",
+      "bytes": 5785
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20250920160034_AddProductSpecs.Designer.cs",
+      "sha256": "b7c726d43f7083160daf4a9cce17d376667f7a201780bcdb45570ea483d62af1",
+      "bytes": 9495
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20250920160034_AddProductSpecs.cs",
+      "sha256": "cd0b3e1369a7dff102457b867d12ac5b6fc3f8d2ca810c5338472da4909d6243",
+      "bytes": 2432
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20250920183314_AddHddToProductSpecs.Designer.cs",
+      "sha256": "578e9361866976088e3052b9135969395600efd3c8e21b4f85166ca5fba457ad",
+      "bytes": 9505
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20250920183314_AddHddToProductSpecs.cs",
+      "sha256": "7c2da63153ed93670dad1b0c2999a4e2e43767e8e56ccd4f40e6543232ec3210",
+      "bytes": 463
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251011110616_Sync_Products_FilterColumns.Designer.cs",
+      "sha256": "6a06da9ec6373512048a7875b98b7991b567e47bd1d0249d4b840cc9381d5f30",
+      "bytes": 9439
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251011110616_Sync_Products_FilterColumns.cs",
+      "sha256": "d4a6a34cba12c25089d9e007b88a68762ba3dfbbd7a24b3b52536d5aa74467dd",
+      "bytes": 4502
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251018161053_AddGameFps.Designer.cs",
+      "sha256": "81b664ce4163ddc0a85fd1581dac39aae97a26023ee5f5d44ef4f7927a12761d",
+      "bytes": 9796
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251018161053_AddGameFps.cs",
+      "sha256": "cbcffbf818f98032fdc99abbb4cf65d3a2dba10bfa1136fc23535f11ca2f9397",
+      "bytes": 1673
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251021144738_SyncModelAfterManualSql.Designer.cs",
+      "sha256": "caac98ad1e0d54647cd240bc815f649683b9d0da6d30a156752f882614706874",
+      "bytes": 10858
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251021144738_SyncModelAfterManualSql.cs",
+      "sha256": "af99933a9a66ea56848dbe74ba01b4044310670be19eb4aab69b2bf2ac41c570",
+      "bytes": 7582
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251021144820_AddSpecFieldsAndFps.Designer.cs",
+      "sha256": "e83cd230732371f4e28685b9b6aed56fac6145b398be4e75cd8a010093aec037",
+      "bytes": 10850
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251021144820_AddSpecFieldsAndFps.cs",
+      "sha256": "737f32b052c42390d2fd99c55bb00b49910789f12f0540c8f634c2ae4848aaac",
+      "bytes": 462
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251022094146_Cart_Integration.Designer.cs",
+      "sha256": "cc4d40f9e9a9d0c2bb2bd7670f5b9758f5b2b0675828da1b08e4c0f34c573e8d",
+      "bytes": 13724
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251022094146_Cart_Integration.cs",
+      "sha256": "689786ba83aabc88a4fe372fc54446f372a86064845d3385b527b19163c54f1f",
+      "bytes": 3060
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251022123939_AddFpsOther.Designer.cs",
+      "sha256": "2b1f5374c0c396eddb2f3e750e6777ed29663e2787b95e1232b87e5cd7c9000a",
+      "bytes": 13818
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251022123939_AddFpsOther.cs",
+      "sha256": "1075c69f809b3eb649016bb44042e1bc535f60b2e885f248ce42b8d4b9e263b7",
+      "bytes": 749
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251022125344_AddFpsOtherSafe.Designer.cs",
+      "sha256": "6cb96f07e42ee25c578923e3ec8ee6e8398ef1dfeb101bb29d016c174b05f8a1",
+      "bytes": 13826
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251022125344_AddFpsOtherSafe.cs",
+      "sha256": "f6f5763fd7ef49b16ab4a1cfec91729486d7f8f12adb89a9d3baf1fb23911ac3",
+      "bytes": 458
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251023150152_CartItem_ImageToText.Designer.cs",
+      "sha256": "2cd48e8fcd52eea31de82d786a1b6b72589ca799142d2c33cb037d3514af4cf3",
+      "bytes": 14020
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251023150152_CartItem_ImageToText.cs",
+      "sha256": "88c85b89a46e0e56ac36b4725112193ea8c8f513af3e6f2e237ca7a2630822f5",
+      "bytes": 2873
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251024081647_AddNewFlagsToProducts.Designer.cs",
+      "sha256": "734c32dba0f3d41e9ff23fdfc9dc59d01cac33a2587b4fd51a2922bd9f031ea4",
+      "bytes": 14336
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251024081647_AddNewFlagsToProducts.cs",
+      "sha256": "3a001cebbb58e30ecdbd6368be63237a72bd9fa820503474578cf603d3cfe111",
+      "bytes": 2113
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251122151940_AddProductFlagsAndRowVersion.Designer.cs",
+      "sha256": "6606c65fc25ddc9ea9b5fa21508e0905ed907b16090c6c6b7767aeaa910a77db",
+      "bytes": 14675
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251122151940_AddProductFlagsAndRowVersion.cs",
+      "sha256": "01610a26a0f3c7d65efa0237d1264c41c5b13384e7010773b7bd6e67589fdae6",
+      "bytes": 2364
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251122152149_CartAndOrdersUpdate.Designer.cs",
+      "sha256": "ddab7ff99006c19158fa2355dfa30347290a5bbb873ab497043cec389e2106f3",
+      "bytes": 14657
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251122152149_CartAndOrdersUpdate.cs",
+      "sha256": "f5c195d1476769de75c6db1680f188bf1e8a5a9d21caf7a54311fa5d72c35c5a",
+      "bytes": 462
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251122154734_AddNewStuff.Designer.cs",
+      "sha256": "6db770e7d8cd3e3db769011e6fe9766f4854eccd4d629fe89330288cc3898719",
+      "bytes": 14641
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20251122154734_AddNewStuff.cs",
+      "sha256": "5ad0dce15f5f3f0262fa4e9c587426aadbfeafdab52b33fedcfcdf12a2bbdd65",
+      "bytes": 454
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260313075102_AddOrderIdempotencyKey.Designer.cs",
+      "sha256": "4f324aa5709dea0a409e4c25a740fab7309a80f080caf8ba91acce2f1435b17c",
+      "bytes": 15033
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260313075102_AddOrderIdempotencyKey.cs",
+      "sha256": "b35e9b0d5eb20ca4891d926408b0510121dda5f313387d3c4a426007440aa4b4",
+      "bytes": 465
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260313170242_AddPartKindToProduct.Designer.cs",
+      "sha256": "4d8f6ad6ae7978ee545c86878859a009a77321e8dbf696deddfda3bfb1e082f2",
+      "bytes": 15132
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260313170242_AddPartKindToProduct.cs",
+      "sha256": "5a5fcb395897789e0164ff47a068798b07904ebf9b4f1b59f009976df532b8bf",
+      "bytes": 758
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260313171718_AddPartFieldsToProduct.Designer.cs",
+      "sha256": "a24f28efc38a8b905f6672d6fe004c0c98447d0cf9206c9ee863f935648e2284",
+      "bytes": 22919
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260313171718_AddPartFieldsToProduct.cs",
+      "sha256": "17b0734f7b0829d1bc6b75ffb03973146a3f12f925bacca026312d1bc0c074c9",
+      "bytes": 22910
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260329093734_AddPeripheralFields.Designer.cs",
+      "sha256": "7911484a503144dda9ed8c4500cc406b11150e6aa9a557278d61499aab6bd6d3",
+      "bytes": 29714
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260329093734_AddPeripheralFields.cs",
+      "sha256": "65b299cdba8fdcb5d55201c116d6187e445488fc9644af80e0751f4d00dfc6eb",
+      "bytes": 19585
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260329152417_AddChatSupport.Designer.cs",
+      "sha256": "4bb64c5f90e28b785c55c8b72ef8461a21d895b15271503abfa4af74dc8a31cc",
+      "bytes": 32532
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20260329152417_AddChatSupport.cs",
+      "sha256": "21c96de84a58065624957f6455a4a976b078c908301e8619d906110907cbb1ee",
+      "bytes": 3250
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261104090000_AlignCatalogAndCheckoutSchema.cs",
+      "sha256": "66583937cd38edaf6bb81f8a3d7ada1611aadd7327502fbf1aa97a9148041eb1",
+      "bytes": 1610
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261104091000_ProtectCheckoutAndChat.cs",
+      "sha256": "3ab33fb92035233f359134f3b64351e54a1c9db2de1a1b19196138246edbbda1",
+      "bytes": 1168
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261104092000_DurableNotifications.cs",
+      "sha256": "8b35248e875e24b231d8c60da189fce73723f59d177af5782e64523de0c13429",
+      "bytes": 1771
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261105090000_CommerceIntegrity.cs",
+      "sha256": "0f5cf3eda25cd9f6e7b03775d114c22abed255c501c36f86e930a3e37e1e8ee8",
+      "bytes": 7519
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261228165104_DurableTelegramPolling.Designer.cs",
+      "sha256": "47a4b7b09472229eefe91687f8f9503ef3387d32e1e4166656fc6d88d29bdce0",
+      "bytes": 41811
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261228165104_DurableTelegramPolling.cs",
+      "sha256": "bcf712ba2bc0f93adf4af6fe8c173a1bacefe210ac2ac872c5d9533d07f862a7",
+      "bytes": 2537
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261230121452_PersistentAdminIdentity.Designer.cs",
+      "sha256": "95d9fbac56ef0e383e7d88ccdcad05d1312d5f92f54ec4cad99524f52af0ccda",
+      "bytes": 50655
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/20261230121452_PersistentAdminIdentity.cs",
+      "sha256": "7785ec8240cf7578d519c72d8fc36273842ae643caba93ac0d10914eacad5241",
+      "bytes": 9039
+    },
+    {
+      "path": "backend/CompZona.Api/Migrations/AppDbContextModelSnapshot.cs",
+      "sha256": "b00cb47637fb1755c9858a34c9b602811fa18b71538da1d42037b966b461d506",
+      "bytes": 50531
+    },
+    {
+      "path": "backend/CompZona.Api/Models/Cart.cs",
+      "sha256": "3955d38c4d5431f1a30add7e454f7653fd9ce880324aaa05d8c6ee6b72b8bdb2",
+      "bytes": 1016
+    },
+    {
+      "path": "backend/CompZona.Api/Models/ChatMessage.cs",
+      "sha256": "96488282712568b68993fe036495bf609f35fcf679a4e1d277d2233f79703a3f",
+      "bytes": 593
+    },
+    {
+      "path": "backend/CompZona.Api/Models/ChatMessageDirection.cs",
+      "sha256": "d08a05741181e2c4e120ccc578a59d60e8b0f813c7fe4aada96619240e356c54",
+      "bytes": 138
+    },
+    {
+      "path": "backend/CompZona.Api/Models/ChatSession.cs",
+      "sha256": "7d30b3df9ffb232bc2bae6e9fbf0759966429eeac002215511c4b30d05fb024f",
+      "bytes": 554
+    },
+    {
+      "path": "backend/CompZona.Api/Models/NotificationJob.cs",
+      "sha256": "6fba177c0d81568eef36b63af97d8b9291c2aa27de92a6a90673a3a0fbde9e14",
+      "bytes": 431
+    },
+    {
+      "path": "backend/CompZona.Api/Models/Order.cs",
+      "sha256": "7e9f75342d089f8b97b50c9a1a2b42e95c560dea45168b770e164e3998f7a4b9",
+      "bytes": 1296
+    },
+    {
+      "path": "backend/CompZona.Api/Models/OrderChange.cs",
+      "sha256": "6872fdfd23030793c08e72701196066699ac4954f974cc2a06e10dac82cb7591",
+      "bytes": 431
+    },
+    {
+      "path": "backend/CompZona.Api/Models/OrderItem.cs",
+      "sha256": "3d74eddfa3961ff0830b64c09dc2bef872213fc73eacd00370666682a2cc462d",
+      "bytes": 545
+    },
+    {
+      "path": "backend/CompZona.Api/Models/Product.cs",
+      "sha256": "ddaa13d0b6c62511eeb96803ce72401034ce5b8b1073b1f793f4a148f8b62f37",
+      "bytes": 10520
+    },
+    {
+      "path": "backend/CompZona.Api/Models/TelegramPollingCheckpoint.cs",
+      "sha256": "3d9b98be64d1d3d857dc76a55288ae73a2a953325960b003d5dae46a90958751",
+      "bytes": 253
+    },
+    {
+      "path": "backend/CompZona.Api/Models/TelegramUpdateReceipt.cs",
+      "sha256": "d419894e726c7721360d47a63d98560f9b329e288606e6960e68d2a63b32dab4",
+      "bytes": 281
+    },
+    {
+      "path": "backend/CompZona.Api/Options/AdminAuthOptions.cs",
+      "sha256": "0cf40292a685716d20af0a0aedfceb4d46cb801a544e17376cb9b5c66fb5af0d",
+      "bytes": 273
+    },
+    {
+      "path": "backend/CompZona.Api/Options/JwtOptions.cs",
+      "sha256": "6ac69a5444537bce0d3246cd43a717f2b3066fcfaf40bdaaee0b1d493bb1c714",
+      "bytes": 261
+    },
+    {
+      "path": "backend/CompZona.Api/Options/TelegramChatOptions.cs",
+      "sha256": "f9ab11f7b5486b9c21646a0b833f0c640ec6a39e6e4af29fcd0d1e105d50838d",
+      "bytes": 232
+    },
+    {
+      "path": "backend/CompZona.Api/Options/TelegramOptions.cs",
+      "sha256": "2c2437c92933b06a63fc50b20d0b8b1aa61bc0934c81a5b28e792400a8c799ec",
+      "bytes": 206
+    },
+    {
+      "path": "backend/CompZona.Api/Program.cs",
+      "sha256": "1135b9e52214dd83dd1ce76f5b731ed5b9ab6f908c8b9e76978452375fdd2c81",
+      "bytes": 1189
+    },
+    {
+      "path": "backend/CompZona.Api/Properties/launchSettings.json",
+      "sha256": "3ac3272ca8fcb939363145462550f4ba84b3ea9f1e3554b7952fdcd352999c66",
+      "bytes": 1119
+    },
+    {
+      "path": "backend/CompZona.Api/Services/ITelegramChatService.cs",
+      "sha256": "d0fb697d9860ea63aba4621e6a9ac103b457e079fd717163d4e72c14ed500c72",
+      "bytes": 295
+    },
+    {
+      "path": "backend/CompZona.Api/Services/ITelegramService.cs",
+      "sha256": "487e1ab9bfc103a4cfac8279606a5a86970a5b4e7c663689142e8de840470735",
+      "bytes": 269
+    },
+    {
+      "path": "backend/CompZona.Api/Services/ITelegramUpdateSource.cs",
+      "sha256": "2bf402790851119d4fe67ed59e5cdbe3a679bb07d1746936fe9231330b5b4482",
+      "bytes": 174
+    },
+    {
+      "path": "backend/CompZona.Api/Services/TelegramChatService.cs",
+      "sha256": "748c47471ffdfa419c897a07b2e3b1c1147bb380138a4a979cf82a63320a719e",
+      "bytes": 2822
+    },
+    {
+      "path": "backend/CompZona.Api/Services/TelegramPollingService.cs",
+      "sha256": "705820764db3f6d7d6295e6949ee1ff4e3440b01f2fd1f21ab920665b4c0018b",
+      "bytes": 3192
+    },
+    {
+      "path": "backend/CompZona.Api/Services/TelegramService.cs",
+      "sha256": "27eefb01b358ce1c682646638981741bfc01e5beeb35837a1b15cb62d4ef639e",
+      "bytes": 8379
+    },
+    {
+      "path": "backend/CompZona.Api/Services/TelegramUpdateSource.cs",
+      "sha256": "f8faa5555870dc954cb410ce8b932465a6d46869aebb5615d26aec459b1db718",
+      "bytes": 411
+    },
+    {
+      "path": "backend/CompZona.Api/Usings.cs",
+      "sha256": "3d435f47313ccc92113203fe99fe7119f161a202c58794acaecb00f90f6a004f",
+      "bytes": 155
+    },
+    {
+      "path": "backend/CompZona.Api/appsettings.Development.json",
+      "sha256": "4c73e6633484bea7a0efe7aad73fc679108e7acf017dce53459cb055f9bb8a1d",
+      "bytes": 120
+    },
+    {
+      "path": "backend/CompZona.Api/appsettings.Production.json",
+      "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+      "bytes": 4
+    },
+    {
+      "path": "backend/CompZona.Api/appsettings.json",
+      "sha256": "0a930f505b704217834dd538ffb73556284a5c97ac7eea3235a9f340b9f999bb",
+      "bytes": 294
+    },
+    {
+      "path": "deploy/hardora-api.service",
+      "sha256": "b44de0231653f5ba2036dae058d8505a7e1ef8eda77dc1eae339947824b9201f",
+      "bytes": 707
+    },
+    {
+      "path": "deploy/nginx.conf",
+      "sha256": "1de16963a5ee5bcae7064532a2d22768363ed87289af59b98aea07643e38f767",
+      "bytes": 1743
+    },
+    {
+      "path": "deploy/receive-release.sh",
+      "sha256": "6f977faa877c23d5c8619f62aae4dff2677d91ef9f34f1147bf1e0abd30813e8",
+      "bytes": 2008
+    },
+    {
+      "path": "deploy/validate-release.py",
+      "sha256": "a28ac85b47334a70e131f73cf1b8c6b0b6ba120d299aa647875b012557517ccc",
+      "bytes": 2362
+    },
+    {
+      "path": "docs/architecture/ARCHITECTURE.md",
+      "sha256": "9f563f4f66e03971976af4e0d021573b00e6f9f5762d2d2144ddeed8158131af",
+      "bytes": 22254,
+      "sourceSha256": "87fff235d1911bcb48e11a6de423fbf3b84ecbeaa1e8c9b4de136ab91dc500f0",
+      "transformation": "Replace references to excluded private historical files with explicit notes; no application source changed"
+    },
+    {
+      "path": "docs/architecture/DECISIONS.md",
+      "sha256": "8618d38821aa0e660f1ade3e3caea1df4b10b37de7800222ff448078cdf28aff",
+      "bytes": 2636
+    },
+    {
+      "path": "docs/architecture/INITIAL_AUDIT.md",
+      "sha256": "e9e0c349ef9ce69384678c144d623e64561bb86427c2e1d536a6db0f5ed2bcf8",
+      "bytes": 4818
+    },
+    {
+      "path": "docs/architecture/MIGRATION_VALIDATION.md",
+      "sha256": "252eb6d118093bccf2b51b2b575928b9e2b51a7688f7b1edc58ede11e7bd7e89",
+      "bytes": 3246
+    },
+    {
+      "path": "docs/devops/CI_CD_ARCHITECTURE.md",
+      "sha256": "73dad4cb4fe0f7dae8b66e5d978df2f0b988fde0e2370becb0d95cd03af66225",
+      "bytes": 5827,
+      "sourceSha256": "6951fabd70bc27b79d0385a08fcd67ab11257fa5afff1e5c871147b48d315cc5",
+      "transformation": "Replace references to excluded private historical files with explicit notes; no application source changed"
+    },
+    {
+      "path": "docs/devops/DEPLOYMENT_RUNBOOK.md",
+      "sha256": "d49c6ea69ec10cad01edd1580ee47442b68e374917b8e326b1b330e8f0c0c40f",
+      "bytes": 7090
+    },
+    {
+      "path": "docs/publication/MEDIA.md",
+      "sha256": "7158834234a6addb7b1a370bc4ea355f0e46bd902321eaa21d4dbba87c63259d",
+      "bytes": 2590
+    },
+    {
+      "path": "docs/publication/MEDIA_PROVENANCE.json",
+      "sha256": "5ba550e4252589aea07dd195dc4839e77245872912a86b411b78335f346a0385",
+      "bytes": 24915
+    },
+    {
+      "path": "docs/publication/PUBLIC_RELEASE_CHECKLIST.md",
+      "sha256": "ef4aad4f7642a45ab56a7805a69275d2570e914ec5c2c86e61c811716759e8cc",
+      "bytes": 8078
+    },
+    {
+      "path": "docs/refactoring/PHASE_5_1_PUBLICATION_REMEDIATION.md",
+      "sha256": "3f9793485e059e5ef2deea6e91b12343a308351fbbee0c49135ffd8b47b72c4e",
+      "bytes": 17692
+    },
+    {
+      "path": "docs/screenshots/admin.png",
+      "sha256": "351debe30e2cd661a57c38459e856c34e032aaffca257d2721dbbd918b2d9714",
+      "bytes": 48723
+    },
+    {
+      "path": "docs/screenshots/cart.png",
+      "sha256": "3bc0210f7c214465d5785e67a03b82d7b171bb4b23d530fb711dec8d860bd2d4",
+      "bytes": 104337
+    },
+    {
+      "path": "docs/screenshots/catalog.png",
+      "sha256": "7214227cf09745eb32b3cc186b541a168512ba64ad49d3b02b825eb0223ab413",
+      "bytes": 204337
+    },
+    {
+      "path": "docs/screenshots/configurator.png",
+      "sha256": "cb286785d7048452f3bae49e97afe47fcb0accbb890c2cfe07ce99ceb1cae6d9",
+      "bytes": 185494
+    },
+    {
+      "path": "docs/screenshots/home-dark.png",
+      "sha256": "083e25f179dd8b7efbedc9c3cd7b7af6fb4d9efe704cbd89d4741acf33ec7313",
+      "bytes": 322212
+    },
+    {
+      "path": "docs/screenshots/home-light.png",
+      "sha256": "6d2dda1e134740c129e546c78face04cb4ec0b90ca4438445136916701b33010",
+      "bytes": 334275
+    },
+    {
+      "path": "docs/screenshots/product.png",
+      "sha256": "8b4f9f4d04ddb7e81cc0a4c4849f39eaaa81385577433d3321db4702aefba182",
+      "bytes": 322243
+    },
+    {
+      "path": "docs/security/ADMIN_AUTH_ARCHITECTURE.md",
+      "sha256": "6870311be79f69ea744137162827420bccb7817916756fbdae58b03d592aa8ff",
+      "bytes": 8399
+    },
+    {
+      "path": "docs/security/PHASE_5_SECURITY_AUDIT.md",
+      "sha256": "642c25a759339d24600fbd8a76c9383217590ba330fb3769b1842216142ad02d",
+      "bytes": 15222,
+      "sourceSha256": "8f1acdcc8ab5e9522848193a40085d44e3683d7d65ea05fbfad1fbf7f2146bb6",
+      "transformation": "Replace references to excluded private historical files with explicit notes; no application source changed"
+    },
+    {
+      "path": "frontend/.env.development",
+      "sha256": "7ca7541eb96da713cf4dbe606d60f7db3c5796e5b74215de5a8f6806805350e9",
+      "bytes": 41
+    },
+    {
+      "path": "frontend/.env.production",
+      "sha256": "7ca7541eb96da713cf4dbe606d60f7db3c5796e5b74215de5a8f6806805350e9",
+      "bytes": 41
+    },
+    {
+      "path": "frontend/.gitignore",
+      "sha256": "12b5802744f7edea2ccfa76907ec0ac3bf994f004aa6008a147e0f1b72013333",
+      "bytes": 347
+    },
+    {
+      "path": "frontend/README.md",
+      "sha256": "6e2db2f5ef068676ab9906e8734e26bab1c89dec453df67cad808d27f3f28753",
+      "bytes": 138
+    },
+    {
+      "path": "frontend/admin/.env.development",
+      "sha256": "1d757c5a8ae9354de66b7d0f8aa34e1305ff9333bdfbad6ea8d0a75acb95f771",
+      "bytes": 18
+    },
+    {
+      "path": "frontend/admin/.env.production",
+      "sha256": "7ca7541eb96da713cf4dbe606d60f7db3c5796e5b74215de5a8f6806805350e9",
+      "bytes": 41
+    },
+    {
+      "path": "frontend/admin/App.vue",
+      "sha256": "ba1914f4b1de3b52148d355a6b6d35a0ec1519c11e8883387dee461d02301b4f",
+      "bytes": 14595
+    },
+    {
+      "path": "frontend/admin/api.js",
+      "sha256": "e71ea2cd8a510fc6a6485bf6d9f65a261bef4d2101c9ff68c62b2236cd04c643",
+      "bytes": 2958
+    },
+    {
+      "path": "frontend/admin/components/EditorDrawer.vue",
+      "sha256": "dd9360ab850b39d6bd37e496aadc137ab967faed3c1d53258c49e4c4548d333f",
+      "bytes": 46845
+    },
+    {
+      "path": "frontend/admin/components/ExcelDrawer.vue",
+      "sha256": "8f553a8689632e5260e28734894bb6c74034e99571612c4a58d66b5b97c2faaa",
+      "bytes": 7170
+    },
+    {
+      "path": "frontend/admin/components/OrderDrawer.vue",
+      "sha256": "5b3248eb134163a674c84f0938ac5ecf5adfbe1e157fc0c30bb45beac4220fb3",
+      "bytes": 12269
+    },
+    {
+      "path": "frontend/admin/components/OrdersTable.vue",
+      "sha256": "82a7f1c1fe086b0069b5ecf75248f0a13dc233ce155695d8e79be6b01184d670",
+      "bytes": 6006
+    },
+    {
+      "path": "frontend/admin/components/PartsDrawer.vue",
+      "sha256": "a6bbb1a17bb03fb433beb1443b9372233fdec59e163849bca54736716723a4ba",
+      "bytes": 14057
+    },
+    {
+      "path": "frontend/admin/components/PeripheralsDrawer.vue",
+      "sha256": "40f0f93d7b79cd0e2623b055bbfa4c59b10188255a1ee7cef8af4b2acce99784",
+      "bytes": 42208
+    },
+    {
+      "path": "frontend/admin/components/ProductsTable.vue",
+      "sha256": "37f4c15feb8667959019c23a60cdf4fd20ead940a422d1d54fc65674d19ed701",
+      "bytes": 10062
+    },
+    {
+      "path": "frontend/admin/components/Sidebar.vue",
+      "sha256": "a6eb68a803d81401399ef5771e16668f784b54e66fd356fe4a45af4f7b0b6eec",
+      "bytes": 11897
+    },
+    {
+      "path": "frontend/admin/components/parts/CaseFields.vue",
+      "sha256": "766684cfef892796fa3a9e3ade6b622c406099304bd8d41f1421430a5abc1eb2",
+      "bytes": 11585
+    },
+    {
+      "path": "frontend/admin/components/parts/CoolerFields.vue",
+      "sha256": "998fa21facc070239dca2bebcb2d72bab5518b49303692d4b5ae263dbd7f0b6a",
+      "bytes": 17733
+    },
+    {
+      "path": "frontend/admin/components/parts/CpuFields.vue",
+      "sha256": "f759a0cdf5606c448f7eb0ba9546725aaf203a9c22aa453371de661438faf04e",
+      "bytes": 17809
+    },
+    {
+      "path": "frontend/admin/components/parts/FanFields.vue",
+      "sha256": "87a0ac396924d7aad7d7f2850ee7edb8505a3a26363b771ad3cb6f7fe6725fca",
+      "bytes": 13304
+    },
+    {
+      "path": "frontend/admin/components/parts/GpuFields.vue",
+      "sha256": "ca1e0424e1ae6cfc0564aaa81d3d302e48846e1c84867120e0ce72307a4bd10e",
+      "bytes": 16957
+    },
+    {
+      "path": "frontend/admin/components/parts/HddFields.vue",
+      "sha256": "faedbd0dade6d4b6101f1c89dd9eb8541987b7e25da8e1efea28812af139ffcc",
+      "bytes": 11612
+    },
+    {
+      "path": "frontend/admin/components/parts/MotherboardFields.vue",
+      "sha256": "1b01a3ecb70a031b42120a0dda459ebfa17773023bedecad41b70a69b3555f4c",
+      "bytes": 33387
+    },
+    {
+      "path": "frontend/admin/components/parts/PsuFields.vue",
+      "sha256": "f26dbf46df04c604dd4c2acccb087cb9df20395e5f981ae5076fe56cab4501f0",
+      "bytes": 13643
+    },
+    {
+      "path": "frontend/admin/components/parts/RamFields.vue",
+      "sha256": "d685730a3fd204172cb578f717f4d9b68cda1a05aee0ae186f6750c271805191",
+      "bytes": 15726
+    },
+    {
+      "path": "frontend/admin/components/parts/SsdFields.vue",
+      "sha256": "08bb16b1a1588b9a5b34349f44f347cfabcd2ce3232e5b54cf9216665423be5c",
+      "bytes": 15853
+    },
+    {
+      "path": "frontend/admin/components/peripherals/CablesFields.vue",
+      "sha256": "7d289ab167d4d927150ec032099849584b01ae64c7a1015db38d985a046b8635",
+      "bytes": 15892
+    },
+    {
+      "path": "frontend/admin/components/peripherals/HeadsetFields.vue",
+      "sha256": "fb98e0a225ab8217c8dc81bc79fbf5b4c6dbeeed1db8d9777dd9ff967dace065",
+      "bytes": 21111
+    },
+    {
+      "path": "frontend/admin/components/peripherals/KeyboardFields.vue",
+      "sha256": "2f1b3044dba2f7b7f207346965964af9b398c59bc207d6666194e79e9f59d687",
+      "bytes": 18951
+    },
+    {
+      "path": "frontend/admin/components/peripherals/MiscFields.vue",
+      "sha256": "69a8cb5615eac7649861d359fee8ccb6c505b20deb315a4f314801d1001b9df4",
+      "bytes": 8943
+    },
+    {
+      "path": "frontend/admin/components/peripherals/MouseFields.vue",
+      "sha256": "07efa961bf1b09ca84ae4b99ea44d04b159ec38e65bebcec5f94c90201655fc4",
+      "bytes": 15267
+    },
+    {
+      "path": "frontend/admin/components/peripherals/NetworkFields.vue",
+      "sha256": "af56d55bee1cf27bfdbe0f6105090e49796db6ef1a48f3ab4b6f73d1cbe19de5",
+      "bytes": 12727
+    },
+    {
+      "path": "frontend/admin/components/peripherals/PowerFiltersFields.vue",
+      "sha256": "e2f09763b9309265d061b55a7e0797ebde8ff05ec95565748a7c59cdab73db3b",
+      "bytes": 12847
+    },
+    {
+      "path": "frontend/admin/components/peripherals/SpeakersFields.vue",
+      "sha256": "1a2e9d7bbbb5f7203e593d5c6708e43146389a011dde92cf85591b4964d51d67",
+      "bytes": 17023
+    },
+    {
+      "path": "frontend/admin/components/peripherals/WebcamFields.vue",
+      "sha256": "002360cb04878d6dc8b3af7303c40b6ce24cb5bde91d165337c57f0c9ed60861",
+      "bytes": 16513
+    },
+    {
+      "path": "frontend/admin/features/adminToken.js",
+      "sha256": "2f48e643448ec63d7a641efdd00d1395596c82636fe6ac448d75914920db9da2",
+      "bytes": 665
+    },
+    {
+      "path": "frontend/admin/features/editorInventory.ts",
+      "sha256": "ce835df5560674904536ebb078b62e49a5f1439ce10efab26da670a0a57e871c",
+      "bytes": 627
+    },
+    {
+      "path": "frontend/admin/features/editorMedia.ts",
+      "sha256": "02e90a1a3ecd74e6bce7022d30084b777fd677b6c0ac3b2e94a5bccc2d7cfc76",
+      "bytes": 491
+    },
+    {
+      "path": "frontend/admin/features/importExport/useExcelTransfer.ts",
+      "sha256": "2c486d54d1a2fc03bfe9b3ce02ea5c3dc4d2ff11bedaf1ae7dc52d7aefba1408",
+      "bytes": 2205
+    },
+    {
+      "path": "frontend/admin/features/orders/orderPresentation.js",
+      "sha256": "ead7a16616e0967f9f69900d28fb8effbfd83415410bd1671f4ba2d090841837",
+      "bytes": 688
+    },
+    {
+      "path": "frontend/admin/features/partFields.ts",
+      "sha256": "9d55455a740518d9ad780fac4b3609f6e3e9b1ae2887742b64ef8f2dfbefb436",
+      "bytes": 1733
+    },
+    {
+      "path": "frontend/admin/features/peripheralProductForm.ts",
+      "sha256": "afd93c78d04cbf6b2ae4ab46ef4a05702ace36ff89cbb29e9cf20487ae096239",
+      "bytes": 5090
+    },
+    {
+      "path": "frontend/admin/features/products/editorControls.ts",
+      "sha256": "efc572dfe752e67f512cd5f391db907ea98d03b3c55f19dc3a77367946caf87d",
+      "bytes": 1871
+    },
+    {
+      "path": "frontend/admin/features/products/editorImages.ts",
+      "sha256": "85ffe2c4b34439235eb132f4dcc719fa3de79f05f3451e5d407a0a383f00a57e",
+      "bytes": 509
+    },
+    {
+      "path": "frontend/admin/features/products/partProductForm.ts",
+      "sha256": "8dc25b70d0fe496fb00b363f6e13fde1766f84a454f76cc93ecfe740f0977a64",
+      "bytes": 4339
+    },
+    {
+      "path": "frontend/admin/features/products/productErrors.js",
+      "sha256": "686305b58e2c1a62aecf4d337e1dcd514eaae9bb7f61eb6540e368d606158c6d",
+      "bytes": 244
+    },
+    {
+      "path": "frontend/admin/features/products/productPatch.ts",
+      "sha256": "3bdbb454822a833d9eacc7c5149e2adef1a3ee0d5b38d7211e182769d00a6003",
+      "bytes": 936
+    },
+    {
+      "path": "frontend/admin/features/products/systemProductForm.ts",
+      "sha256": "56e284b9d0f33286e6ef37602620ee7ec0794bfc973a8bce35f54bb92c441035",
+      "bytes": 3775
+    },
+    {
+      "path": "frontend/admin/features/products/systemProductOptions.ts",
+      "sha256": "db6325086c25512ba84343068f28851899b62593a87fa03daa8eace82417a7bd",
+      "bytes": 5523
+    },
+    {
+      "path": "frontend/admin/features/products/useFieldLabels.js",
+      "sha256": "668fe87d5d3ff57e58dcb4ff40f7499072404cdc9fd7186cc00937b269c89bdc",
+      "bytes": 779
+    },
+    {
+      "path": "frontend/admin/features/products/useProductEditorSession.ts",
+      "sha256": "13f54d8a204e1187e554cb0dfe3e4b6549f62b62b91afb2d80ffaa311b79ebd2",
+      "bytes": 4077
+    },
+    {
+      "path": "frontend/admin/features/products/useProductImages.ts",
+      "sha256": "3bbe7d027f4435a8bf2d7de0d0235231b8ef667e0cc99d8c1f9746fcc3612316",
+      "bytes": 2611
+    },
+    {
+      "path": "frontend/admin/features/products/useSystemProductImages.ts",
+      "sha256": "8dbb69f50baed54005912564593af57f1ab44e0de1494883a5ca5f68c957c08c",
+      "bytes": 1467
+    },
+    {
+      "path": "frontend/admin/features/systemProductPayload.ts",
+      "sha256": "88a0aac0e3192236c2775c247cc0d22eb6f09fc93d4f688c0630dd69a520686a",
+      "bytes": 1445
+    },
+    {
+      "path": "frontend/admin/features/useAdminCatalog.ts",
+      "sha256": "6c13bcb66021c010d9ecaf1bd7770e94d9adbc0d1d469d12b2e2c2300549418d",
+      "bytes": 3170
+    },
+    {
+      "path": "frontend/admin/features/useAdminSession.ts",
+      "sha256": "e1b5390344a067d0203517ca33c5a99e646562a1e4cce7925013cc59d3bd1a88",
+      "bytes": 3304
+    },
+    {
+      "path": "frontend/admin/features/useOrderEditor.js",
+      "sha256": "9ee6aba224e609907680ede366eb31a4905056437c9836088b2ec44049e746de",
+      "bytes": 2097
+    },
+    {
+      "path": "frontend/admin/index.html",
+      "sha256": "3764cf0ca59cdb2523ce1dde3e1012a6cb8ecbb7265e28fb8279920116abd1e9",
+      "bytes": 670
+    },
+    {
+      "path": "frontend/admin/main.js",
+      "sha256": "41ec70daca02d85c0a69e29dcab9eef33b091ff4c95a261e6d0158fe2283c13c",
+      "bytes": 301
+    },
+    {
+      "path": "frontend/admin/package-lock.json",
+      "sha256": "fc3c1ff54f5ce44d6649407aa75449c9a14229e5822c0fc9b6b8c2b0a5ab9eb9",
+      "bytes": 44772
+    },
+    {
+      "path": "frontend/admin/package.json",
+      "sha256": "e12cd2b8487ec66a5044b886fd5f5a937467c4c454135c00f41d64f2f0e7a8b9",
+      "bytes": 326
+    },
+    {
+      "path": "frontend/admin/styles.css",
+      "sha256": "43c0a652775da9c735bb98b38ae44aa55ae56fd917bcbea2d3cd28b59da13211",
+      "bytes": 7811
+    },
+    {
+      "path": "frontend/admin/themeBootstrap.js",
+      "sha256": "53fea4464b508db3cf5ee3b3316f8a918b526a81d3c6c9c4e6205f61ca678590",
+      "bytes": 117
+    },
+    {
+      "path": "frontend/admin/vite.config.js",
+      "sha256": "34dd2d64c10c69a83075dd9c42ef010640048ec3a53ec202a5e657e4b86a2642",
+      "bytes": 1557
+    },
+    {
+      "path": "frontend/eslint.config.js",
+      "sha256": "dfb0dd4fc2fc771a7bdd55423aa91d75948d7cc2390f2fe02bb680b4c77830b3",
+      "bytes": 1036
+    },
+    {
+      "path": "frontend/index.html",
+      "sha256": "4dfd6cce3c6000ab043f0fe28ce6f2c31f3eb44a5492560ae21d35bdf3aac8f1",
+      "bytes": 2115
+    },
+    {
+      "path": "frontend/jsconfig.json",
+      "sha256": "ab7e2ad98bd911476d1a386daa24b3ec90bb1988f1c4073e7c59e506e0f7ada8",
+      "bytes": 351
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "caf3c087befcd594eae23b133367e6218503f39c9fb4a45b448cc8f0b3074d7b",
+      "bytes": 100824
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "cb62bbb6758ba8475bc695cee81ba9e9da9d97538a57c66382a079e164b67731",
+      "bytes": 1356
+    },
+    {
+      "path": "frontend/playwright.config.js",
+      "sha256": "f8a2d1a1242c78dd18af075314f593f6b34dd90ba62a1b2074863015d3eeadf8",
+      "bytes": 554
+    },
+    {
+      "path": "frontend/playwright.live.config.js",
+      "sha256": "4a8ab0820d7140a2a76ada6b00422b24bb9c3567c0924b81a081e96a33ed4efc",
+      "bytes": 981
+    },
+    {
+      "path": "frontend/playwright.publication.config.js",
+      "sha256": "1dd13396a335cbf6a2b2fa413aeeaf0795da9e231ecc2a65ade679debb349e85",
+      "bytes": 198
+    },
+    {
+      "path": "frontend/playwright.visual.config.js",
+      "sha256": "f98abb79e88996eef7dcbe4a2bc90625a4a61420c22728f9aecc489a96cfb9bf",
+      "bytes": 634
+    },
+    {
+      "path": "frontend/public/css/style.css",
+      "sha256": "5288607010dc8a57799f0205ac74ef02b54733cb69d023ba76a316a568d8d107",
+      "bytes": 9520
+    },
+    {
+      "path": "frontend/public/hardora-mark.svg",
+      "sha256": "1f6044e7ecf132f9898c11d8264930f203c0ec7f1e0e1f9960e5c6ee412c23e6",
+      "bytes": 301
+    },
+    {
+      "path": "frontend/public/icons/hardora-placeholder.svg",
+      "sha256": "a0a838f8d2406c3d24ee6e08ff5e571b2fa3877c1851d6d7cb2c93e5126c7423",
+      "bytes": 879
+    },
+    {
+      "path": "frontend/public/icons/ui/cable.svg",
+      "sha256": "765698bdce53ff7a9a1f7a3195c372f7afeb94a34067425dd8bf5663344ef9f4",
+      "bytes": 269
+    },
+    {
+      "path": "frontend/public/icons/ui/camera.svg",
+      "sha256": "b6ab7d4dce3b79758b5421c4d79db790594e94924c1fd06152841360af1099e8",
+      "bytes": 298
+    },
+    {
+      "path": "frontend/public/icons/ui/compare.svg",
+      "sha256": "6df72b38e13d7c09cae49257f6a8271d2ecc1b872d4ad3487c3485322e8ca63f",
+      "bytes": 240
+    },
+    {
+      "path": "frontend/public/icons/ui/computer.svg",
+      "sha256": "c2092e6975fb53e41e0bb2acff2e5db7a96bdd98de05a4473196d5a742a103fd",
+      "bytes": 315
+    },
+    {
+      "path": "frontend/public/icons/ui/cooling.svg",
+      "sha256": "29dac8e6a383c4cbb4bcaede0b5b41c9310ba577b93ab6321843a307394786cb",
+      "bytes": 396
+    },
+    {
+      "path": "frontend/public/icons/ui/delivery.svg",
+      "sha256": "78135325495dd6d5c08c0d3678fe744c1eab2827ca2b6fdbdfee03b30396de2a",
+      "bytes": 253
+    },
+    {
+      "path": "frontend/public/icons/ui/description.svg",
+      "sha256": "975a30520f87dd379d3e428379a46d3ca6647f19a4ca84ea9b83476db049e9b1",
+      "bytes": 274
+    },
+    {
+      "path": "frontend/public/icons/ui/disk.svg",
+      "sha256": "d52dc2048294ce92f2b1c39cb0789320ee142919c0be1efe28b933c27fecf01b",
+      "bytes": 303
+    },
+    {
+      "path": "frontend/public/icons/ui/graphics.svg",
+      "sha256": "6b474b4273b4386db2b447db5ad02dc489196c5aeaeb52c82f491ab3badf7697",
+      "bytes": 313
+    },
+    {
+      "path": "frontend/public/icons/ui/heart.svg",
+      "sha256": "1e122c5f9c54d065e477072af09998e1d77e0ce717a149f1130190244d3c67c8",
+      "bytes": 245
+    },
+    {
+      "path": "frontend/public/icons/ui/memory.svg",
+      "sha256": "20b54b14d563b0d1ea7b9f808ed019bfcb7a1a6421ba0f2876671eb30d1cd875",
+      "bytes": 331
+    },
+    {
+      "path": "frontend/public/icons/ui/message.svg",
+      "sha256": "662b29de4d2679eefdb6fc6e63cb4458a2c9fa79bdcb4392391e62e4acfbf030",
+      "bytes": 230
+    },
+    {
+      "path": "frontend/public/icons/ui/motherboard.svg",
+      "sha256": "7f8973a2d0294b78cd4d4e4f6d896a48d21daf40155c12427dbc6315e43b1518",
+      "bytes": 322
+    },
+    {
+      "path": "frontend/public/icons/ui/payment-card.svg",
+      "sha256": "9f365176537315594eb3a71e27b49a818f558159990b7f91b5047f076faf46b9",
+      "bytes": 268
+    },
+    {
+      "path": "frontend/public/icons/ui/phone.svg",
+      "sha256": "7c672ea2fc15f49bd1cccb724a0219534d6036d8bceb0b53729b1dc0d4443591",
+      "bytes": 253
+    },
+    {
+      "path": "frontend/public/icons/ui/power.svg",
+      "sha256": "4a4b464052211be2cfd0e9e19adc4d61086deceb5ca44bbf39f43cd32f70b780",
+      "bytes": 306
+    },
+    {
+      "path": "frontend/public/icons/ui/processor.svg",
+      "sha256": "2a3475442842661be19a3a52341c36e0ff8b5a30a1c012124455c2a9e6808085",
+      "bytes": 310
+    },
+    {
+      "path": "frontend/public/icons/ui/shield.svg",
+      "sha256": "857ba3219ef647f1aacd433cfee5b1fe71e46730b4cbe8ce1e4ac4b317673767",
+      "bytes": 251
+    },
+    {
+      "path": "frontend/public/icons/ui/sliders.svg",
+      "sha256": "696f161b74bfda93384aedc092c7b06302c4f7166a50e71486ced6d887094be4",
+      "bytes": 329
+    },
+    {
+      "path": "frontend/public/icons/ui/software.svg",
+      "sha256": "5210194d4e4d7c32543469fc94799dd523da82c43416639627d91527778cda40",
+      "bytes": 287
+    },
+    {
+      "path": "frontend/public/icons/ui/speed.svg",
+      "sha256": "34ac4e6fd6e2784b32c8c4a946274f8562a4ab44fbddb1965f4488cb55a28a2e",
+      "bytes": 289
+    },
+    {
+      "path": "frontend/public/icons/ui/ssd.svg",
+      "sha256": "a9a81ec2ee7da144a488c5ec9ad7003d4a8a3715297cbc6ab487b22e9808cfc0",
+      "bytes": 288
+    },
+    {
+      "path": "frontend/public/icons/ui/tuning.svg",
+      "sha256": "a0f692ae7c46f6f94a9b99410d5dfb078e20a472d988dda082114e853066f471",
+      "bytes": 382
+    },
+    {
+      "path": "frontend/public/icons/ui/wallet.svg",
+      "sha256": "c2ecaaf165fd6de008480e043134ae2d5d7fa7005823819cb6c3beb2aaed33bb",
+      "bytes": 281
+    },
+    {
+      "path": "frontend/public/icons/ui/wifi.svg",
+      "sha256": "4507f28d44f218ffe2789458d3cde4a31ff5ff01c1116e85b2bb39b1d66b5f18",
+      "bytes": 283
+    },
+    {
+      "path": "frontend/public/images/hardora-studio.png",
+      "sha256": "b5cba52cd66de5fd9f11803273d49b774b15452fa7d0795315124bfc5044acff",
+      "bytes": 1687517
+    },
+    {
+      "path": "frontend/public/robots.txt",
+      "sha256": "a79328bc13b7a0e08a7e5bcdd23c542b6e2ec79fb29c8af4813a55af7336919f",
+      "bytes": 172
+    },
+    {
+      "path": "frontend/public/sitemap.xml",
+      "sha256": "074154924351e0a0df3efb95d22122e9fb959bcdc8eef4f4757ef9ec01a7e9ab",
+      "bytes": 1593
+    },
+    {
+      "path": "frontend/shared/apiClient.js",
+      "sha256": "b54449b9328ffc45fa7414e1fa45fba39889842c07d38b25364a3cda9d50b390",
+      "bytes": 2314
+    },
+    {
+      "path": "frontend/shared/async/orderedQueue.js",
+      "sha256": "24943463c51c65fa3fc220b08a448ebe48be9f38bfa4afc9dc375812ff6d7fa3",
+      "bytes": 332
+    },
+    {
+      "path": "frontend/shared/async/requestGate.js",
+      "sha256": "9b1c8616f84dbf3ba9772e5b8fc1d0fd3b088dfe448045b2b95108bc929c1dc9",
+      "bytes": 611
+    },
+    {
+      "path": "frontend/shared/brand.js",
+      "sha256": "c9ca55a68922aa17195a083d98e6a29ea281347895cd2a3ee523e71300b5aef0",
+      "bytes": 300
+    },
+    {
+      "path": "frontend/shared/catalogProduct.js",
+      "sha256": "ec4e39cc92fa46cfeef1141d55772ba7a011060c66d9a51d36e109bb0c1b3fd1",
+      "bytes": 1689
+    },
+    {
+      "path": "frontend/shared/contracts/catalog.ts",
+      "sha256": "556dad5e83c4940aec9c36badacbdf093dad1e4d6ef21aca89a237376287c959",
+      "bytes": 1529
+    },
+    {
+      "path": "frontend/shared/imageFallback.js",
+      "sha256": "0f95fce1698be0bf725443c9e358186547a69ce1c960b366f04420e7cde8ab5c",
+      "bytes": 755
+    },
+    {
+      "path": "frontend/shared/productPricing.js",
+      "sha256": "0f351789c34f98617bb3d613e7906f9eb8987743241b173d85cb72ac3462d367",
+      "bytes": 1863
+    },
+    {
+      "path": "frontend/shared/publicationMode.js",
+      "sha256": "086c825d616979eafe2cc20fdd6422829c3f7b3314dd12fad73299ab64f55ddc",
+      "sourceSha256": "6bc984f26396f2673abc0cc4380c3851072fa48b5bf48c6c952b135a71acf03b",
+      "bytes": 37,
+      "transformation": "Enable explicit portfolio/demo notice in both candidate SPAs; private runtime unchanged"
+    },
+    {
+      "path": "frontend/shared/theme.css",
+      "sha256": "85398269a6d6099415c2a79e0e8c1b27c8828650c2e7db5e373d91225d23400d",
+      "bytes": 13431
+    },
+    {
+      "path": "frontend/shared/themeBootstrap.js",
+      "sha256": "5554ef6397d12795c46028e8568ba5c3666d064899efa3eed817ce55f3b832e6",
+      "bytes": 337
+    },
+    {
+      "path": "frontend/shared/themePreference.js",
+      "sha256": "1fccdd402d5022213115e8a9650e14ad3b7941f85af8573b717bb5986e1c8393",
+      "bytes": 614
+    },
+    {
+      "path": "frontend/shared/ui/PublicationNotice.vue",
+      "sha256": "41e8dfc8c6982adf423a0983a12b653a636846cad0188be3bf1af54b099e481c",
+      "bytes": 778
+    },
+    {
+      "path": "frontend/shared/ui/ThemeToggle.vue",
+      "sha256": "e12cb37c4507b900b33740f63ace7acde7a0db4240166db2c7196d57d01b2e50",
+      "bytes": 2143
+    },
+    {
+      "path": "frontend/shared/ui/scrollLock.js",
+      "sha256": "103d4873fd2ef2c4ccffd57b6f934d7d97f8becc2b163e24978b8fd223c4c78d",
+      "bytes": 1154
+    },
+    {
+      "path": "frontend/shared/ui/useDialogFocus.js",
+      "sha256": "9ee2d08bb49750c762546539c8ac9d947c0d447935a796d776daccf33d9f8bb1",
+      "bytes": 2157
+    },
+    {
+      "path": "frontend/src/App.vue",
+      "sha256": "aa5b5da940fa9960272fa1cea12631fd651a7ebd539c7d7baa180f1c2ebacaa4",
+      "bytes": 510
+    },
+    {
+      "path": "frontend/src/api.js",
+      "sha256": "7e44992cc3d3fba5b11ebdde329f663f9be858734b769fc6aba39e831fbe2048",
+      "bytes": 1582
+    },
+    {
+      "path": "frontend/src/api/chat.js",
+      "sha256": "095c950aa9ed6045dbf7f4aa1f29bb4a43db7b78c8ee4eecb71c13c1158c562f",
+      "bytes": 484
+    },
+    {
+      "path": "frontend/src/components/CategoryPaths.vue",
+      "sha256": "694eeaa1aec146fc020bc3451fceb5d0c2ca77ac8230dd03b44f7cbec42237a6",
+      "bytes": 2331
+    },
+    {
+      "path": "frontend/src/components/HeroSliders.vue",
+      "sha256": "fa98992214140aebb2f69bc51ca348c7d4748a30d266aab9898a5874dec91d9e",
+      "bytes": 12402
+    },
+    {
+      "path": "frontend/src/components/HomeGrid.vue",
+      "sha256": "0e3378ca17f3b7db23c48fb80f5edd9f29a86622abd95f95e6a8f04e0a2c45d4",
+      "bytes": 16940
+    },
+    {
+      "path": "frontend/src/components/PartCard.vue",
+      "sha256": "e8141a86fb5e43df1af005fc451ea22eeba2b22bb67db8f50f23fce43d004e33",
+      "bytes": 8646
+    },
+    {
+      "path": "frontend/src/components/PartsGrid.vue",
+      "sha256": "58af9ff2cd1868622011321e65be3370e1af561bcf111214da5228696db8cf4b",
+      "bytes": 9686
+    },
+    {
+      "path": "frontend/src/components/SearchBar.vue",
+      "sha256": "6afe099bb25d87a7a9edcb4ccd18894da14fa670df4fbd103d0a3834f9383220",
+      "bytes": 4679
+    },
+    {
+      "path": "frontend/src/components/SimilarProducts.vue",
+      "sha256": "75fd93180388445af1577db077f56bc025c67b2a7b95c3737e88bf2420e64d41",
+      "bytes": 13276
+    },
+    {
+      "path": "frontend/src/components/SiteFooter.vue",
+      "sha256": "c1137b4585c545c3e0d4455dff5d007786d9f15af2b63c8b4e0d7104bed3084c",
+      "bytes": 12862
+    },
+    {
+      "path": "frontend/src/components/SiteHeader.vue",
+      "sha256": "f9967e2453f7d6e591cb99af8e3bd9d282399b084a0a41b4af593541596ae536",
+      "bytes": 12323
+    },
+    {
+      "path": "frontend/src/components/SystemsGrid.vue",
+      "sha256": "d4515d9c602b1a2d3c78b79fa7eb327d110a41f5702ba6197db62d48b2d1082a",
+      "bytes": 19244
+    },
+    {
+      "path": "frontend/src/components/chat/SiteChatWidget.vue",
+      "sha256": "9aa4d408ed6553fefec8c262747a788efb3e1e20f6eccb6ec4fc4ec2c048a6e1",
+      "bytes": 13590
+    },
+    {
+      "path": "frontend/src/components/peripherals/PeripheralCard.vue",
+      "sha256": "ffc3a20ea16bed3636ec18cb06243607f24bb13641a2a06e9dd0fa0ee23ecefa",
+      "bytes": 8643
+    },
+    {
+      "path": "frontend/src/components/peripherals/PeripheralsGrid.vue",
+      "sha256": "a462811e951efd725ab0bd30b550e7270281a094eabf51d80078c5ddb0e18b19",
+      "bytes": 10116
+    },
+    {
+      "path": "frontend/src/components/ui/ToastHost.vue",
+      "sha256": "66d61cd4e996ae543498e48204360330c00fbc321f323d3ba75d5f1469fea8a9",
+      "bytes": 7298
+    },
+    {
+      "path": "frontend/src/composables/useSiteChat.js",
+      "sha256": "82e626d8db0b6be450393234f7849fdb871f692b5b2223356829377644a1a1f9",
+      "bytes": 6284
+    },
+    {
+      "path": "frontend/src/composables/useToast.js",
+      "sha256": "33e5d6bce93c7e4f9de2455fbe9ca3367eff26c62e743b39be351c9067c91855",
+      "bytes": 1642
+    },
+    {
+      "path": "frontend/src/config/publicContact.js",
+      "sha256": "9696fa4742bb0d340720814617560fcc1cd9ed4aa5aeb3825a9419e361d265f4",
+      "bytes": 642
+    },
+    {
+      "path": "frontend/src/env.d.ts",
+      "sha256": "92aa11d9204ef9e39013918f0da80855e69d1204e11b1e221a3d04f2094b3ec3",
+      "bytes": 191
+    },
+    {
+      "path": "frontend/src/features/catalog/cardDisplay.js",
+      "sha256": "af15c738aa3481af5435e531762f4261a9c9efa3e0d4b63fc7e2c896620f0d3d",
+      "bytes": 2416
+    },
+    {
+      "path": "frontend/src/features/catalog/catalogCardModels.js",
+      "sha256": "04c86736684365bb9b705e8cebe450e0f81ac1163a0cc96f359b60213081a66a",
+      "bytes": 9819
+    },
+    {
+      "path": "frontend/src/features/catalog/catalogQuery.js",
+      "sha256": "39270e55a48032eefb67c64a610e4ca349b10845b78d2802d8b3bd3b5c17e49d",
+      "bytes": 681
+    },
+    {
+      "path": "frontend/src/features/catalog/similarQuery.js",
+      "sha256": "bd05cd0920ad23437a4825a267ce9dc0ab84e3979c2e156e00faa3255f6527ea",
+      "bytes": 476
+    },
+    {
+      "path": "frontend/src/features/catalog/useCardPresentation.js",
+      "sha256": "47de24987968d4de14a560e093b0f858f91d39d9ecf3e168fc2d176354702d67",
+      "bytes": 920
+    },
+    {
+      "path": "frontend/src/features/catalog/useCatalogFilters.ts",
+      "sha256": "276d026fb136acc5514f5b5d953c8ae3117109918c0869ae547923fdacc70491",
+      "bytes": 5637
+    },
+    {
+      "path": "frontend/src/features/catalog/useCatalogPaging.js",
+      "sha256": "57c19b82c16bfb0264808152a80c6b6e2e49e06e4c0ff3a2e4b5577ac7face7d",
+      "bytes": 2043
+    },
+    {
+      "path": "frontend/src/features/catalog/useCatalogSearch.js",
+      "sha256": "9a2cfae9bc623012ff2186b7061f468a737e6372f826e4729ec0e0719de33a23",
+      "bytes": 720
+    },
+    {
+      "path": "frontend/src/features/catalog/useFeaturedProducts.js",
+      "sha256": "b2ad4e2f783b18ad262cb641fa2fbab497cedc721d8c77d454987e491a3b75e5",
+      "bytes": 1038
+    },
+    {
+      "path": "frontend/src/features/checkout/form.js",
+      "sha256": "3a879415b77cea8ac019171d9e0f951f7370f1f429830558cdd2b3c56dab082c",
+      "bytes": 2774
+    },
+    {
+      "path": "frontend/src/features/checkout/idempotency.js",
+      "sha256": "82f7fe718313ebd1cf002a8125323a69e983b97922fffdd907414d709606734c",
+      "bytes": 1340
+    },
+    {
+      "path": "frontend/src/features/checkout/useCheckout.js",
+      "sha256": "592893ec080a35c7650f8e7d22293ea330440e26481c4fb4393afe960e333b37",
+      "bytes": 5058
+    },
+    {
+      "path": "frontend/src/features/checkout/useCheckoutQuote.js",
+      "sha256": "4bab022f6acfa85e2518ed5b62af54577e748c49c5178ff5c802c799636548da",
+      "bytes": 2108
+    },
+    {
+      "path": "frontend/src/features/checkout/useCheckoutSteps.js",
+      "sha256": "7b900506f3ea31a0aa6c5c80806e6210c8df7715937422fa27d9701d0eb2fca9",
+      "bytes": 1186
+    },
+    {
+      "path": "frontend/src/features/configurator/groups.js",
+      "sha256": "f17a6e541b66136f8b524c9428e7cbb0c8b223116f93af4de8fe63b16b3c84f7",
+      "bytes": 1020
+    },
+    {
+      "path": "frontend/src/features/configurator/partProduct.js",
+      "sha256": "0f4c622818eaad8cecd3b5ddb7ccd305a7b62b4a26a4ac16514b5c5912982d6e",
+      "bytes": 6099
+    },
+    {
+      "path": "frontend/src/features/configurator/pickerItems.js",
+      "sha256": "125bcab1377715d73a5137f622a3db225d2f938f0cbbf58ca24756c370f280b7",
+      "bytes": 599
+    },
+    {
+      "path": "frontend/src/features/configurator/useBuildSelection.js",
+      "sha256": "865c172c55352f4475b6353752815b0691581806d6576b5a8535dd618f392fe1",
+      "bytes": 3847
+    },
+    {
+      "path": "frontend/src/features/configurator/useConfigurator.js",
+      "sha256": "e860aac901364a64ef940e160eb1361673dbdc688e4ca0aea3e751238e6bfd08",
+      "bytes": 2562
+    },
+    {
+      "path": "frontend/src/features/configurator/useConfiguratorCatalog.js",
+      "sha256": "05b4e6060c0563a7de4ac826ffbc24d31903e810faefe42b27a54eae14a483b2",
+      "bytes": 2926
+    },
+    {
+      "path": "frontend/src/features/products/productSeo.js",
+      "sha256": "72fcc793c5852a2066759797259fd484b7982f18f6fd3ab2194617dcc6d2f9ee",
+      "bytes": 4940
+    },
+    {
+      "path": "frontend/src/features/products/reviewContent.js",
+      "sha256": "bb294de6cb1a5dda84af9ad59d15c0fe7861207134054cbd434046a60b9696ba",
+      "sourceSha256": "79364209069edfd0f776e88c3b1143dc2b67a028059e7e24b2ed2c0af7a9c9f4",
+      "bytes": 3766,
+      "transformation": "Replace unverified historical review text/photos with explicitly synthetic demo records; private application unchanged"
+    },
+    {
+      "path": "frontend/src/features/products/useImageViewer.js",
+      "sha256": "bf62aea44e8e399b1b3408f3a5092cc4e7598e5ddfe88ab5be0103bcaccec4f2",
+      "bytes": 1723
+    },
+    {
+      "path": "frontend/src/features/products/useProductCartActions.js",
+      "sha256": "1b67bb665e84c560e1ffb60e0341734f39dd75951e4b7280887e8c45428757cb",
+      "bytes": 744
+    },
+    {
+      "path": "frontend/src/features/products/useProductDetails.js",
+      "sha256": "8bfb0c2565f889fa0c9bd841c49572e6b75b8edd67734a8fba08608ae6328d2a",
+      "bytes": 1914
+    },
+    {
+      "path": "frontend/src/features/products/useProductReviews.js",
+      "sha256": "9e64aa9f4500dbf08fa90c5fef967e8ded834fabf9bc1c1eef32e1e6f09a5706",
+      "bytes": 3285
+    },
+    {
+      "path": "frontend/src/features/products/useProductSpecifications.js",
+      "sha256": "368d740b7b6fbd34a1bf0385f14234821b4a891520a40aade05db31a0f31d8ae",
+      "bytes": 15225
+    },
+    {
+      "path": "frontend/src/features/products/useRelatedProducts.js",
+      "sha256": "64ffcbe0251d2de6cc54bdd3cd2fc14672ef134ce6b668b5f38e7c1f34174498",
+      "bytes": 1357
+    },
+    {
+      "path": "frontend/src/features/savedProducts/comparisonProduct.js",
+      "sha256": "9513c3393f958d6ea46a8cd661d53c0d2b9f790ab769635ee9b7a4c3d74a49e4",
+      "bytes": 2817
+    },
+    {
+      "path": "frontend/src/features/savedProducts/favoriteProduct.js",
+      "sha256": "233934ce4d64eb485d35b6b24d687af37dc7ab9aa1231ae9e43b332d7af5a347",
+      "bytes": 1377
+    },
+    {
+      "path": "frontend/src/features/savedProducts/storage.js",
+      "sha256": "a981ac263bf06d913c29ab5769045bf034753e2dc173e94c0a5f308185987f95",
+      "bytes": 1487
+    },
+    {
+      "path": "frontend/src/features/savedProducts/useComparisonProducts.js",
+      "sha256": "658055f9b2157da7c9c53e5d74a5f9ccfb2e847c6cf2603593e2e5186779fecc",
+      "bytes": 1684
+    },
+    {
+      "path": "frontend/src/features/savedProducts/useSavedProductState.js",
+      "sha256": "7f031b0bd9fb2b7a944403a80fe0fee7697d37232427ee534572c1a3e32f89fb",
+      "bytes": 1485
+    },
+    {
+      "path": "frontend/src/global.d.ts",
+      "sha256": "d554b7bf58d7ae8c70248ee962482211641fb8c18c44c3a27219dc31eb7de6ba",
+      "bytes": 6891
+    },
+    {
+      "path": "frontend/src/main.js",
+      "sha256": "ecb8128ed3c35da49196a3a1c6372736ee602227c037776a18eea28b7b2d6e7b",
+      "bytes": 374
+    },
+    {
+      "path": "frontend/src/pages/About.vue",
+      "sha256": "36b40594b52f9ff5101b326fb27282907510890c44941b771daa2e001687ffe7",
+      "bytes": 15676
+    },
+    {
+      "path": "frontend/src/pages/Account.vue",
+      "sha256": "e7edfbe4585541b1560caede700c04397a341e2a45f96f3879edb2df53b1ec5c",
+      "bytes": 22849
+    },
+    {
+      "path": "frontend/src/pages/Cart.vue",
+      "sha256": "389065e6bc5dd4f61dcdb976fb577bd5e7a819ae557616c87f5455063990600c",
+      "bytes": 43751
+    },
+    {
+      "path": "frontend/src/pages/Confidentiality.vue",
+      "sha256": "86d204432a45d661357f4510389cb2a367817e0685ea04400276ada83e0c29e9",
+      "bytes": 7150
+    },
+    {
+      "path": "frontend/src/pages/Configurator.vue",
+      "sha256": "d6b461fafd00dc026b572e83f839a24c7821e4187dda7ef76ac0f81934c0bee6",
+      "bytes": 31042
+    },
+    {
+      "path": "frontend/src/pages/Contacts.vue",
+      "sha256": "24da36b4f4b3040777e47ab94079d39b2af71a37069d960b7d5fbbe7e61224c1",
+      "bytes": 16845
+    },
+    {
+      "path": "frontend/src/pages/Delivery.vue",
+      "sha256": "df8b7cd8fa453ec6bb2f46a5a24ec32448709009504924e202b6b61fbde37f41",
+      "bytes": 11792
+    },
+    {
+      "path": "frontend/src/pages/Favorites.vue",
+      "sha256": "60dc0b6c09ba3df71a80a07bb5c32638a5eb6861026022dbed7774b0599ba3fd",
+      "bytes": 15590
+    },
+    {
+      "path": "frontend/src/pages/Home.vue",
+      "sha256": "811aade4fefea4fad120e2e2fb76a4ff22f53637d12fa6173beb228b5df2ae97",
+      "bytes": 13287
+    },
+    {
+      "path": "frontend/src/pages/Offer.vue",
+      "sha256": "16c21d3421a6901aa414cc6ed9b4f67824954e1028f699fea6b43f90acc46496",
+      "bytes": 16016
+    },
+    {
+      "path": "frontend/src/pages/Parts.vue",
+      "sha256": "c4365efb51dc538131fbe4f8269dbb164b968cf819fbd505c95400caf69e8e13",
+      "bytes": 32325
+    },
+    {
+      "path": "frontend/src/pages/Payment.vue",
+      "sha256": "c96233f1796c7ab1f5400428a11e8de3016881e91dc60e943b7520ab3e1fd61f",
+      "bytes": 21152
+    },
+    {
+      "path": "frontend/src/pages/Peripherals.vue",
+      "sha256": "cdd16ce93deb1ad47fafbe4f8b2331c4e19eb92dc56abd9917a252b03e7825a3",
+      "bytes": 35411
+    },
+    {
+      "path": "frontend/src/pages/ProductPage.vue",
+      "sha256": "acc33eb3c1a94af6668bb28aa4be270116a7d68d3204d7bab8d70ec28dab7317",
+      "bytes": 50281
+    },
+    {
+      "path": "frontend/src/pages/Retuns.vue",
+      "sha256": "d3df79afe0fc86d264a3bf65608e7e34f073745d0d3c7bcce68f060248b02c8d",
+      "bytes": 5959
+    },
+    {
+      "path": "frontend/src/pages/Search.vue",
+      "sha256": "c9ebbf401c2d275937b9f48c9f3937186e9db612be425c12b303596424265620",
+      "bytes": 86
+    },
+    {
+      "path": "frontend/src/pages/Systems.vue",
+      "sha256": "307d550f327ad5156d5a98ee4dac64932d76bf93ca587aff3f7587c979a96e0d",
+      "bytes": 25314
+    },
+    {
+      "path": "frontend/src/pages/Warranty.vue",
+      "sha256": "5c0a07a5d36c781873ea75a33f66107a5c58ccf7a7c69a6ba09a1dd5ceb2db35",
+      "bytes": 16148
+    },
+    {
+      "path": "frontend/src/router/index.js",
+      "sha256": "5ea06f58d40ff26aea514e0fe30659e1e132bba2c8de4bac05ace690eb90c5ba",
+      "bytes": 12383
+    },
+    {
+      "path": "frontend/src/stores/cart.js",
+      "sha256": "487c222b19662e0b0a23e672f9247de3a9fb0eae6af9aa7a025410dea3ea4c11",
+      "bytes": 4458
+    },
+    {
+      "path": "frontend/src/utils/compare.js",
+      "sha256": "fad4213bb08238fe263f7a028ba661eb26aa30ffaeb48c43023cb7ddfafc2c7a",
+      "bytes": 1198
+    },
+    {
+      "path": "frontend/tests/browser/accessibility.spec.js",
+      "sha256": "516e79467f56d268bc0d2c0711546fa77d5e3bc53fcb0845dcde074ef0dc3cb4",
+      "bytes": 6042
+    },
+    {
+      "path": "frontend/tests/browser/adminSecurity.spec.js",
+      "sha256": "af27097ba566f8ccf4fc4c136cf089396e6dd412e8a15fa95189ce9c524830d2",
+      "bytes": 5090
+    },
+    {
+      "path": "frontend/tests/browser/brandRefresh.spec.js",
+      "sha256": "d6e23a4ec97882dc984c285c2c099c3ee8af554f17b3d1f49b800b798fe5a0d1",
+      "bytes": 7452
+    },
+    {
+      "path": "frontend/tests/browser/cardImages.spec.js",
+      "sha256": "2b41eee829264593d3aa485f24068ffaddecf5c7c961d274db70529d2f7c07e6",
+      "bytes": 740
+    },
+    {
+      "path": "frontend/tests/browser/catalog.spec.js",
+      "sha256": "2e23db1868ebf078a6548ba4d63daf4de58ac560c0906d3f1ab2587c27866263",
+      "bytes": 1380
+    },
+    {
+      "path": "frontend/tests/browser/catalogState.spec.js",
+      "sha256": "e797b6903f077e6f23f74431abc24c72ed96a4174113a411373c2a8b8c3aef0b",
+      "bytes": 1998
+    },
+    {
+      "path": "frontend/tests/browser/checkoutConfigurator.spec.js",
+      "sha256": "f71165a36dd8dba9b6b5f1d9894b191eae0cad9eada1c74a712f7b7a342a63cb",
+      "bytes": 5858
+    },
+    {
+      "path": "frontend/tests/browser/editors.spec.js",
+      "sha256": "f66eab30f3bafc300ce3a958133349a2dd34e777eb94a4349325447d383d1001",
+      "bytes": 5206
+    },
+    {
+      "path": "frontend/tests/browser/fixtures/frontend.js",
+      "sha256": "b6d8aff0ff77ab739c4be5f12b1ee7f55abfcdfdba13822f9bc0e8199c2a8024",
+      "bytes": 2937
+    },
+    {
+      "path": "frontend/tests/browser/flows.spec.js",
+      "sha256": "f2abe1fdde17689440f28c2c339852b8946ea822742e34a992d3f3e10dcfc50a",
+      "bytes": 10078
+    },
+    {
+      "path": "frontend/tests/browser/harness.html",
+      "sha256": "0eb136c06d7c86bc774e3ed0fda9081384b744516d30cb2033ec79f70bfacd25",
+      "bytes": 202
+    },
+    {
+      "path": "frontend/tests/browser/harness.js",
+      "sha256": "44e072fb0f8ba12ef05f63765eb977447c641e332bd1c1f908e1c6b005f42f3a",
+      "bytes": 1298
+    },
+    {
+      "path": "frontend/tests/browser/home.spec.js",
+      "sha256": "5ab00d4303d7f217b73cd9b499c2afd748d430c9c939abf84499cd2dab0c4b58",
+      "bytes": 2384
+    },
+    {
+      "path": "frontend/tests/browser/orders.spec.js",
+      "sha256": "8477ac8255ed44d81060ca9d66f05936051f757da929880adb7d7907b333d9c0",
+      "bytes": 2800
+    },
+    {
+      "path": "frontend/tests/browser/pagination.spec.js",
+      "sha256": "78f4a83fbe8081f13f6b881a60eae67c308844765dc5bbdf8356504ead46dfa1",
+      "bytes": 1273
+    },
+    {
+      "path": "frontend/tests/browser/pricing.spec.js",
+      "sha256": "399cf12e34341da247d4ecbecfc4ae2d115e236639174acba8f17e5b6b16016e",
+      "bytes": 2239
+    },
+    {
+      "path": "frontend/tests/browser/productExperience.spec.js",
+      "sha256": "c7f7366fd701958b37d7f8d0bbe3835a760fc92d5ab3eff7749534f988c126bd",
+      "bytes": 1793
+    },
+    {
+      "path": "frontend/tests/browser/publicMedia.spec.js",
+      "sha256": "8f80f77cad5e7683acbee7fe4bce5fcb6df64711ae5ec6dfd70c74c9aa144b62",
+      "bytes": 3617
+    },
+    {
+      "path": "frontend/tests/browser/theme.spec.js",
+      "sha256": "8e5f81b0f6505ea209ffd9761c804723f83e5e0ff4d658c1acb2b284c7b36849",
+      "bytes": 7702
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js",
+      "sha256": "1b4f0ad5290b3b3d115f2532325ec65fd36d04e6808c42d87b7e5180eeda83b5",
+      "bytes": 7535
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/about-win32.png",
+      "sha256": "3b02fdd3117083eafe01dd2fb91aff3e1daf8dd9b475f579792554149ce0dd0b",
+      "bytes": 348765
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/admin-login-win32.png",
+      "sha256": "33f01fb6beac9656075666e995bb0ff567d9ec0db4d758a60a7a1aa7020e985d",
+      "bytes": 23136
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/cart-win32.png",
+      "sha256": "113a23a331bbcae0e283381bfd36d2bdc8c61e33c1f520a6fb878dc1c3b18733",
+      "bytes": 101992
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/chat-win32.png",
+      "sha256": "ada9c38a78bef512f8b12a6a2defbf8019eff2f1366f755b27ca94c2ebf2f2a6",
+      "bytes": 195010
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/comparison-win32.png",
+      "sha256": "8a6757caf9a6465599cb92ddd31835e4ac05153da3f235a8c4cbb5ab2ee6bf55",
+      "bytes": 66197
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/configurator-win32.png",
+      "sha256": "02a694bd50682109c940e5e708670ea0d546ffd4a7e5ce43d33669ddac9fc769",
+      "bytes": 191584
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/contacts-win32.png",
+      "sha256": "508efa8156143d72cd085beb136c5cb077d2902280b57c6ce8b50653181350e1",
+      "bytes": 163927
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/favorites-win32.png",
+      "sha256": "067460bc8e66eab4c8deb09ed6d385bd3f42dfceb9bec6a41b626c2be0905670",
+      "bytes": 170779
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/home-desktop-win32.png",
+      "sha256": "7855b6362a6fda64a1077415b993759d0ab082baa7d999810c8aa0d14064fb56",
+      "bytes": 345239
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/home-mobile-win32.png",
+      "sha256": "0fd3eb947282455406862818c8cb111a637d115a71fef4d16bf157abb7bb55ab",
+      "bytes": 71763
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/parts-win32.png",
+      "sha256": "7076599e38958594825e34494277b8b9fdd35440eabaa7b950afda91cb9c88ca",
+      "bytes": 221430
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/peripherals-win32.png",
+      "sha256": "5fd38c36f9a0a672156b2465d9ffc70b2eff74ea93c91c7f01be1a980f6d35a6",
+      "bytes": 218074
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-editor-win32.png",
+      "sha256": "fa42b071cfa4635afc92df2eb91f702f7f437756f21aa67040bedd681022af09",
+      "bytes": 36196
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-excel-win32.png",
+      "sha256": "c87eaf2c2a12d8e64c2745b7cc7dea88fd70f02091fd5b0557863b299caa2bb3",
+      "bytes": 85783
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-mobile-win32.png",
+      "sha256": "4779fd25bda719a256d9d5955441ebfeccfc2063b6e904533c4038dbda541faf",
+      "bytes": 29271
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-order-win32.png",
+      "sha256": "0c6d1f46ffe0bdf7ad9b99a7598cc07b5c72b2807c50cf628d0ed88b72a4f765",
+      "bytes": 52014
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-part-win32.png",
+      "sha256": "a65b61569c4b8953bcd831e5adc794e30684e953083c668393c494009e184731",
+      "bytes": 67735
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/phase-5/admin-peripheral-win32.png",
+      "sha256": "fce4f1bd9bc7bb59490aa0e449826ab642c72e87ee7525c1a6f94639ed41510e",
+      "bytes": 67267
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/product-detail-win32.png",
+      "sha256": "90fd29e38db7378a1d776ab83fa3ec8053ff4e7845acd8cb3eb93d4f45b999cb",
+      "bytes": 330427
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/product-mobile-win32.png",
+      "sha256": "bcf6df213edf6d66d06a543b1b0ccd38a4cd6f823aa852e484d09b822fb259c3",
+      "bytes": 111112
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/storefront-desktop-win32.png",
+      "sha256": "d29b2fed3de034381bea8d0b4761308d5cd64504e66d0e9fdf8b957236281d90",
+      "bytes": 210687
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/dark/storefront-mobile-win32.png",
+      "sha256": "2d296d061f70e8a30163b647419bc7261e84c7de73fa5e2ffc3db33449d62ee5",
+      "bytes": 146592
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/about-win32.png",
+      "sha256": "18b2498bc016f1bf4f93e9c4fb748e3dcb387d27c421d5a19d0bacf5c7d52d7b",
+      "bytes": 284478
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/admin-login-win32.png",
+      "sha256": "ce479e0f1fdd5775c2c2cb4b9eebbbb16f5e314561df3f813866f200c4140c20",
+      "bytes": 23574
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/cart-win32.png",
+      "sha256": "bf8fee6f11c0f79c2b5c6acb185ec346fa0ab1aa1ba9b67e7a4160121eb52d74",
+      "bytes": 106254
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/chat-win32.png",
+      "sha256": "66e548a700ba9b77c23fb16b3b488853031d4dc69869e9c2bfbf8d9a4b615c14",
+      "bytes": 171494
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/comparison-win32.png",
+      "sha256": "97a671e5b1b2f0bcc57493c9cb0008f71d90d88a79137776610630ddccfb7649",
+      "bytes": 66687
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/configurator-win32.png",
+      "sha256": "725c2cd6335470aaf44c98ee8b6d9c9311a9b0f414c79875fd0a4c695001cf51",
+      "bytes": 168711
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/contacts-win32.png",
+      "sha256": "65af5d30f62f82acfad481ef336387c2352eb5217c9bc4c8749883a41792713d",
+      "bytes": 141408
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/favorites-win32.png",
+      "sha256": "4b82f9f238d49ae8774b58dc0c1b1b8b75c62a51dbc8de055e2b12439ccc6348",
+      "bytes": 171187
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/home-desktop-win32.png",
+      "sha256": "1b3d5a2de55f18044f640805cbf1be2d96a732703c2415a0fd5223959b89c8be",
+      "bytes": 357150
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/home-mobile-win32.png",
+      "sha256": "b2ba6a70b684b96594950fa184410515dcb457fc44c70682717cfa34b49c474b",
+      "bytes": 71282
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/parts-win32.png",
+      "sha256": "b1141c570091ff624b4cb284809b12b4e8ceff8a15cae851bc258633d23cec78",
+      "bytes": 221775
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/peripherals-win32.png",
+      "sha256": "62839d8b8413b6301cb660c2bc79fd670fb69e88de1cdd20f2449e2db9d63e22",
+      "bytes": 218353
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-editor-win32.png",
+      "sha256": "b685e4abd0af0a20cf4968ed62e9223bd2defe6799940ba52fc8f4a55cb79583",
+      "bytes": 35571
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-excel-win32.png",
+      "sha256": "4dbe2746f38d138c0ae5b92b900a9161b17c24b93ba068fa4b9c1646d508e27d",
+      "bytes": 81687
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-mobile-win32.png",
+      "sha256": "e0d1392aff367be4042aaeecebae2468b7624a7a74fc72e7e7930de953d3d2d6",
+      "bytes": 27617
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-order-win32.png",
+      "sha256": "b50078cf317f5008e1ed79485a8d53d4b442a545f046f96b3b7636237abe3b25",
+      "bytes": 51966
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-part-win32.png",
+      "sha256": "5f96f60374c2f375109cd015e174b80de5acc8a19b5d4932383319602f57cc20",
+      "bytes": 66297
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/phase-5/admin-peripheral-win32.png",
+      "sha256": "325dd71b23435e2bde1a0e030aff0c8acef1dd04d5f5dec0cf3f3780d32fbaf4",
+      "bytes": 65824
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/product-detail-win32.png",
+      "sha256": "da767e4e814f92a77c300f1195261a8833a167584b022ec9ba24a29f08b4e74b",
+      "bytes": 335232
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/product-mobile-win32.png",
+      "sha256": "f01c702364306d5c5fc8f11115c4a4fb6a1e939a1f87136d5eb70c0f1284eb7c",
+      "bytes": 112017
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/storefront-desktop-win32.png",
+      "sha256": "787883ea8f339f601437be06c25ea7c9ae33bcaab8c91677d3ddb690961a93ee",
+      "bytes": 211318
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-publication/light/storefront-mobile-win32.png",
+      "sha256": "38bfd50d029cf6adf888af5d3dd9322090e00fd9575e0edb7afb771c8f10400a",
+      "bytes": 146276
+    },
+    {
+      "path": "frontend/tests/live/adminSecurity.spec.js",
+      "sha256": "267ff46444a6998874e5270066f7a16094e2c4f26fe7c5803ea909e217c831a2",
+      "bytes": 1234
+    },
+    {
+      "path": "frontend/tests/live/application.spec.js",
+      "sha256": "d782e889e5cd6d5a4fb7193bc125352616c4589d0d530e75692aaa0c1e45e5a3",
+      "bytes": 21527
+    },
+    {
+      "path": "frontend/tests/live/fixture.mjs",
+      "sha256": "fa65158ae86f4f93c99a85fd45fee0ca8530eb7fbfd9f627c82301a62d293d31",
+      "bytes": 649
+    },
+    {
+      "path": "frontend/tests/live/start-api.mjs",
+      "sha256": "bee69c1f2b003d87ec8051996bd520528222a498a9cb14fe13d00d2d657deb25",
+      "bytes": 1536
+    },
+    {
+      "path": "frontend/tests/live/theme.spec.js",
+      "sha256": "fd2fc33d7d8f024b0133cfdf3e4282cca1ca1fb4b8cf5f535f5649e929787058",
+      "bytes": 1491
+    },
+    {
+      "path": "frontend/tests/live/verify.mjs",
+      "sha256": "0ceb4d8e9a402dc2c52c62dac65e93de7a27ee19a217f8c8b4e08a8bcdfd5789",
+      "bytes": 1239
+    },
+    {
+      "path": "frontend/tests/publication/screenshots.spec.js",
+      "sha256": "729f3db5eca17f26dee73e42df42570bef0253061ecfde6433cfe6be230f0082",
+      "bytes": 2277
+    },
+    {
+      "path": "frontend/tests/unit/adminState.test.js",
+      "sha256": "d32003d59ee83b3fc3f0494fa4fc3d0984ad300306df32e510fb5671b86c61e0",
+      "bytes": 6339
+    },
+    {
+      "path": "frontend/tests/unit/brandTheme.test.js",
+      "sha256": "ee67448f1d9d6545bb0926af9180dc3314bbe275c5dfd0f69b3ecddbbb2f5a39",
+      "bytes": 961
+    },
+    {
+      "path": "frontend/tests/unit/catalogModels.test.js",
+      "sha256": "0f573e4099516c548d7de4d796d579f977332e56798a48a01ec3ef0c9a746892",
+      "bytes": 2776
+    },
+    {
+      "path": "frontend/tests/unit/catalogProduct.test.js",
+      "sha256": "7e648072de353b1f8e3da0ebaf7cb0a06b22cd19a231d0dd4c653e787404649d",
+      "bytes": 3265
+    },
+    {
+      "path": "frontend/tests/unit/checkoutConfigurator.test.js",
+      "sha256": "89d2350c860aeeed97977fae1b8a7b3554e8fd915f93b7c86405080495eb1ba4",
+      "bytes": 6652
+    },
+    {
+      "path": "frontend/tests/unit/editorSession.test.js",
+      "sha256": "f1a42d7eb98e43b69f46f309917f512f396fed8013689bc16b4f1d05dc4cff1a",
+      "bytes": 4859
+    },
+    {
+      "path": "frontend/tests/unit/frontendBaseline.test.js",
+      "sha256": "0688938af3575f0f3cc6d36bbd94a3a0395aa079e8b53d791afde1ffcf0cd2b4",
+      "bytes": 5593
+    },
+    {
+      "path": "frontend/tests/unit/productPricing.test.js",
+      "sha256": "a535367310cd78f561b4b81ef0a6215c61d861b00171e286668c574db8a00c01",
+      "bytes": 2522
+    },
+    {
+      "path": "frontend/tests/unit/storefrontState.test.js",
+      "sha256": "9fa90497aab857501d29ad65c6d7a395e619836d88064c5a38b84a56539a5408",
+      "bytes": 4828
+    },
+    {
+      "path": "frontend/tests/unit/themePreference.test.js",
+      "sha256": "1c7b5204d72655e48887d07a82ec1a127a8a9a0090c88428d91fc8434f5c1278",
+      "bytes": 1580
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "sha256": "e269ddb709cd70d05aec380fcf9bb49c9c3726afb8cea05f006e77a38bd618a9",
+      "bytes": 1416
+    },
+    {
+      "path": "global.json",
+      "sha256": "af7bf8d20b2e5d6d1db2f67446987c334d826247248769900f4fbac10b1709ae",
+      "bytes": 111
+    },
+    {
+      "path": "scripts/check-frontend-format.mjs",
+      "sha256": "aa7d00075b28baf30b9b0c2433a8790c5895db6fe3215216980ec53b112e1353",
+      "bytes": 1288
+    },
+    {
+      "path": "scripts/check-nuget-audit.mjs",
+      "sha256": "6a4d088104cc861e16581ee524b7f8f03e442a6b78de0b6353edc307271e923a",
+      "bytes": 444
+    },
+    {
+      "path": "scripts/check-public-media.mjs",
+      "sha256": "3d08f3485dbda39672d6ec7975b12198c2bf399d9df3565196e873516db59b16",
+      "bytes": 2655
+    },
+    {
+      "path": "scripts/check-public-tree.mjs",
+      "sha256": "202eb56169c7a7c4ea4fdbb74603b86a2a2c630d142a9fb246ace6d0d7e33089",
+      "bytes": 3880
+    },
+    {
+      "path": "scripts/check-release.mjs",
+      "sha256": "f1c148b700d933c52acab1411ca2dc93f27e02f2a027e4b725806c30422d9471",
+      "bytes": 1147
+    },
+    {
+      "path": "scripts/dev.mjs",
+      "sha256": "af8900b76a787196b2d5ff709391ff3263922d0bba6a179647aba1354ae256e7",
+      "bytes": 8501
+    },
+    {
+      "path": "scripts/export-public-candidate.py",
+      "sha256": "df30da3010a921eefaee402d91a423a0af133f0ad8a9e92450b308827db83eea",
+      "bytes": 8379
+    },
+    {
+      "path": "scripts/install-ci-tools.sh",
+      "sha256": "4ca703052df9baadd6ead284cb7fab17e2505aa418426106e236fe45902950ae",
+      "bytes": 837
+    },
+    {
+      "path": "scripts/provision-demo.mjs",
+      "sha256": "405b81fc705fd5081c54b83b959c467044020fa1d5e3e323df85a26db3ccf6b0",
+      "bytes": 1327
+    },
+    {
+      "path": "scripts/scan-config-history.py",
+      "sha256": "4592dc8821919719caf2d85d155d15f9c07af8d423724274cc54498f70bdcf38",
+      "bytes": 2492
+    },
+    {
+      "path": "scripts/scan-private-material.py",
+      "sha256": "2671b1fc376dae9630cafeda469d778cf32b73fac0a4f710c6095d00700b2161",
+      "bytes": 4618
+    },
+    {
+      "path": "scripts/test-release-validator.py",
+      "sha256": "ff4046347d2510fc286efbb794adc370876537673e0ef3d46b286d591d033c6d",
+      "bytes": 2886
+    },
+    {
+      "path": "scripts/verify-public-manifest.py",
+      "sha256": "95407c543879c8f8e80f5d7ed66e49b1b1afaf746b2733b68a432cac26daedef",
+      "bytes": 3014
+    }
+  ],
+  "excluded": [
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/032e3840efa2424886cfa3b85ee7de9a.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/046367fa6e7d45cb8c96e03de9cc3267.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/09b7894a1319428099bdf78e11ed0686.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/0fbcb21f7c3c44b8967e3f107643830c.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/177658d391a7460cb0c78fea54eb4296.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/1956a42fdffb40609e0f6cabb964efe8.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/1f200d04c2f04c1eb5d7901d52c7ac97.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/2a6538ca3d3b41329a7dc8c420b86cd0.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/2a772dce6453407ba46cb344612eac52.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/313233aabb574ffe88aa2c527093bb1b.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/3188389377e34233a5097c96caa1f49f.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/322c16944ed0417295e8c7f48f1e428f.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/327a68ff45954d6fa99613e97eef4cd2.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/32e50d8e59b242bab48dad7cc16b4b86.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/33c6fc5a4291485183f331784af4a7ca.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/397e42755c5644a9b897fc3750ba253a.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/39c28761c2f24bde9964519ca121df48.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/3fc2c34c00f34a9ea407f20d4ff5d6c0.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/44c00128f1ca4e2dad3f7779027de61d.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/451473347f7044aa9714253688b33663.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/4a2b073e54d9478f8ef996a83dc45c30.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/4a359057c6494371afe07fdd63bb0ea4.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/5132b24db58a47f08354c2da8f481ff6.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/528f3326aa194a74b7ae277a642e3df3.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/53efc662ba6e40718f25c29b3f6e0974.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/5499ee6356f4447da1ee78a7fdfd3e56.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/56f50bb706564992a0e86d462de89186.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/5c00863c20134d33b85a8d67017f3af6.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/5e01283706f3490998ff9c2e501052bc.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6383a8ee4f724450b83369a7b09245a6.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/647be77125e044ca92d6c0e3ea3532d6.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6843e095b32d46fd8da8acfc71958ed7.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6b008d9d48304df4a95404c27df630fe.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6cc10bb8384b4ed1a29a0f0c37bb79f0.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6cf7182679c841ceabf0dd99b0225ca8.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6d44a24af0c44edeaa4a7175e3d5b0c4.bin",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6d9703b243024a39a20c9637a42c060f.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/6de85bf1070941dc87c16e75203eac44.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/7aa3510b7e5a442b99763ea5a10c013c.bin",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/7b19b94eb4fd4daeaa3b579c48592dbd.bin",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/7b203a9567114e72801e048fdb94e801.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/82417bc4b6134961b9b84e37c123cba9.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/85f99840e1c8438096b209a7f73579a5.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/8a86459e629747ae8fa11db3e9546c49.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/8fefabfa6a434ba28c1cd852be479164.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/910fa31e55d840e38ce00135caf86b68.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/92a4183b181f47d592d1e2c3c4a12cb9.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/94d3f939b2d34166aafb79be0948b665.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/9933d4d02b234c419aaf0e623e4e9575.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/9bb89907d98b4d688825f5f360a6a76e.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/a27d9432727d404a826a5c2dde01472e.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/a842f8d1bf654413a637c9423a88e4d0.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/a9feaa3f2c9043e4bffb45fe4700302e.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/ab2770d1ae104ff4b6352a98ed62896a.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/ad57bc6fa8134c96a2084bbc9829d3d6.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/b61ed2983b8d48a48e70f29eee8a463e.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/b65e8473ffae48d8891383fbad48a153.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/b763a48657d64b319584c3e7716bd343.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/b870d4932c3445f789028212e41791cc.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/c3cd0c90a5f94c35ac4f2cdf5e62c04d.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/c70179a559bf4b8fa857d41792b53260.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/c7f5cd57cd024d35b1090494c7c786e7.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/c9fe6f63ef3f4281b46af1c3800cd00e.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/ca2b7b84735248fcbfc3558662dd2723.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/cc89657cbd77466185d53f2edd2756c8.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/d37ad00bd4e54b8f9e0442ba39fc0609.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/d5c576533aa04418aa6f38028ab6519c.bin",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/d7e771fd66cf4765aa75d968a052e6e8.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/e49e327f2cc0481a8fd8701ae65e97c6.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/f04f84ad48334aafa49faa9cedffff26.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/f6ecefdd73974cccaaa34dff7373fa64.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/f6ee0bf32f414642a6d8a654eb2852a2.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/f9d2f50c1b154d74a81abfa70e33e057.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/fa14b5961624496ca392629e764ffaae.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/fa1bbc87fd254037addc734b2f28c69e.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/fa8d01ffb9da43ce8000d547441b5839.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/fc31997842be4e52ae05423741c6f480.png",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "backend/CompZona.Api/wwwroot/uploads/fe38a53fc72f41679c0afd66eed7a9be.jpg",
+      "reason": "runtime upload data excluded regardless of extension or tracking state"
+    },
+    {
+      "path": "docs/refactoring/FINAL_REPORT.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_1_IMPLEMENTATION.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_2_TELEGRAM.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_3_CATALOG.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_4B_BRAND_UI_REFRESH.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_4C_THEME_AND_VERSUM_INSPIRED_REFRESH.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_4_FRONTEND.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PHASE_5_FINAL_REPORT.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/POST_REFACTOR_AUDIT.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/POST_REMEDIATION_AUDIT.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/PROGRESS.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/REMEDIATION_PROGRESS.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/refactoring/RESUME_BASELINE_AUDIT.md",
+      "reason": "private remediation history"
+    },
+    {
+      "path": "docs/security/PUBLIC_REPOSITORY_AUDIT.md",
+      "reason": "private historic exposure evidence"
+    },
+    {
+      "path": "docs/security/REMEDIATION_AND_PUBLICATION.md",
+      "reason": "private historic exposure evidence"
+    },
+    {
+      "path": "frontend/.vscode/extensions.json",
+      "reason": "IDE-specific state/configuration excluded"
+    },
+    {
+      "path": "frontend/admin/public/favicon.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/graphics-card.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/memory.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/microchip.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/power-supply.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/processor.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/ssd-card (1).png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/admin/public/ssd-card.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/assets/placeholder.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/favicon.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/Ranking-Star.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/abank-logo.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/cable.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/cart.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/chat-bubble.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/computer.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/computer11.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/configurations.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/cooler.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/delivery-box.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/description.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/fast-delivery.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/favicon.ico",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/feedback.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/free-icon-font-heart.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/free-icon-font-star.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/hdd.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/hdd1.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/heart.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/high-quality.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/libra.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/memory.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/microchip.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/microchip11.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/mono-logo.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/motherboard.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/payment.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/phone.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/power-supply.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/privat-logo.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/processor.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/question.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/ranking.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/ranking1.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/settings-sliders.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/shield.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/speed.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/ssd-card (1).png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/ssd-card.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/ssd-drive.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/unity.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/unity1.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/unity11.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/wallet.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/wifi.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/windows-logo-silhouette.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430/admin-alt.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430/memo-pad.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430/memory.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430/microchip.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/icons/\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430/ruler-triangle.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/banner1.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/banner2.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/pc1.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/pc2.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/pcblock.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider1/11.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider1/slide1.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider1/slide2.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider1/slide3.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider1/slide3.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider2/side1.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/images/slider2/side2.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/microchip.ico",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/placeholder.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/reviews/review-1.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/reviews/review-3.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/public/reviews/review-4.JPG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/src/assets/logo.svg",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/src/assets/slider1/slide1.PNG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/src/assets/slider1/slide2.PNG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/src/assets/slider1/slide3.PNG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/src/assets/slider2/side1.PNG",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/src/assets/slider2/side2.jpg",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/admin-editor-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/admin-login-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/admin-order-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/cart-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/configurator-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/about-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-editor-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-excel-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-login-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-order-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-part-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/admin-peripheral-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/cart-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/chat-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/comparison-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/configurator-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/contacts-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/favorites-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/home-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/home-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/parts-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/peripherals-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/phase-5/admin-editor-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/phase-5/admin-excel-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/phase-5/admin-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/phase-5/admin-order-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/phase-5/admin-part-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/phase-5/admin-peripheral-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/product-detail-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/product-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/storefront-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/dark/storefront-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/about-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-editor-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-excel-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-login-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-order-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-part-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/admin-peripheral-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/cart-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/chat-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/comparison-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/configurator-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/contacts-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/favorites-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/home-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/home-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/parts-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/peripherals-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/phase-5/admin-editor-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/phase-5/admin-excel-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/phase-5/admin-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/phase-5/admin-order-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/phase-5/admin-part-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/phase-5/admin-peripheral-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/product-detail-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/product-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/storefront-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora-4c/light/storefront-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/about-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-editor-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-excel-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-login-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-order-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-part-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/admin-peripheral-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/cart-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/chat-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/comparison-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/configurator-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/contacts-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/favorites-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/home-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/home-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/parts-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/peripherals-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/product-detail-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/product-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/storefront-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/hardora/storefront-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/product-detail-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/storefront-desktop-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    },
+    {
+      "path": "frontend/tests/browser/visual.spec.js-snapshots/storefront-mobile-win32.png",
+      "reason": "media rights not independently established; owner review required"
+    }
+  ],
+  "publicReleaseApproved": false,
+  "blockers": [
+    "Owner approval of source ownership/license and recorded original media provenance",
+    "Historical operational credential rotation confirmation",
+    "Hosted CI and deployment environment approval are not verified"
+  ]
+}

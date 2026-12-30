@@ -1,0 +1,93 @@
+name: Approved delivery
+on:
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: Successful Verification push-to-main run ID
+        required: true
+        type: string
+      production:
+        description: Promote the same verified artifact after staging
+        required: true
+        default: false
+        type: boolean
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+concurrency:
+  group: delivery
+  cancel-in-progress: false
+jobs:
+  resolve:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    outputs:
+      revision: ${{ steps.source.outputs.revision }}
+    steps:
+      - id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          SOURCE_RUN: ${{ inputs.source_run }}
+          PRODUCTION: ${{ inputs.production }}
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]]
+          run=$(gh api "repos/$REPOSITORY/actions/runs/$SOURCE_RUN")
+          jq -e '.event == "push" and .head_branch == "main" and .status == "completed" and .conclusion == "success" and .path == ".github/workflows/verify.yml"' <<< "$run"
+          revision=$(jq -r .head_sha <<< "$run")
+          [[ "$revision" =~ ^[a-f0-9]{40}$ ]]
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          if [[ "$PRODUCTION" == true ]]; then
+            gh api "repos/$REPOSITORY/environments/production" | jq -e 'any(.protection_rules[]; .type == "required_reviewers" and .prevent_self_review == true and (.reviewers | length > 0))'
+          fi
+  staging:
+    needs: resolve
+    runs-on: ubuntu-24.04
+    environment: staging
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ needs.resolve.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: hardora-${{ needs.resolve.outputs.revision }}
+          run-id: ${{ inputs.source_run }}
+          github-token: ${{ github.token }}
+          path: delivery
+      - uses: ./.github/actions/deploy
+        with:
+          archive: delivery/hardora.tgz
+          revision: ${{ needs.resolve.outputs.revision }}
+          environment: staging
+          host: ${{ vars.SSH_HOST }}
+          user: ${{ vars.SSH_USER }}
+          key: ${{ secrets.DEPLOY_KEY }}
+          known-hosts: ${{ secrets.SSH_KNOWN_HOSTS }}
+  production:
+    if: inputs.production
+    needs: [resolve, staging]
+    runs-on: ubuntu-24.04
+    environment: production
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ needs.resolve.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: hardora-${{ needs.resolve.outputs.revision }}
+          run-id: ${{ inputs.source_run }}
+          github-token: ${{ github.token }}
+          path: delivery
+      - uses: ./.github/actions/deploy
+        with:
+          archive: delivery/hardora.tgz
+          revision: ${{ needs.resolve.outputs.revision }}
+          environment: production
+          host: ${{ vars.SSH_HOST }}
+          user: ${{ vars.SSH_USER }}
+          key: ${{ secrets.DEPLOY_KEY }}
+          known-hosts: ${{ secrets.SSH_KNOWN_HOSTS }}

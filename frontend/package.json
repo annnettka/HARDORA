@@ -1,0 +1,38 @@
+{
+  "name": "compzona-storefront",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:stack": "node ../scripts/dev.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 5174",
+    "lint": "eslint src admin shared tests eslint.config.js playwright.config.js playwright.live.config.js playwright.visual.config.js playwright.publication.config.js",
+    "typecheck": "vue-tsc --noEmit -p jsconfig.json",
+    "test:pricing": "node --test tests/unit/productPricing.test.js",
+    "test:catalog": "node --test tests/unit/catalogProduct.test.js",
+    "test:frontend": "node --test tests/unit/*.test.js",
+    "test:browser": "playwright test",
+    "test:visual": "playwright test --config playwright.visual.config.js",
+    "test:publication": "playwright test --config playwright.publication.config.js",
+    "test:live": "node tests/live/verify.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.4.31",
+    "vue-router": "^4.5.1"
+  },
+  "overrides": {
+    "minimatch": "11.0.25"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58",
+    "@typescript-eslint/parser": "^8.72.1",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "eslint": "^10.14.0",
+    "eslint-plugin-vue": "^10.12.0",
+    "globals": "^16.5.0",
+    "typescript": "^5.9.2",
+    "vite": "^6.4.6",
+    "vue-tsc": "^3.0.6"
+  }
+}

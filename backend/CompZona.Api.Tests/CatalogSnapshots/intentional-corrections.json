@@ -1,0 +1,11 @@
+{
+  "public-and-legacy.json": {
+    "search-default.facets.resolution": [
+      { "value": "1920x1080", "count": 1 }
+    ],
+    "search-default.facets.rpm": [],
+    "search-default.facets.cache": [],
+    "search-empty.facets.rpm": [],
+    "search-empty.facets.cache": []
+  }
+}

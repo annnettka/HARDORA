@@ -1,0 +1,84 @@
+### C#
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio cache/options directory
+.vs/
+
+# User-specific files
+*.suo
+*.user
+
+# Debug symbols
+*.pdb
+
+# NuGet Packages
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# .NET build artifacts
+artifacts/
+
+# Publish output
+publish/
+
+### Windows
+# Windows thumbnail cache files
+Thumbs.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+### VS Code
+# VSCode settings (keep shared configuration)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+# Local configuration and generated artifacts
+.env
+.env.*
+!.env.example
+!frontend/.env.development
+!frontend/.env.production
+!frontend/admin/.env.development
+!frontend/admin/.env.production
+appsettings.Local.json
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.pem
+*.pfx
+publish-prod/
+.artifacts/
+node_modules/
+dist/
+coverage/
+vite.config.*.timestamp-*.mjs
+admin-dist.zip
+
+# Browser test output
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+release/
+*.tgz
+*.dump
+*.backup
