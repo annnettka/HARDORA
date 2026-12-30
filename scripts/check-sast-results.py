@@ -35,9 +35,15 @@ else:
     expected = {path.relative_to(root).as_posix() for folder in ['frontend/src', 'frontend/admin', 'frontend/shared', 'scripts']
                 for path in (root / folder).rglob('*') if path.is_file() and path.suffix in {'.js', '.mjs', '.ts', '.vue'}
                 and not set(path.relative_to(root).parts) & {'node_modules', 'dist'}}
+    declarations = {item['source'] for item in inventory['declarations']}
+    expected_declarations = {name for name in expected if name.endswith('.d.ts')}
+    if declarations != expected_declarations:
+        raise SystemExit('Type declaration inventory changed or is incomplete.')
+    expected -= declarations
     prepared = {item['source'] for item in inventory[kind]}
     if results or expected != prepared:
         print(json.dumps({'findings': [{'rule': item['check_id'], 'path': mapping.get(normalize(item['path'])), 'line': item['start']['line']} for item in results], 'unscannedSource': sorted(expected - prepared)}))
         raise SystemExit('Application SAST findings or source coverage gap.')
     print(json.dumps({'sourceFiles': len(expected), 'vueComponents': sum(name.endswith('.vue') for name in expected),
-                      'scanTargets': len(mapping), 'rules': 7, 'findings': 0, 'parserErrors': 0, 'engine': 'Semgrep CE', 'network': 'disabled', 'status': 'passed'}))
+                      'scanTargets': len(mapping), 'typeDeclarationsValidatedSeparately': len(declarations), 'rules': 7,
+                      'findings': 0, 'parserErrors': 0, 'engine': 'Semgrep CE', 'network': 'disabled', 'status': 'passed'}))
