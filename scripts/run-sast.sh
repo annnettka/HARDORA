@@ -6,7 +6,7 @@ mkdir -p "$output"
 docker pull "$image"
 # Download public tools before source mounting. The scanner itself has no network, token or write access to source.
 run_scan() {
-  docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges \
+  docker run --rm --network none --read-only --user "$(id -u):$(id -g)" --cap-drop ALL --security-opt no-new-privileges \
     --tmpfs /tmp:rw,noexec,nosuid,size=256m --entrypoint semgrep \
     -e HOME=/tmp -e SEMGREP_SETTINGS_FILE=/tmp/settings.yml -e SEMGREP_LOG_FILE=/tmp/semgrep.log \
     -e SEMGREP_SEND_METRICS=off -e SEMGREP_ENABLE_VERSION_CHECK=0 \

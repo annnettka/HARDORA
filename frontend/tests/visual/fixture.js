@@ -3,6 +3,25 @@ import { writeFileSync } from 'node:fs'
 import { test as base, expect } from '@playwright/test'
 
 export { expect }
+const captureReadiness = new WeakMap()
+
+// Layout dimensions alone include transparent hover images and off-canvas carousel slides.
+// Inspect the images actually painted by a full-page screenshot, without mutating their loading or styling.
+export function inspectRendering() {
+  const canvas = document.createElement('canvas'), context = canvas.getContext('2d')
+  context.font = '400 16px "Segoe UI", sans-serif'
+  const paintedImages = [...document.images].filter(image => {
+    const rect = image.getBoundingClientRect()
+    return image.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true, contentVisibilityAuto: true }) &&
+      rect.width > 0 && rect.height > 0 && rect.right > 0 && rect.left < innerWidth
+  })
+  return { dpr: devicePixelRatio, scale: visualViewport.scale, viewport: [innerWidth, innerHeight],
+    fonts: document.fonts.status, motion: matchMedia('(prefers-reduced-motion: reduce)').matches,
+    textWidth: context.measureText('HARDORA Україна їєґ ↗').width, paintedImages: paintedImages.length,
+    incompleteImages: paintedImages.filter(image => !image.complete || !image.naturalWidth).map(image => image.currentSrc || image.getAttribute('src') || '(unset)'),
+    runningAnimations: document.getAnimations().filter(animation => animation.playState === 'running').length }
+}
+
 export const test = base.extend({
   visualDiagnostics: [async ({ page, browser }, use, testInfo) => {
     const failedAssets = []
@@ -12,16 +31,9 @@ export const test = base.extend({
     page.on('response', response => {
       if (response.status() >= 400 && ['image', 'font', 'stylesheet', 'script'].includes(response.request().resourceType())) failedAssets.push(response.url())
     })
+    if (testInfo.config.metadata.canonicalVisual) await page.emulateMedia({ reducedMotion: 'reduce' })
     await use()
-    const state = await page.evaluate(() => {
-      const canvas = document.createElement('canvas'), context = canvas.getContext('2d')
-      context.font = '400 16px "Segoe UI", sans-serif'
-      return { dpr: devicePixelRatio, scale: visualViewport.scale, viewport: [innerWidth, innerHeight],
-        fonts: document.fonts.status, motion: matchMedia('(prefers-reduced-motion: reduce)').matches,
-        textWidth: context.measureText('HARDORA Україна їєґ ↗').width,
-        incompleteImages: [...document.images].filter(image => image.offsetWidth && image.offsetHeight && (!image.complete || !image.naturalWidth)).map(image => image.currentSrc),
-        runningAnimations: document.getAnimations().filter(animation => animation.playState === 'running').length }
-    })
+    const state = captureReadiness.get(page)
     const session = await page.context().newCDPSession(page)
     await session.send('DOM.enable')
     await session.send('CSS.enable')
@@ -32,24 +44,31 @@ export const test = base.extend({
       if (nodeId) fonts[selector] = (await session.send('CSS.getPlatformFontsForNode', { nodeId })).fonts
     }
     await session.detach()
-    const diagnostics = { ...state, browserVersion: browser.version(), configuredViewport: page.viewportSize(), fontsUsed: fonts, failedAssets }
+    const diagnostics = { captureReadiness: state, browserVersion: browser.version(), configuredViewport: page.viewportSize(), fontsUsed: fonts, failedAssets }
     writeFileSync(testInfo.outputPath('rendering.json'), JSON.stringify(diagnostics, null, 2))
     if (testInfo.config.metadata.canonicalVisual) {
-      assert.equal(state.dpr, 1)
-      assert.equal(state.scale, 1)
-      assert.deepEqual(state.viewport, [page.viewportSize().width, page.viewportSize().height])
-      assert.equal(state.fonts, 'loaded')
-      assert.equal(state.motion, true)
-      assert.deepEqual(state.incompleteImages, [])
+      assert.ok(state, 'Screenshot readiness was not completed.')
       assert.deepEqual(failedAssets, [])
-      assert.equal(state.runningAnimations, 0)
     }
   }, { auto: true }],
 })
 
-export async function waitForCanonicalAssets(page) {
-  await page.evaluate(() => document.fonts.ready)
-  await expect.poll(() => page.evaluate(() => [...document.images].filter(image => image.offsetWidth && image.offsetHeight &&
-    (!image.complete || !image.naturalWidth)).map(image => image.currentSrc))).toEqual([])
-  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+export async function recordVisualReadiness(page, testInfo) {
+  if (testInfo.config.metadata.canonicalVisual) {
+    await page.evaluate(() => document.fonts.ready)
+    await expect.poll(async () => (await page.evaluate(inspectRendering)).incompleteImages).toEqual([])
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+  }
+  const state = await page.evaluate(inspectRendering)
+  if (testInfo.config.metadata.canonicalVisual) {
+    assert.equal(state.dpr, 1)
+    assert.equal(state.scale, 1)
+    assert.deepEqual(state.viewport, [page.viewportSize().width, page.viewportSize().height])
+    assert.equal(state.fonts, 'loaded')
+    assert.equal(state.motion, true)
+    assert.deepEqual(state.incompleteImages, [])
+    assert.equal(state.runningAnimations, 0)
+  }
+  captureReadiness.set(page, state)
+  writeFileSync(testInfo.outputPath('capture-readiness.json'), JSON.stringify(state, null, 2))
 }

@@ -1,6 +1,6 @@
 # Canonical visual inputs
 
-The owner selected a reproducible Linux/Chromium target in Phase 5.3. `environment.json` pins the official Playwright 1.58.2 Ubuntu Noble image by registry digest, Chromium 145.0.7632.6 and the unmodified font/license bytes by SHA-256. The container architecture is Linux/amd64. `fonts.conf` discovers only the supplied Noto families; no Windows font is copied or required.
+The owner selected a reproducible Linux/Chromium target in Phase 5.3. `environment.json` pins the official Playwright 1.58.2 Ubuntu Noble image by registry digest, Chromium 145.0.7632.6 and font/license bytes by SHA-256. Font binaries are unmodified; OFL files retain their original wording/copyright with trailing whitespace normalized, recorded alongside upstream hashes. The container architecture is Linux/amd64. `fonts.conf` discovers only the supplied Noto families; no Windows font is copied or required.
 
 Noto Sans and Noto Sans Symbols 2 come from the exact Google Fonts commit/URLs recorded in `environment.json`. Each font directory retains its original copyright notice and SIL Open Font License 1.1. The fonts are test inputs, outside public application assets, and are not imported by either SPA. Their OFL redistribution permission does not grant a license to unrelated project source/media.
 
