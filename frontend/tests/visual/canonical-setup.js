@@ -34,8 +34,12 @@ export default async function setup() {
     containerFonts.some(font => line.startsWith(font.path + '|'))), 'Uncontrolled font directory')
   const fontFiles = [...environment.fonts.filter(font => font.name.endsWith('.ttf')).map(font => resolve(folder, 'fonts', font.family, font.name)),
     ...containerFonts.map(font => font.path)]
-  const glyphRanges = fontFiles.flatMap(file => execFileSync('fc-query', ['--format', '%{charset}', file], { encoding: 'utf8' }).trim().split(/\s+/)
-    .map(range => { const [first, last = first] = range.split('-'); return [parseInt(first, 16), parseInt(last, 16)] }))
+  const glyphRanges = fontFiles.flatMap(file => execFileSync('fc-query', ['--format', '%{charset}\n', file], { encoding: 'utf8' }).trim().split(/\s+/)
+    .map(range => {
+      assert(/^[0-9a-f]+(?:-[0-9a-f]+)?$/i.test(range), 'Invalid font charset')
+      const [first, last = first] = range.split('-')
+      return [parseInt(first, 16), parseInt(last, 16)]
+    }))
   const match = execFileSync('fc-match', ['--format', '%{file}|%{family}', 'Segoe UI'], { encoding: 'utf8' })
   assert(match.includes('Noto Sans') && match.startsWith(resolve(folder, 'fonts') + '/'))
   const browser = await chromium.launch({ channel: 'chromium', args: ['--force-color-profile=srgb'] })
