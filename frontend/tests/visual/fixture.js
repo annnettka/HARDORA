@@ -19,12 +19,15 @@ export function inspectRendering() {
     fonts: document.fonts.status, motion: matchMedia('(prefers-reduced-motion: reduce)').matches,
     textWidth: context.measureText('HARDORA Україна їєґ ↗').width, paintedImages: paintedImages.length,
     incompleteImages: paintedImages.filter(image => !image.complete || !image.naturalWidth).map(image => image.currentSrc || image.getAttribute('src') || '(unset)'),
-    runningAnimations: document.getAnimations().filter(animation => animation.playState === 'running').length }
+    runningAnimations: document.getAnimations().filter(animation => animation.playState === 'running').length,
+    animationDetails: document.getAnimations().map(animation => ({ state: animation.playState, pending: animation.pending,
+      target: animation.effect?.target?.className?.toString(), timing: animation.effect?.getComputedTiming() })) }
 }
 
 // Match Playwright's existing animations:'disabled' capture policy, before readiness is asserted.
-export function settleAnimations() {
+export async function settleAnimations() {
   let finished = 0, paused = 0
+  const ready = []
   for (const animation of document.getAnimations()) {
     if (Number.isFinite(animation.effect?.getComputedTiming().endTime) && animation.playbackRate !== 0) {
       animation.finish()
@@ -34,7 +37,9 @@ export function settleAnimations() {
       animation.currentTime = 0
       paused++
     }
+    ready.push(animation.ready)
   }
+  await Promise.all(ready)
   return { finished, paused }
 }
 
@@ -75,9 +80,13 @@ export async function recordVisualReadiness(page, testInfo) {
     await page.evaluate(settleAnimations)
     await expect.poll(async () => (await page.evaluate(inspectRendering)).incompleteImages).toEqual([])
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
-    await page.evaluate(settleAnimations)
+    await expect.poll(async () => {
+      await page.evaluate(settleAnimations)
+      return (await page.evaluate(inspectRendering)).runningAnimations
+    }).toBe(0)
   }
   const state = await page.evaluate(inspectRendering)
+  writeFileSync(testInfo.outputPath('capture-readiness.json'), JSON.stringify(state, null, 2))
   if (testInfo.config.metadata.canonicalVisual) {
     assert.equal(state.dpr, 1)
     assert.equal(state.scale, 1)
@@ -88,5 +97,4 @@ export async function recordVisualReadiness(page, testInfo) {
     assert.equal(state.runningAnimations, 0)
   }
   captureReadiness.set(page, state)
-  writeFileSync(testInfo.outputPath('capture-readiness.json'), JSON.stringify(state, null, 2))
 }
