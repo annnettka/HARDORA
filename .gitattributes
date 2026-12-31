@@ -11,3 +11,5 @@
 *.jpg binary
 *.webp binary
 *.heic binary
+*.ttf binary
+frontend/tests/visual/fonts/**/OFL.txt text eol=lf

@@ -1,10 +1,11 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, recordVisualReadiness } from '../visual/fixture.js'
 import { adminUrl, fixtureProduct as originalProduct, frontendFixture } from './fixtures/frontend.js'
 
 // Conceptual local demo media for design review; no real product is substituted in the application.
 const fixtureProduct = { ...originalProduct, mainImage: '/images/hardora-studio.png', images: ['/images/hardora-studio.png', '/icons/hardora-placeholder.svg'] }
 
-test.use({ viewport: { width: 1440, height: 960 }, timezoneId: 'Europe/Kyiv', locale: 'uk-UA', reducedMotion: 'reduce' })
+// Motion is set through supported context options in the canonical config; the old top-level field was ignored.
+test.use({ viewport: { width: 1440, height: 960 }, timezoneId: 'Europe/Kyiv', locale: 'uk-UA' })
 test.beforeEach(async ({ page }, testInfo) => {
   await page.addInitScript(theme => localStorage.setItem('hardora:theme', theme), testInfo.project.name === 'dark' ? 'dark' : 'light')
 })
@@ -19,6 +20,7 @@ async function screenshot(page, name, testInfo) {
     }
     window.scrollTo(0, 0)
   })
+  await recordVisualReadiness(page, testInfo)
   await page.screenshot({ path: testInfo.outputPath('viewport.png'), animations: 'disabled' })
   const expectation = name.startsWith('admin-') && name !== 'admin-login' ? ['phase-5', name + '.png'] : name + '.png'
   await expect(page).toHaveScreenshot(expectation, {

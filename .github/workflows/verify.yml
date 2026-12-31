@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
 concurrency:
   group: verify-${{ github.ref }}
   cancel-in-progress: true
@@ -36,6 +38,10 @@ jobs:
       - run: dotnet restore CompZona.sln
       - run: dotnet build CompZona.sln -c Debug --no-restore -p:EnableNETAnalyzers=true
       - run: dotnet build CompZona.sln -c Release --no-restore -p:EnableNETAnalyzers=true
+      - name: Roslyn security rules (all enabled, warnings fail)
+        run: dotnet build backend/CompZona.Api -c Release --no-restore -p:AnalysisModeSecurity=All -warnaserror
+      - name: Prove Roslyn security gate rejects unsafe token randomness
+        run: python3 scripts/test-roslyn-security.py
       - run: dotnet test CompZona.sln --no-build --no-restore --logger 'trx;LogFileName=backend.trx' --results-directory results
       - run: dotnet format whitespace CompZona.sln --no-restore --verify-no-changes --include backend/CompZona.Api/Features/AdminAuth backend/CompZona.Api/Hosting backend/CompZona.Api.Tests
       - run: dotnet tool restore
@@ -103,21 +109,47 @@ jobs:
         run: |
           shellcheck --version
           shellcheck scripts/install-ci-tools.sh
+          shellcheck scripts/run-sast.sh
       - name: actionlint with required inline ShellCheck
         run: actionlint -color -shellcheck=shellcheck
       - run: node scripts/check-public-tree.mjs
       - run: node scripts/check-public-media.mjs
       - name: Verify frozen initial publication provenance
         run: python3 scripts/check-ci-publication.py
+      - name: Verify canonical and historical image inventories
+        run: |
+          python3 scripts/check-canonical-assets.py
+          python3 scripts/test-canonical-assets.py
       - run: python3 scripts/test-release-validator.py
       - name: Redacted current source scan
         run: gitleaks dir . --redact=100 --no-banner
       - name: Full proposed history (old private ancestry is expected to fail)
         run: gitleaks git . --log-opts=--all --redact=100 --no-banner
+  sast:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: '24'}
+      - run: npm --prefix frontend ci
+      - name: Offline Semgrep CE and positive/negative rule regressions
+        run: bash scripts/run-sast.sh
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: local-sast-results
+          path: ${{ runner.temp }}/hardora-sast/reports/*.json
+          retention-days: 7
+          if-no-files-found: error
+  visual:
+    uses: ./.github/workflows/visual.yml
+    with: {target: canonical, record: false}
   package:
     # Manual runs can validate a reviewed feature artifact; delivery only accepts push-to-main runs.
     if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
-    needs: [backend, frontend, security]
+    needs: [backend, frontend, security, sast, visual]
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
