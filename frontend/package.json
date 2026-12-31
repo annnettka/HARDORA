@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.58",
-    "@typescript-eslint/parser": "^8.72.1",
+    "@typescript-eslint/parser": "^8.77.0",
     "@vitejs/plugin-vue": "^5.0.4",
     "eslint": "^10.14.0",
     "eslint-plugin-vue": "^10.12.0",
