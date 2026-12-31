@@ -7,10 +7,10 @@ Statuses: PASS; FAIL; BLOCKED — OWNER ACTION; NOT VERIFIED; NOT APPLICABLE. PA
 | Gate | Status at preparation | Required evidence |
 | --- | --- | --- |
 | Main includes Phase 5.2/5.3; clean sanitized root | PASS baseline inspection | Current main 1a77a0115069166238696c3f9f933f9ed78b93e1; initial root b4682ebd7cd173dfa7d7978052c1fdd49ae2c334 |
-| Final candidate source/version/manifest | NOT VERIFIED until final commit checks | Candidate SHA + generated source manifest; API and both SPAs/locks 1.0.0 |
-| Full hosted Verification + manual package | NOT VERIFIED until observed completed | Exact-head jobs, TRX, visual/SAST reports, package hash inspection; no skipped suite reported passed |
-| Current source/history redacted scanning and media | NOT VERIFIED until exact candidate scans | Gitleaks, structured hygiene, PNG metadata/media hashes, preserved exclusions |
-| Debug/source-map-free package | NOT VERIFIED until candidate archive inspection | No .pdb/.map/source files/private settings; all checksums, version/revision/source manifest agree |
+| Candidate source/version/manifest | PASS for tested implementation a45341b; repeat final-head checks | SHA-bound manifests verify all 582 source files; API and both SPAs/locks 1.0.0 |
+| Full hosted Verification + manual package | PASS for tested implementation a45341b; final PR checks govern final head | Completed exact-head runs/independent artifacts in RELEASE_SECURITY_ATTESTATION.md |
+| Current source/history redacted scanning and media | PASS for tested implementation; recheck final head | Gitleaks, structured hygiene, all 96 PNGs without text/EXIF chunks, 131 media hashes preserved |
+| Debug/source-map-free package | PASS for inspected a45341b archive; repeat for approved main | No PDB/maps/source/private fields/directives; all 104 content hashes, version/revision/source manifest agree |
 | Native private CodeQL required check | NOT APPLICABLE under current entitlement | Capability remains blocked honestly; bounded SAST preserved |
 | Credential rotation/revocation | BLOCKED — OWNER ACTION | Independent private confirmation; no secret values |
 | Source/media ownership and distribution terms | BLOCKED — OWNER ACTION | Signed-off scope and A/B/C decision; no inferred license |
