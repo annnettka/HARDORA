@@ -20,7 +20,7 @@
     "test:live": "node tests/live/verify.mjs"
   },
   "dependencies": {
-    "vue": "^3.4.31",
+    "vue": "^3.5.48",
     "vue-router": "^4.5.1"
   },
   "overrides": {
