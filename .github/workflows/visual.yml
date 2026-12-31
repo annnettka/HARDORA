@@ -45,7 +45,7 @@ jobs:
         run: |
           python3 scripts/check-canonical-assets.py
           npm --prefix frontend run test:visual:canonical -- --update-snapshots=none
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: canonical-visual-${{ github.run_id }}-${{ github.sha }}
@@ -84,7 +84,7 @@ jobs:
       - run: npm.cmd --prefix frontend run test:visual
         env:
           PLAYWRIGHT_CHANNEL: msedge
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: failure()
         with:
           name: windows-visual-diagnostics-${{ github.sha }}
