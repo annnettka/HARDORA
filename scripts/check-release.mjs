@@ -11,10 +11,11 @@ function walk(directory) {
     else if (entry.isDirectory()) {
       if (['.git', 'node_modules', 'uploads', 'obj'].includes(entry.name)) findings.push('private/generated directory')
       walk(path)
-    } else if (/^(?:\.env|appsettings\.Local\.json)|\.(?:db|sqlite|pfx|pem|key|log)$|(?:-wal|-shm)$/.test(entry.name)) findings.push('private file')
+    } else if (/^(?:\.env|appsettings\.Local\.json)|\.(?:db|sqlite|pfx|pem|key|log|pdb|map|cs|vue|ts)$|(?:-wal|-shm)$/i.test(entry.name)) findings.push('private, source or debug file')
     else if (/^appsettings.*\.json$/.test(entry.name)) {
       const config = JSON.parse(readFileSync(path, 'utf8'))
-      if (config.Jwt?.Key || config.AdminAuth?.PasswordHash || config.Telegram?.BotToken || config.ConnectionStrings?.DefaultConnection) findings.push('populated runtime secret')
+      if (config.Jwt?.Key || config.AdminAuth?.Password || config.AdminAuth?.PasswordHash || config.Telegram?.BotToken || config.TelegramChat?.BotToken ||
+        Object.values(config.ConnectionStrings || {}).some(value => typeof value === 'string' && value.trim())) findings.push('populated runtime secret')
     }
   }
 }

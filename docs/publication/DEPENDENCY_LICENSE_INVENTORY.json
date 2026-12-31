@@ -1,0 +1,2684 @@
+{
+  "purpose": "Metadata inventory, not ownership approval or complete copyright-notice compliance certification.",
+  "source": "unchanged npm dependency graphs and restored API NuGet assets",
+  "packages": [
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@babel/helper-string-parser",
+      "version": "7.29.11",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@babel/parser",
+      "version": "7.29.12",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@babel/types",
+      "version": "7.29.11",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@cacheable/memory",
+      "version": "2.2.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@cacheable/utils",
+      "version": "2.5.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/android-arm",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/android-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/android-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-arm",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/linux-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@esbuild/win32-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint-community/eslint-utils",
+      "version": "4.10.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys",
+      "version": "3.4.3",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint-community/regexpp",
+      "version": "4.12.2",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint/config-array",
+      "version": "0.23.5",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint/config-helpers",
+      "version": "0.7.0",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint/core",
+      "version": "1.2.1",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint/object-schema",
+      "version": "3.0.5",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@eslint/plugin-kit",
+      "version": "0.7.3",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@humanfs/core",
+      "version": "0.19.2",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@humanfs/node",
+      "version": "0.16.8",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@humanfs/types",
+      "version": "0.15.0",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@humanwhocodes/module-importer",
+      "version": "1.0.1",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@humanwhocodes/retry",
+      "version": "0.4.3",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@isaacs/nonrecursive-glob-match",
+      "version": "1.1.13",
+      "licenseMetadata": "BlueOak-1.0.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@keyv/bigmap",
+      "version": "1.3.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@keyv/serialize",
+      "version": "1.1.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@playwright/test",
+      "version": "1.58.2",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-android-arm-eabi",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-android-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-android-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-darwin-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-darwin-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-freebsd-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-freebsd-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-arm64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-arm64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-loong64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-loong64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-ppc64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-riscv64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-s390x-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-x64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-linux-x64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-openbsd-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-openharmony-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-win32-arm64-msvc",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-win32-ia32-msvc",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-win32-x64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@rollup/rollup-win32-x64-msvc",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@types/esrecurse",
+      "version": "4.3.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@types/estree",
+      "version": "1.0.10",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@types/json-schema",
+      "version": "7.0.15",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/parser",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/project-service",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/scope-manager",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/tsconfig-utils",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/types",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/typescript-estree",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@typescript-eslint/visitor-keys",
+      "version": "8.72.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vitejs/plugin-vue",
+      "version": "5.2.4",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@volar/language-core",
+      "version": "2.4.30",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@volar/language-service",
+      "version": "2.4.30",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@volar/source-map",
+      "version": "2.4.30",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@volar/typescript",
+      "version": "2.4.30",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/compiler-core",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/compiler-dom",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/compiler-sfc",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/compiler-ssr",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/devtools-api",
+      "version": "6.6.4",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/language-core",
+      "version": "3.3.14",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/reactivity",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/runtime-core",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/runtime-dom",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/server-renderer",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/@vue/shared",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/acorn",
+      "version": "8.19.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/acorn-jsx",
+      "version": "5.3.2",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/ajv",
+      "version": "6.15.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/alien-signals",
+      "version": "3.2.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/balanced-match",
+      "version": "4.0.4",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/boolbase",
+      "version": "1.0.0",
+      "licenseMetadata": "ISC",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/brace-expansion",
+      "version": "5.1.6",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/cacheable",
+      "version": "2.5.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/cross-spawn",
+      "version": "7.1.2",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/csstype",
+      "version": "3.2.3",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/debug",
+      "version": "4.4.3",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/deep-is",
+      "version": "0.1.4",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/entities",
+      "version": "7.0.1",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/esbuild",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/escape-string-regexp",
+      "version": "4.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/eslint",
+      "version": "10.14.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/eslint-plugin-vue",
+      "version": "10.12.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/eslint-scope",
+      "version": "9.1.2",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/eslint-visitor-keys",
+      "version": "5.0.1",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/espree",
+      "version": "11.2.0",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/esquery",
+      "version": "1.7.0",
+      "licenseMetadata": "BSD-3-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/esrecurse",
+      "version": "4.3.0",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/estraverse",
+      "version": "5.3.0",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/estree-walker",
+      "version": "2.0.2",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/esutils",
+      "version": "2.0.3",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/fast-deep-equal",
+      "version": "3.1.3",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/fast-json-stable-stringify",
+      "version": "2.1.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/fast-levenshtein",
+      "version": "2.0.6",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/fdir",
+      "version": "6.5.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/file-entry-cache",
+      "version": "11.1.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/find-up",
+      "version": "5.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/flat-cache",
+      "version": "6.1.23",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/flatted",
+      "version": "3.4.4",
+      "licenseMetadata": "ISC",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/fsevents",
+      "version": "2.3.2",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/glob-parent",
+      "version": "6.0.2",
+      "licenseMetadata": "ISC",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/globals",
+      "version": "16.5.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/hashery",
+      "version": "1.5.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/hookified",
+      "version": "1.15.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/ignore",
+      "version": "5.3.2",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/imurmurhash",
+      "version": "0.1.4",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/is-extglob",
+      "version": "2.1.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/is-glob",
+      "version": "4.0.3",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/isexe",
+      "version": "2.0.0",
+      "licenseMetadata": "ISC",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/json-schema-traverse",
+      "version": "0.4.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/json-stable-stringify-without-jsonify",
+      "version": "1.0.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/keyv",
+      "version": "5.6.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/levn",
+      "version": "0.4.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/locate-path",
+      "version": "6.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/magic-string",
+      "version": "0.30.21",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/minimatch",
+      "version": "11.0.25",
+      "licenseMetadata": "BlueOak-1.0.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/ms",
+      "version": "2.1.3",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/muggle-string",
+      "version": "0.4.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/nanoid",
+      "version": "3.3.20",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/natural-compare",
+      "version": "1.4.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/nth-check",
+      "version": "2.1.1",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/optionator",
+      "version": "0.9.4",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/p-limit",
+      "version": "3.1.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/p-locate",
+      "version": "5.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/path-browserify",
+      "version": "1.0.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/path-exists",
+      "version": "4.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/path-key",
+      "version": "3.1.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/picocolors",
+      "version": "1.1.1",
+      "licenseMetadata": "ISC",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/picomatch",
+      "version": "4.0.7",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/playwright",
+      "version": "1.58.2",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/playwright-core",
+      "version": "1.58.2",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/postcss",
+      "version": "8.5.32",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/postcss-selector-parser",
+      "version": "7.2.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/prelude-ls",
+      "version": "1.2.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/punycode",
+      "version": "2.3.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/qified",
+      "version": "0.10.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/qified/node_modules/hookified",
+      "version": "2.2.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/rollup",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/semver",
+      "version": "7.8.6",
+      "licenseMetadata": "ISC",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/shebang-command",
+      "version": "2.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/shebang-regex",
+      "version": "3.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/source-map-js",
+      "version": "1.2.2",
+      "licenseMetadata": "BSD-3-Clause",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/tinyglobby",
+      "version": "0.2.17",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/ts-api-utils",
+      "version": "2.5.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/type-check",
+      "version": "0.4.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/typescript",
+      "version": "5.9.3",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/uri-js",
+      "version": "4.4.1",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/util-deprecate",
+      "version": "1.0.2",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vite",
+      "version": "6.4.6",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vite/node_modules/fsevents",
+      "version": "2.3.3",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vscode-jsonrpc",
+      "version": "10.0.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vscode-languageserver-protocol",
+      "version": "3.18.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vscode-languageserver-textdocument",
+      "version": "1.0.16",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vscode-languageserver-types",
+      "version": "3.18.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vscode-uri",
+      "version": "3.2.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vue",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vue-eslint-parser",
+      "version": "10.4.1",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vue-router",
+      "version": "4.6.4",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/vue-tsc",
+      "version": "3.3.14",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/which",
+      "version": "2.0.2",
+      "licenseMetadata": "ISC",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/word-wrap",
+      "version": "1.2.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/xml-name-validator",
+      "version": "5.0.0",
+      "licenseMetadata": "Apache-2.0",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend",
+      "package": "node_modules/yocto-queue",
+      "version": "0.1.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@babel/helper-string-parser",
+      "version": "7.29.11",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@babel/parser",
+      "version": "7.29.12",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@babel/types",
+      "version": "7.29.11",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/android-arm",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/android-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/android-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-arm",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/linux-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@esbuild/win32-x64",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-android-arm-eabi",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-android-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-android-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-darwin-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-darwin-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-freebsd-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-freebsd-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-arm64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-arm64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-loong64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-loong64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-ppc64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-riscv64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-s390x-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-x64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-linux-x64-musl",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-openbsd-x64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-openharmony-arm64",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-win32-arm64-msvc",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-win32-ia32-msvc",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-win32-x64-gnu",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@rollup/rollup-win32-x64-msvc",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@types/estree",
+      "version": "1.0.10",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vitejs/plugin-vue",
+      "version": "5.2.4",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/compiler-core",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/compiler-dom",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/compiler-sfc",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/compiler-ssr",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/reactivity",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/runtime-core",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/runtime-dom",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/server-renderer",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/@vue/shared",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/csstype",
+      "version": "3.2.3",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/entities",
+      "version": "7.0.1",
+      "licenseMetadata": "BSD-2-Clause",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/esbuild",
+      "version": "0.25.12",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/estree-walker",
+      "version": "2.0.2",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/fdir",
+      "version": "6.5.0",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/fsevents",
+      "version": "2.3.3",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/magic-string",
+      "version": "0.30.21",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/nanoid",
+      "version": "3.3.20",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/picocolors",
+      "version": "1.1.1",
+      "licenseMetadata": "ISC",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/picomatch",
+      "version": "4.0.7",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/postcss",
+      "version": "8.5.32",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/rollup",
+      "version": "4.67.5",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/source-map-js",
+      "version": "1.2.2",
+      "licenseMetadata": "BSD-3-Clause",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/tinyglobby",
+      "version": "0.2.17",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/vite",
+      "version": "6.4.6",
+      "licenseMetadata": "MIT",
+      "scope": "development/build"
+    },
+    {
+      "ecosystem": "npm",
+      "graph": "frontend/admin",
+      "package": "node_modules/vue",
+      "version": "3.5.44",
+      "licenseMetadata": "MIT",
+      "scope": "runtime"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "ClosedXML.Parser/2.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/ClosedXML/ClosedXML.Parser",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "ClosedXML/0.105.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/ClosedXML/ClosedXML",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "DocumentFormat.OpenXml.Framework/3.1.1",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/Open-XML-SDK",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "DocumentFormat.OpenXml/3.1.1",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/Open-XML-SDK",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "ExcelNumberFormat/1.1.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/andersnm/ExcelNumberFormat",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Humanizer.Core/2.14.1",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/Humanizr/Humanizer",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://asp.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.AspNetCore.Identity.EntityFrameworkCore/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://asp.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.Bcl.Cryptography/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.Build.Framework/18.0.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "http://go.microsoft.com/fwlink/?LinkId=624683",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.CodeAnalysis.Analyzers/3.11.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/roslyn-analyzers",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.CodeAnalysis.CSharp.Workspaces/5.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/roslyn",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.CodeAnalysis.CSharp/5.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/roslyn",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.CodeAnalysis.Common/5.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/roslyn",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.CodeAnalysis.Workspaces.Common/5.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/roslyn",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.CodeAnalysis.Workspaces.MSBuild/5.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/dotnet/roslyn",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.EntityFrameworkCore.Abstractions/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.EntityFrameworkCore.Analyzers/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.EntityFrameworkCore.Design/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.EntityFrameworkCore.Relational/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.EntityFrameworkCore.Tools/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.EntityFrameworkCore/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://docs.microsoft.com/ef/core/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.Extensions.DependencyModel/10.0.16",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.IdentityModel.Abstractions/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.IdentityModel.JsonWebTokens/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.IdentityModel.Logging/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.IdentityModel.Protocols/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.IdentityModel.Tokens/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Microsoft.VisualStudio.SolutionPersistence/1.0.52",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/microsoft/vs-solutionpersistence",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Mono.TextTemplating/3.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/mono/t4",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Newtonsoft.Json/13.0.4",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://www.newtonsoft.com/json",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Npgsql.EntityFrameworkCore.PostgreSQL/10.0.4",
+      "licenseMetadata": "PostgreSQL",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/npgsql/efcore.pg",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Npgsql/10.0.4",
+      "licenseMetadata": "PostgreSQL",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/npgsql/npgsql",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "RBush.Signed/4.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": null,
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "SixLabors.Fonts/1.0.0",
+      "licenseMetadata": "Apache-2.0",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/SixLabors/Fonts",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.CodeDom/6.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.Composition.AttributedModel/9.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.Composition.Convention/9.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.Composition.Hosting/9.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.Composition.Runtime/9.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.Composition.TypedParts/9.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.Composition/9.0.0",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.IO.Packaging/8.0.1",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://dot.net/",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "System.IdentityModel.Tokens.Jwt/8.19.2",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    },
+    {
+      "ecosystem": "NuGet",
+      "graph": "API restored assets",
+      "package": "Telegram.Bot/22.9.5.3",
+      "licenseMetadata": "MIT",
+      "licenseType": "expression",
+      "projectUrl": "https://github.com/TelegramBots/Telegram.Bot",
+      "scope": "runtime/tool transitive; exact publication deps.json determines deployed subset"
+    }
+  ]
+}
