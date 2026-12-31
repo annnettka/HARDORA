@@ -1,8 +1,9 @@
 import { createApiClient, queryPath } from '../shared/apiClient.js'
 import { createAdminTokenStore } from './features/adminToken.js'
+import { removeStoredValue } from '../shared/browserStorage.js'
 
-const TOKEN_KEY = 'compzona_admin_token'
-try { localStorage.removeItem(TOKEN_KEY) } catch { /* Remove obsolete persistent credentials when permitted. */ }
+const TOKEN_KEY = 'hardora_admin_token'
+try { removeStoredValue(localStorage, TOKEN_KEY) } catch { /* Remove obsolete persistent credentials when permitted. */ }
 const token = createAdminTokenStore()
 
 const { request, resolveImageUrl } = createApiClient(import.meta.env || {}, {

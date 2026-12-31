@@ -4,6 +4,6 @@ useDefault = true
 [[allowlists]]
 description = "Reviewed non-secret configurator storage key; preserve existing saved-build compatibility"
 condition = "AND"
-paths = ['''(^|/)frontend/src/(features/configurator/useBuildSelection\.js|pages/Configurator\.vue)$''']
+paths = ['''(^|/)frontend/(shared/browserStorage\.js|src/features/configurator/useBuildSelection\.js)$''']
 regexTarget = "secret"
-regexes = ['''^compzona_cfg_v3$''']
+regexes = ['''^(hardora|compzona)_cfg_v3$''']

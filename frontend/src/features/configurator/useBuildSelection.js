@@ -1,9 +1,10 @@
+import { readStoredValue, removeStoredValue } from '../../../shared/browserStorage.js'
 import { computed, reactive, watch } from 'vue'
 
-const storageKey = 'compzona_cfg_v3'
+const storageKey = 'hardora_cfg_v3'
 export function readSavedBuild(groups) {
   try {
-    const saved = JSON.parse(localStorage.getItem(storageKey) ?? '{}')
+    const saved = JSON.parse(readStoredValue(localStorage, storageKey) ?? '{}')
     return Object.fromEntries(groups.filter(group => Number.isSafeInteger(Number(saved?.[group.key])) && Number(saved[group.key]) > 0)
       .map(group => [group.key, Number(saved[group.key])]))
   } catch { return {} }
@@ -59,7 +60,7 @@ export function useBuildSelection(groups, onBoardRemoved) {
     try {
       const ids = Object.fromEntries(Object.entries(selected).map(([slot, item]) => [slot, item.id]))
       if (Object.keys(ids).length) localStorage.setItem(storageKey, JSON.stringify(ids))
-      else localStorage.removeItem(storageKey)
+      else removeStoredValue(localStorage, storageKey)
     } catch {
       // Selection remains available in the current tab when storage is unavailable.
     }

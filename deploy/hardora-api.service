@@ -8,7 +8,7 @@ Wants=network-online.target
 User=hardora
 Group=hardora
 WorkingDirectory=/srv/hardora/current/api
-ExecStart=/usr/bin/dotnet /srv/hardora/current/api/CompZona.Api.dll
+ExecStart=/usr/bin/dotnet /srv/hardora/current/api/Hardora.Api.dll
 EnvironmentFile=/etc/hardora/runtime.env
 Environment=ASPNETCORE_URLS=http://127.0.0.1:5249
 Environment=ASPNETCORE_ENVIRONMENT=Production

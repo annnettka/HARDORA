@@ -22,8 +22,8 @@ For the Identity cutover, add tables first, explicitly import the configured adm
 From a trusted operator shell with the **approved migration connection/settings** supplied privately:
 
 ```sh
-dotnet /reviewed-release/api/CompZona.Api.dll --migrate
-dotnet /reviewed-release/api/CompZona.Api.dll --check-migrations
+dotnet /reviewed-release/api/Hardora.Api.dll --migrate
+dotnet /reviewed-release/api/Hardora.Api.dll --check-migrations
 # Provision/import through the CLI as described in ADMIN_AUTH_ARCHITECTURE.md.
 ```
 

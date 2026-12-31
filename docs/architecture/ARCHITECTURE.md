@@ -1,8 +1,8 @@
-# HARDORA architecture (CompZona internals)
+# HARDORA architecture (Hardora internals)
 
 Current authentication and delivery ownership is described in the Phase 5 section below. Earlier phase sections retain historical architecture context and do not override the current Identity/session implementation.
 
-CompZona is a modular monolith: one ASP.NET Core API, one PostgreSQL database and two separately built Vue SPAs. It retains existing routes, record shapes and deployment topology where feasible. Keeping commerce in one database lets inventory, orders, cart reconciliation and notification jobs commit together.
+Hardora is a modular monolith: one ASP.NET Core API, one PostgreSQL database and two separately built Vue SPAs. It retains existing routes, record shapes and deployment topology where feasible. Keeping commerce in one database lets inventory, orders, cart reconciliation and notification jobs commit together.
 
 ```mermaid
 flowchart LR
@@ -25,7 +25,7 @@ flowchart LR
 
 | Boundary | Implementation |
 | --- | --- |
-| HTTP and startup | `Program.cs` delegates to `backend/CompZona.Api/Hosting/ApiApplication.cs` for service wiring, proxy trust, origin and rate limits, middleware and migrations. Controllers bind requests, authorize, apply transport budgets and map feature outcomes. Catalog controllers contain no EF queries. `PersistenceErrors.cs` maps catalog validation, uniqueness and concurrency failures to safe HTTP responses. |
+| HTTP and startup | `Program.cs` delegates to `backend/Hardora.Api/Hosting/ApiApplication.cs` for service wiring, proxy trust, origin and rate limits, middleware and migrations. Controllers bind requests, authorize, apply transport budgets and map feature outcomes. Catalog controllers contain no EF queries. `PersistenceErrors.cs` maps catalog validation, uniqueness and concurrency failures to safe HTTP responses. |
 | Catalog reads | `Features/Catalog/CatalogReader.cs` orchestrates primary lists/search/details/similar products. `LegacyCatalogQueries.cs` adapts the retained systems/peripherals routes. `CatalogFilters.cs` owns matching and stable ordering with explicit route-contract differences. `CatalogFacetFields.cs` derives specification columns from the same typed bindings used for product reads/writes; predicates and counts use all columns of an alias. `CatalogTaxonomy.cs` owns category/part aliases, type inference and fixed admin metadata. |
 | Catalog contracts and writes | `DTO/ProductDtos.cs` exposes related list/search/detail response records, never the persistence entity. `ProductDetails.cs` owns flat SQL projection and response assembly. `ProductSpecifications.cs` declares 20 explicit typed subtype bindings once for reading, writing and facet columns. `CatalogMutation.cs` distinguishes create, legacy PUT, modern supplied-field PATCH and workbook contracts; `ProductMutationFields.cs` owns flat assignments and `CatalogMutationValidation.cs` enforces server invariants. `CatalogWriter.cs` stages changes and saves; import reuses its staging within one whole-file transaction. |
 | Catalog interchange and persistence | `CatalogWorkbookFormat.cs` bounds/decodes OpenXML packages, `CatalogWorkbookRows.cs` adapts the same positional 12 columns, and import/export orchestrators handle persistence and narrow export projection. `Data/Configurations/ProductConfiguration.cs` holds existing EF mapping without a schema change. Excel is interchange, not a specification-complete backup. |
@@ -76,7 +76,7 @@ Limits: boundaries are import conventions rather than separate packages; much st
 
 ## HARDORA presentation ownership (Phase 4B)
 
-The public brand is HARDORA; solution/namespaces, API contracts, authentication and persisted browser keys retain CompZona technical identifiers for compatibility. `frontend/shared/brand.js` owns the portfolio name/default reserved origin, and `src/config/publicContact.js` owns explicitly fictional public contacts. Route/product SEO uses `VITE_PUBLIC_SITE_URL` with the same demonstration fallback. Backend Telegram/customer records are unchanged.
+The public brand is HARDORA; solution/namespaces, API contracts, authentication and persisted browser keys retain Hardora technical identifiers for compatibility. `frontend/shared/brand.js` owns the portfolio name/default reserved origin, and `src/config/publicContact.js` owns explicitly fictional public contacts. Route/product SEO uses `VITE_PUBLIC_SITE_URL` with the same demonstration fallback. Backend Telegram/customer records are unchanged.
 
 Both SPA entries import `frontend/shared/theme.css`: neutral light surfaces, restrained Tiffany detail, darker accessible action color, common focus/motion treatment and limited glass surfaces. Existing local style owners retain their layout/responsive rules and consume semantic tokens. Banner content is accessible HTML with a conceptual generated illustration, rather than baked-in old branding. Existing banner disposal/navigation remains; reduced motion disables autoplay. Mobile admin tables scroll inside the workspace. See Phase 4B brand/UI refresh (private historical reference omitted from this source export) for actual verification and the intentionally versioned screenshot set; original Phase 4 screenshots remain historical evidence.
 

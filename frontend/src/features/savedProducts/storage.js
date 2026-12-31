@@ -1,12 +1,13 @@
-export const FAVORITES_KEY = 'compzona:favorites'
-export const COMPARE_KEY = 'compzona:compare'
+import { readStoredValue } from '../../../shared/browserStorage.js'
+export const FAVORITES_KEY = 'hardora:favorites'
+export const COMPARE_KEY = 'hardora:compare'
 export const MAX_COMPARE = 6
 const fallback = new Map()
 
 export function readList(key) {
   if (fallback.has(key)) return fallback.get(key)
   try {
-    const parsed = JSON.parse(localStorage.getItem(key) || '[]')
+    const parsed = JSON.parse(readStoredValue(localStorage, key) || '[]')
     return Array.isArray(parsed) ? parsed.filter(item => item?.id != null) : []
   } catch {
     return []

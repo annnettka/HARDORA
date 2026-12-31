@@ -88,17 +88,17 @@ try {
   const database = run(binary('psql'), ['-h', '127.0.0.1', '-p', '21135', '-U', 'hardora_demo', '-d', 'postgres', '-tAc', "SELECT 1 FROM pg_database WHERE datname='hardora_dev'"], { env: dbEnv })
   if (database !== '1') run(binary('createdb'), ['-h', '127.0.0.1', '-p', '21135', '-U', 'hardora_demo', 'hardora_dev'], { env: dbEnv })
   console.log('Building the API for the isolated demo database…')
-  run('dotnet', ['build', 'backend/CompZona.Api', '--artifacts-path', join(scratch, 'build')], { stdio: 'inherit' })
-  const assembly = join(scratch, 'build/bin/CompZona.Api/debug/CompZona.Api.dll')
+  run('dotnet', ['build', 'backend/Hardora.Api', '--artifacts-path', join(scratch, 'build')], { stdio: 'inherit' })
+  const assembly = join(scratch, 'build/bin/Hardora.Api/debug/Hardora.Api.dll')
   const env = {
     ...process.env, ASPNETCORE_ENVIRONMENT: 'Development', DOTNET_ENVIRONMENT: 'Development', ASPNETCORE_URLS: 'http://127.0.0.1:5249',
     ConnectionStrings__DefaultConnection: `Host=127.0.0.1;Port=21135;Database=hardora_dev;Username=hardora_demo;Password=${state.dbPassword}`,
     Jwt__Key: state.jwt,
     APPLY_MIGRATIONS: 'false', APPLY_SEED: 'true', TelegramChat__Enabled: 'false', Telegram__BotToken: '', Telegram__ChatId: '',
-    COMPZONA_VITE_API_TARGET: 'http://127.0.0.1:5249', VITE_API_BASE: '/api', VITE_DATA_MODE: 'server',
+    HARDORA_VITE_API_TARGET: 'http://127.0.0.1:5249', VITE_API_BASE: '/api', VITE_DATA_MODE: 'server',
   }
-  provisionDemo(assembly, { username: state.username, password: state.password, env, cwd: join(root, 'backend/CompZona.Api') })
-  const api = start('api', 'dotnet', [assembly], env, join(root, 'backend/CompZona.Api'))
+  provisionDemo(assembly, { username: state.username, password: state.password, env, cwd: join(root, 'backend/Hardora.Api') })
+  const api = start('api', 'dotnet', [assembly], env, join(root, 'backend/Hardora.Api'))
   await ready('http://127.0.0.1:5249/health', api)
   const store = start('storefront', process.execPath, [vite], env, join(root, 'frontend'))
   const admin = start('admin', process.execPath, [vite], env, join(root, 'frontend/admin'))

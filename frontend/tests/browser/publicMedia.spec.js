@@ -13,8 +13,8 @@ for (const route of ['/', '/systems', '/parts', '/peripherals', '/product/42', '
       return true
     } })
     await page.addInitScript(product => {
-      localStorage.setItem('compzona:favorites', JSON.stringify([product]))
-      localStorage.setItem('compzona:compare', JSON.stringify([product]))
+      localStorage.setItem('hardora:favorites', JSON.stringify([product]))
+      localStorage.setItem('hardora:compare', JSON.stringify([product]))
     }, product)
     await page.route('**' + missing, route => route.fulfill({ status: 404, body: '' }))
     const failedSources = []
@@ -27,7 +27,7 @@ for (const route of ['/', '/systems', '/parts', '/peripherals', '/product/42', '
     await expect(image).toHaveAttribute('aria-description', 'Зображення недоступне')
     expect(failedSources).toEqual([])
     // Rendering fallback must not rewrite saved product media or its price.
-    expect(await page.evaluate(() => JSON.parse(localStorage.getItem('compzona:favorites'))[0]))
+    expect(await page.evaluate(() => JSON.parse(localStorage.getItem('hardora:favorites'))[0]))
       .toMatchObject({ mainImage: missing, price: 1000, salePrice: 900 })
   })
 }

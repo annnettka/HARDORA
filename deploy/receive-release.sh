@@ -23,7 +23,7 @@ tar --no-same-owner -xzf "$archive" -C "$release"
 set -a
 source /etc/hardora/runtime.env
 set +a
-dotnet "$release/api/CompZona.Api.dll" --check-migrations
+dotnet "$release/api/Hardora.Api.dll" --check-migrations
 mkdir -p "$release/api/wwwroot"
 ln -s /var/lib/hardora/uploads "$release/api/wwwroot/uploads"
 previous=$(readlink "$base/current" || true)

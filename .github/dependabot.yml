@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: nuget
-    directory: /backend/CompZona.Api
+    directory: /backend/Hardora.Api
     schedule: {interval: weekly}
   - package-ecosystem: npm
     directory: /frontend

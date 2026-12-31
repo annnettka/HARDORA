@@ -16,7 +16,7 @@ export const fixtureOrder = {
 export async function frontendFixture(page, { authenticated = false, products = [fixtureProduct], handler } = {}) {
   await page.clock.setFixedTime(new Date('2026-01-02T12:00:00Z'))
   await page.addInitScript(authed => {
-    if (authed) sessionStorage.setItem('compzona_admin_token', 'synthetic-browser-token')
+    if (authed) sessionStorage.setItem('hardora_admin_token', 'synthetic-browser-token')
   }, authenticated)
   await page.route('**/*', async route => {
     const path = new URL(route.request().url()).pathname
