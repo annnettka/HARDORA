@@ -121,6 +121,15 @@ jobs:
           python3 scripts/check-canonical-assets.py
           python3 scripts/test-canonical-assets.py
       - run: python3 scripts/test-release-validator.py
+      - run: python3 scripts/test-release-hygiene.py
+      - name: Verify version and record exact current source manifest
+        run: python3 scripts/release-source-manifest.py --output "$RUNNER_TEMP/hardora-source-manifest.json"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: source-manifest-${{ github.sha }}
+          path: ${{ runner.temp }}/hardora-source-manifest.json
+          retention-days: 7
+          if-no-files-found: error
       - name: Redacted current source scan
         run: gitleaks dir . --redact=100 --no-banner
       - name: Full proposed history (old private ancestry is expected to fail)
@@ -160,11 +169,13 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with: {node-version: '24'}
       - run: |
-          dotnet publish backend/CompZona.Api -c Release -o release/api
+          dotnet publish backend/CompZona.Api -c Release -o release/api -p:DebugType=None -p:DebugSymbols=false
           npm --prefix frontend ci
           npm --prefix frontend/admin ci
           npm --prefix frontend run build -- --outDir ../release/storefront
           npm --prefix frontend/admin run build -- --outDir ../../release/admin
+          python3 scripts/release-source-manifest.py --output release/SOURCE_MANIFEST.json
+          printf '1.0.0' > release/VERSION
           node scripts/check-release.mjs release
           printf '%s' "$REVISION" > release/REVISION
           checksum_file="$(mktemp)"

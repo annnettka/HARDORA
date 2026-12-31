@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
+    <Version>1.0.0</Version>
     <RuntimeFrameworkVersion>10.0.16</RuntimeFrameworkVersion>
     <UserSecretsId>CompZona.Api.Development</UserSecretsId>
     <DefaultItemExcludes>$(DefaultItemExcludes);publish/**;publish-prod/**</DefaultItemExcludes>
