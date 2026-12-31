@@ -19,7 +19,7 @@ test('admin logout sends the bearer for server revocation before clearing tab st
   await page.getByRole('button', { name: 'Вийти', exact: true }).click()
   await expect(page.getByLabel('Логін', { exact: true })).toBeVisible()
   expect(revoked).toBe(true)
-  expect(await page.evaluate(() => sessionStorage.getItem('compzona_admin_token'))).toBeNull()
+  expect(await page.evaluate(() => sessionStorage.getItem('hardora_admin_token'))).toBeNull()
 })
 
 test('a rejected bearer returns the admin workspace to login and discards stale state', async ({ page }) => {
@@ -37,7 +37,7 @@ test('a rejected bearer returns the admin workspace to login and discards stale 
   await expect(page.getByLabel('Логін', { exact: true })).toBeVisible()
   await expect(page.getByRole('alert')).toContainText('Сесія завершилась')
   await expect(page.locator('.products-table')).toHaveCount(0)
-  expect(await page.evaluate(() => sessionStorage.getItem('compzona_admin_token'))).toBeNull()
+  expect(await page.evaluate(() => sessionStorage.getItem('hardora_admin_token'))).toBeNull()
 })
 
 test('failed logout revocation is reported honestly while local state is cleared', async ({ page }) => {
@@ -51,7 +51,7 @@ test('failed logout revocation is reported honestly while local state is cleared
   await page.getByRole('button', { name: 'Вийти', exact: true }).click()
   await expect(page.getByLabel('Логін', { exact: true })).toBeVisible()
   await expect(page.getByRole('alert')).toContainText('відкликання не підтверджено')
-  expect(await page.evaluate(() => sessionStorage.getItem('compzona_admin_token'))).toBeNull()
+  expect(await page.evaluate(() => sessionStorage.getItem('hardora_admin_token'))).toBeNull()
 })
 
 test('a late rejection for an old bearer cannot clear a replacement session', async ({ page }) => {
@@ -74,7 +74,7 @@ test('a late rejection for an old bearer cannot clear a replacement session', as
   await pending.fulfill({ status: 401, json: {} })
   await page.evaluate(() => window.oldAdminRequest)
   await expect(page.locator('.products-table')).toBeVisible()
-  expect(await page.evaluate(() => sessionStorage.getItem('compzona_admin_token'))).toBe('replacement-browser-token')
+  expect(await page.evaluate(() => sessionStorage.getItem('hardora_admin_token'))).toBe('replacement-browser-token')
 })
 
 test('an obsolete logout cannot clear a newer login after expiry', async ({ page }) => {
@@ -99,5 +99,5 @@ test('an obsolete logout cannot clear a newer login after expiry', async ({ page
   await expect(page.locator('.products-table')).toBeVisible()
   await pending.fulfill({ status: 204, body: '' }).catch(() => { }) // Obsolete fetch may already be aborted.
   await expect(page.locator('.products-table')).toBeVisible()
-  expect(await page.evaluate(() => sessionStorage.getItem('compzona_admin_token'))).toBe('replacement-browser-token')
+  expect(await page.evaluate(() => sessionStorage.getItem('hardora_admin_token'))).toBe('replacement-browser-token')
 })

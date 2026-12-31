@@ -15,7 +15,7 @@ Five failed attempts lock an account for 15 minutes. Attempts on one user are se
 Run from a trusted host with the application's database/JWT settings available. Migrations are separate. Passwords are read from standard input, never command arguments. Use a masked prompt/secret-manager pipe; do not put credentials in shell history.
 
 ```powershell
-# From backend/CompZona.Api after building; configure Development/user-secrets locally.
+# From backend/Hardora.Api after building; configure Development/user-secrets locally.
 dotnet run --no-build --no-launch-profile -- --migrate
 $password = Read-Host 'New owner passphrase' -MaskInput
 $password | dotnet run --no-build --no-launch-profile -- --admin bootstrap my-owner

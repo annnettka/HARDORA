@@ -9,15 +9,15 @@ import { fixtureConnection } from './fixture.mjs'
 fixtureConnection()
 const root = fileURLToPath(new URL('../../', import.meta.url))
 const vite = join(root, 'node_modules/vite/bin/vite.js')
-const output = mkdtempSync(join(tmpdir(), 'compzona-live-'))
+const output = mkdtempSync(join(tmpdir(), 'hardora-live-'))
 const storeDist = join(output, 'storefront')
 const adminDist = join(output, 'admin')
 const env = {
   ...process.env,
   VITE_API_BASE: '/api',
-  COMPZONA_LIVE_ADMIN_PASSWORD: randomBytes(24).toString('hex'),
-  COMPZONA_LIVE_STORE_DIST: storeDist,
-  COMPZONA_LIVE_ADMIN_DIST: adminDist,
+  HARDORA_LIVE_ADMIN_PASSWORD: randomBytes(24).toString('hex'),
+  HARDORA_LIVE_STORE_DIST: storeDist,
+  HARDORA_LIVE_ADMIN_DIST: adminDist,
 }
 
 function run(args, cwd) {

@@ -19,15 +19,15 @@ jobs:
       postgres:
         image: postgres:16
         env:
-          POSTGRES_DB: compzona_test
-          POSTGRES_USER: compzona_test
+          POSTGRES_DB: hardora_test
+          POSTGRES_USER: hardora_test
           POSTGRES_PASSWORD: disposable-ci-only
         ports: ['5432:5432']
         options: >-
-          --health-cmd "pg_isready -U compzona_test -d compzona_test"
+          --health-cmd "pg_isready -U hardora_test -d hardora_test"
           --health-interval 5s --health-timeout 5s --health-retries 10
     env:
-      COMPZONA_TEST_POSTGRES: Host=127.0.0.1;Port=5432;Database=compzona_test;Username=compzona_test;Password=disposable-ci-only
+      HARDORA_TEST_POSTGRES: Host=127.0.0.1;Port=5432;Database=hardora_test;Username=hardora_test;Password=disposable-ci-only
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with: {persist-credentials: false}
@@ -35,19 +35,19 @@ jobs:
         with: {dotnet-version: '10.0.x'}
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with: {node-version: '24'}
-      - run: dotnet restore CompZona.sln
-      - run: dotnet build CompZona.sln -c Debug --no-restore -p:EnableNETAnalyzers=true
-      - run: dotnet build CompZona.sln -c Release --no-restore -p:EnableNETAnalyzers=true
+      - run: dotnet restore Hardora.sln
+      - run: dotnet build Hardora.sln -c Debug --no-restore -p:EnableNETAnalyzers=true
+      - run: dotnet build Hardora.sln -c Release --no-restore -p:EnableNETAnalyzers=true
       - name: Roslyn security rules (all enabled, warnings fail)
-        run: dotnet build backend/CompZona.Api -c Release --no-restore -p:AnalysisModeSecurity=All -warnaserror
+        run: dotnet build backend/Hardora.Api -c Release --no-restore -p:AnalysisModeSecurity=All -warnaserror
       - name: Prove Roslyn security gate rejects unsafe token randomness
         run: python3 scripts/test-roslyn-security.py
-      - run: dotnet test CompZona.sln --no-build --no-restore --logger 'trx;LogFileName=backend.trx' --results-directory results
-      - run: dotnet format whitespace CompZona.sln --no-restore --verify-no-changes --include backend/CompZona.Api/Features/AdminAuth backend/CompZona.Api/Hosting backend/CompZona.Api.Tests
+      - run: dotnet test Hardora.sln --no-build --no-restore --logger 'trx;LogFileName=backend.trx' --results-directory results
+      - run: dotnet format whitespace Hardora.sln --no-restore --verify-no-changes --include backend/Hardora.Api/Features/AdminAuth backend/Hardora.Api/Hosting backend/Hardora.Api.Tests
       - run: dotnet tool restore
-      - run: dotnet ef migrations has-pending-model-changes --project backend/CompZona.Api
-      - run: dotnet ef migrations script --idempotent --project backend/CompZona.Api --output migration-review.sql
-      - run: dotnet list CompZona.sln package --vulnerable --include-transitive --format json > nuget-audit.json
+      - run: dotnet ef migrations has-pending-model-changes --project backend/Hardora.Api
+      - run: dotnet ef migrations script --idempotent --project backend/Hardora.Api --output migration-review.sql
+      - run: dotnet list Hardora.sln package --vulnerable --include-transitive --format json > nuget-audit.json
       - run: node scripts/check-nuget-audit.mjs nuget-audit.json
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
@@ -62,15 +62,15 @@ jobs:
       postgres:
         image: postgres:16
         env:
-          POSTGRES_DB: compzona_live_test
-          POSTGRES_USER: compzona_test
+          POSTGRES_DB: hardora_live_test
+          POSTGRES_USER: hardora_test
           POSTGRES_PASSWORD: disposable-ci-only
         ports: ['5432:5432']
         options: >-
-          --health-cmd "pg_isready -U compzona_test -d compzona_live_test"
+          --health-cmd "pg_isready -U hardora_test -d hardora_live_test"
           --health-interval 5s --health-timeout 5s --health-retries 10
     env:
-      COMPZONA_LIVE_POSTGRES: Host=127.0.0.1;Port=5432;Database=compzona_live_test;Username=compzona_test;Password=disposable-ci-only
+      HARDORA_LIVE_POSTGRES: Host=127.0.0.1;Port=5432;Database=hardora_live_test;Username=hardora_test;Password=disposable-ci-only
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with: {persist-credentials: false}
@@ -83,7 +83,7 @@ jobs:
           cache-dependency-path: |
             frontend/package-lock.json
             frontend/admin/package-lock.json
-      - run: dotnet build backend/CompZona.Api
+      - run: dotnet build backend/Hardora.Api
       - run: npm --prefix frontend ci
       - run: npm --prefix frontend/admin ci
       - run: npm --prefix frontend run lint
@@ -112,6 +112,7 @@ jobs:
           shellcheck scripts/run-sast.sh
       - name: actionlint with required inline ShellCheck
         run: actionlint -color -shellcheck=shellcheck
+      - run: python3 scripts/check-technical-branding.py
       - run: node scripts/check-public-tree.mjs
       - run: node scripts/check-public-media.mjs
       - name: Verify frozen initial publication provenance
@@ -169,7 +170,7 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with: {node-version: '24'}
       - run: |
-          dotnet publish backend/CompZona.Api -c Release -o release/api -p:DebugType=None -p:DebugSymbols=false
+          dotnet publish backend/Hardora.Api -c Release -o release/api -p:DebugType=None -p:DebugSymbols=false
           npm --prefix frontend ci
           npm --prefix frontend/admin ci
           npm --prefix frontend run build -- --outDir ../release/storefront

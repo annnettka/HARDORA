@@ -96,12 +96,12 @@ test('a late checkout response cannot confirm or reset a newer attempt', () => {
 })
 test('saved build storage rejects malformed IDs and ignores unknown slots', () => {
   globalThis.localStorage = storage()
-  localStorage.setItem('compzona_cfg_v3', JSON.stringify({ cpu: 42, mobo: -1, ram: 'oops', alien: 90 }))
+  localStorage.setItem('hardora_cfg_v3', JSON.stringify({ cpu: 42, mobo: -1, ram: 'oops', alien: 90 }))
   assert.deepEqual(readSavedBuild([{ key: 'cpu' }, { key: 'mobo' }, { key: 'ram' }]), { cpu: 42 })
 })
 test('late restoration respects deliberate clear, reset and newer selections', async () => {
   globalThis.localStorage = storage()
-  localStorage.setItem('compzona_cfg_v3', JSON.stringify({ cpu: 42, mobo: 43 }))
+  localStorage.setItem('hardora_cfg_v3', JSON.stringify({ cpu: 42, mobo: 43 }))
   const scope = effectScope()
   const build = scope.run(() => useBuildSelection([{ key: 'cpu' }, { key: 'mobo' }], () => { }))
   build.clear('cpu')

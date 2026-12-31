@@ -62,9 +62,9 @@ This is a modular monolith: one API, one database and two independently built SP
 
 ## Backend architecture
 
-`backend/CompZona.Api/Hosting` owns composition and HTTP policies. Controllers bind/authorize requests and delegate to concrete feature services. `Features/Catalog`, `Carts`, `Orders`, `AdminAuth`, `Chat`, `Notifications` and `Media` contain their respective behavior. EF Core and deliberate PostgreSQL row/advisory locks implement persistence and concurrency.
+`backend/Hardora.Api/Hosting` owns composition and HTTP policies. Controllers bind/authorize requests and delegate to concrete feature services. `Features/Catalog`, `Carts`, `Orders`, `AdminAuth`, `Chat`, `Notifications` and `Media` contain their respective behavior. EF Core and deliberate PostgreSQL row/advisory locks implement persistence and concurrency.
 
-These are source boundaries within one project, not independently deployable assemblies. Some shared DTO/EF dependencies and broad legacy compatibility contracts remain. Internal `CompZona` names preserve compatibility; they do not imply imported private history.
+These are source boundaries within one project, not independently deployable assemblies. Some shared DTO/EF dependencies and broad legacy compatibility contracts remain. Technical projects and namespaces use `Hardora`; narrowly scoped legacy state/protocol identifiers preserve existing sessions and database coordination. The sanitized repository has independent Git history.
 
 ## Frontend architecture
 
@@ -151,21 +151,21 @@ The isolated launcher supplies its own synthetic settings. For separately config
 | `Jwt__Issuer`, `Jwt__Audience`, `Jwt__ExpiresMinutes` | Compatible issuer/audience; bounded lifetime, default 15 minutes |
 | `APPLY_MIGRATIONS`, `APPLY_SEED` | False normally; explicit migration command, seed only in Development |
 | `HARDORA_PG_BIN` | Optional PostgreSQL binary directory for launcher |
-| `COMPZONA_VITE_API_TARGET`, `VITE_API_BASE` | Loopback development proxy target and browser API path `/api` |
-| `COMPZONA_TEST_POSTGRES`, `COMPZONA_LIVE_POSTGRES` | Separate disposable test database connections |
+| `HARDORA_VITE_API_TARGET`, `VITE_API_BASE` | Loopback development proxy target and browser API path `/api` |
+| `HARDORA_TEST_POSTGRES`, `HARDORA_LIVE_POSTGRES` | Separate disposable test database connections |
 | `Cors__Origins__0`, `ForwardedHeaders__TrustedProxies__0`, `AllowedHosts` | Exact deployed origins, trusted proxies and hosts; operator-owned |
 | `Telegram__BotToken`, `Telegram__ChatId`, `TelegramChat__Enabled`, `TelegramChat__BotToken`, `TelegramChat__SupportChatId` | Optional real integrations; disabled in demo, secrets outside source |
 
-For a configured local database, use `dotnet user-secrets set --project backend/CompZona.Api ConnectionStrings:DefaultConnection '<private-local-connection>'` and supply a random `Jwt:Key`. Avoid recording real values in shell history/shared logs. Start the API with `dotnet run --project backend/CompZona.Api --launch-profile http`, and each SPA in its own terminal. The storefront command alone starts neither database nor API.
+For a configured local database, use `dotnet user-secrets set --project backend/Hardora.Api ConnectionStrings:DefaultConnection '<private-local-connection>'` and supply a random `Jwt:Key`. Avoid recording real values in shell history/shared logs. Start the API with `dotnet run --project backend/Hardora.Api --launch-profile http`, and each SPA in its own terminal. The storefront command alone starts neither database nor API.
 
 ## Database migrations and first owner
 
 Review generated SQL and back up/rehearse restoration before any real migration. Normal production startup neither migrates nor seeds. The following commands require an explicitly configured **local** database and signing key; they are not production instructions:
 
 ```powershell
-dotnet build CompZona.sln
+dotnet build Hardora.sln
 $env:ASPNETCORE_ENVIRONMENT = 'Development'
-Push-Location backend/CompZona.Api
+Push-Location backend/Hardora.Api
 dotnet run --no-build --no-launch-profile -- --migrate
 $ownerPassword = Read-Host 'New local owner passphrase, at least 16 characters' -MaskInput
 $ownerPassword | dotnet run --no-build --no-launch-profile -- --admin bootstrap local-owner
@@ -177,14 +177,14 @@ Use PowerShell 7 for `-MaskInput`. Never hardcode or publish that value. The iso
 
 ## Testing instructions
 
-Point `COMPZONA_TEST_POSTGRES` at an isolated loopback database named `compzona_test`, with a synthetic role able to create test databases. `COMPZONA_LIVE_POSTGRES` must separately identify `compzona_live_test`. Missing infrastructure is not a passed integration suite; never select production.
+Point `HARDORA_TEST_POSTGRES` at an isolated loopback database named `hardora_test`, with a synthetic role able to create test databases. `HARDORA_LIVE_POSTGRES` must separately identify `hardora_live_test`. Missing infrastructure is not a passed integration suite; never select production.
 
 ```powershell
-dotnet restore CompZona.sln
-dotnet build CompZona.sln -c Debug --no-restore
-dotnet build CompZona.sln -c Release --no-restore
-dotnet test CompZona.sln
-dotnet ef migrations has-pending-model-changes --project backend/CompZona.Api
+dotnet restore Hardora.sln
+dotnet build Hardora.sln -c Debug --no-restore
+dotnet build Hardora.sln -c Release --no-restore
+dotnet test Hardora.sln
+dotnet ef migrations has-pending-model-changes --project backend/Hardora.Api
 npm.cmd --prefix frontend run test:frontend
 npm.cmd --prefix frontend run lint
 npm.cmd --prefix frontend run typecheck

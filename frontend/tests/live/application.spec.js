@@ -12,7 +12,7 @@ let apiHeaders
 async function authenticate(request) {
   if (apiHeaders) return apiHeaders
   const login = await request.post(apiOrigin + '/api/admin/auth/login', {
-    data: { username, password: process.env.COMPZONA_LIVE_ADMIN_PASSWORD },
+    data: { username, password: process.env.HARDORA_LIVE_ADMIN_PASSWORD },
   })
   expect(login.ok()).toBe(true)
   const { token } = await login.json()
@@ -96,7 +96,7 @@ test('production storefront and admin share real stock, quotes, checkout and pro
   await page.locator('.step-card').filter({ has: page.getByRole('heading', { name: 'Доставка', exact: true }) })
     .getByRole('button', { name: 'Продовжити', exact: true }).click()
   await page.getByRole('button', { name: /Післяплата/ }).click()
-  await page.getByPlaceholder('Введіть код').fill('COMPZONA7')
+  await page.getByPlaceholder('Введіть код').fill('HARDORA7')
   await page.getByRole('button', { name: 'ОК', exact: true }).click()
   await expect(page.getByText(/Знижку застосовано/)).toBeVisible()
   await page.getByRole('button', { name: 'Підтвердити замовлення' }).click()
@@ -116,7 +116,7 @@ test('production storefront and admin share real stock, quotes, checkout and pro
   await expect(page.getByPlaceholder('Логін')).toBeVisible()
   await page.screenshot({ path: testInfo.outputPath('admin-login-1440.png'), animations: 'disabled' })
   await page.getByPlaceholder('Логін').fill(username)
-  await page.getByPlaceholder('Пароль').fill(process.env.COMPZONA_LIVE_ADMIN_PASSWORD)
+  await page.getByPlaceholder('Пароль').fill(process.env.HARDORA_LIVE_ADMIN_PASSWORD)
   await page.getByRole('button', { name: 'Увійти' }).click()
   await page.getByText(title, { exact: true }).click()
   await page.getByPlaceholder('Напр., Gaming PC 1').fill(title + ' edited')
@@ -139,7 +139,7 @@ test('chat resumes through its cookie without persisting personal data in local 
   await expect(page.getByText('Synthetic browser transcript', { exact: true })).toBeVisible()
   await page.reload()
   await expect(page.getByText('Synthetic browser transcript', { exact: true })).toBeVisible()
-  expect(await page.evaluate(() => ['user', 'messages', 'sessionId'].map(key => localStorage.getItem('compzona:chat:' + key))))
+  expect(await page.evaluate(() => ['user', 'messages', 'sessionId'].map(key => localStorage.getItem('hardora:chat:' + key))))
     .toEqual([null, null, null])
 })
 
@@ -165,7 +165,7 @@ test('admin editors preserve legacy inventory and clear blank sale prices', asyn
 
   await page.goto(admin)
   await page.getByPlaceholder('Логін').fill(username)
-  await page.getByPlaceholder('Пароль').fill(process.env.COMPZONA_LIVE_ADMIN_PASSWORD)
+  await page.getByPlaceholder('Пароль').fill(process.env.HARDORA_LIVE_ADMIN_PASSWORD)
   await page.getByRole('button', { name: 'Увійти' }).click()
 
   for (const fixture of fixtures) {
@@ -207,8 +207,8 @@ test('real catalog, detail, favorites and comparison preserve zero and above-bas
   }
   await page.goto('/systems')
   await page.evaluate(items => {
-    localStorage.setItem('compzona:favorites', JSON.stringify(items))
-    localStorage.setItem('compzona:compare', JSON.stringify(items.map(item => ({ ...item, salePrice: 70 }))))
+    localStorage.setItem('hardora:favorites', JSON.stringify(items))
+    localStorage.setItem('hardora:compare', JSON.stringify(items.map(item => ({ ...item, salePrice: 70 }))))
   }, products)
   for (const path of ['/systems', '/favorites']) {
     await page.goto(path)
@@ -231,7 +231,7 @@ test('real catalog, detail, favorites and comparison preserve zero and above-bas
   }
   await page.goto(admin)
   await page.getByPlaceholder('Логін').fill(username)
-  await page.getByPlaceholder('Пароль').fill(process.env.COMPZONA_LIVE_ADMIN_PASSWORD)
+  await page.getByPlaceholder('Пароль').fill(process.env.HARDORA_LIVE_ADMIN_PASSWORD)
   await page.getByRole('button', { name: 'Увійти' }).click()
   const zero = products[3]
   const row = page.locator('.row').filter({ has: page.getByText(zero.title, { exact: true }) })
@@ -269,7 +269,7 @@ test('admin catalog edits use current versions and Excel UI round trips without 
   const { id } = await created.json()
   await page.goto(admin)
   await page.getByPlaceholder('Логін').fill(username)
-  await page.getByPlaceholder('Пароль').fill(process.env.COMPZONA_LIVE_ADMIN_PASSWORD)
+  await page.getByPlaceholder('Пароль').fill(process.env.HARDORA_LIVE_ADMIN_PASSWORD)
   await page.getByRole('button', { name: 'Увійти' }).click()
   await page.getByText(title, { exact: true }).click()
   await page.getByPlaceholder('Напр., Gaming PC 1').fill(title + ' edited')
@@ -336,7 +336,7 @@ test('admin order UI uses current versions through cancellation, restore, delive
   const id = (await created.json()).id
   await page.goto(admin)
   await page.getByLabel('Логін', { exact: true }).fill(username)
-  await page.getByLabel('Пароль', { exact: true }).fill(process.env.COMPZONA_LIVE_ADMIN_PASSWORD)
+  await page.getByLabel('Пароль', { exact: true }).fill(process.env.HARDORA_LIVE_ADMIN_PASSWORD)
   await page.getByRole('button', { name: 'Увійти', exact: true }).click()
   await page.getByRole('button', { name: /Всі замовлення/ }).click()
   const row = page.locator('.orders-table .row').filter({ hasText: name })

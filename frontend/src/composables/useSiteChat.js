@@ -1,14 +1,15 @@
+import { readStoredValue, removeStoredValue } from '../../shared/browserStorage.js'
 import { computed, reactive, onScopeDispose } from 'vue'
 import * as ChatApi from '@/api/chat.js'
 import { createRequestGate } from '../../shared/async/requestGate.js'
 
-const OPEN_KEY = 'compzona:chat:open'
+const OPEN_KEY = 'hardora:chat:open'
 
 function readOpenState() {
   try {
     // The server owns the session. Remove PII saved by earlier storefront builds.
-    for (const key of ['user', 'messages', 'sessionId']) localStorage.removeItem(`compzona:chat:${key}`)
-    return localStorage.getItem(OPEN_KEY) === '1'
+    for (const key of ['user', 'messages', 'sessionId']) removeStoredValue(localStorage, `hardora:chat:${key}`)
+    return readStoredValue(localStorage, OPEN_KEY) === '1'
   } catch {
     return false
   }

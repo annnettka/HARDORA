@@ -12,8 +12,8 @@ export default defineConfig({
       command: 'node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4184 --strictPort',
       url: storefront,
       env: {
-        COMPZONA_VITE_API_TARGET: apiOrigin,
-        COMPZONA_VITE_OUT_DIR: process.env.COMPZONA_LIVE_STORE_DIST,
+        HARDORA_VITE_API_TARGET: apiOrigin,
+        HARDORA_VITE_OUT_DIR: process.env.HARDORA_LIVE_STORE_DIST,
       },
     },
     {
@@ -21,8 +21,8 @@ export default defineConfig({
       cwd: './admin',
       url: admin,
       env: {
-        COMPZONA_VITE_API_TARGET: apiOrigin,
-        COMPZONA_VITE_OUT_DIR: process.env.COMPZONA_LIVE_ADMIN_DIST,
+        HARDORA_VITE_API_TARGET: apiOrigin,
+        HARDORA_VITE_OUT_DIR: process.env.HARDORA_LIVE_ADMIN_DIST,
       },
     },
   ],

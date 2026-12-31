@@ -84,8 +84,8 @@ for (const [name, route, mobile] of [
     const product = route === '/parts' ? { ...fixtureProduct, productType: 'part', partKind: 'Процесори', cpu: { brand: 'AMD', socket: 'AM5' } }
       : route === '/peripherals' ? { ...fixtureProduct, productType: 'peripheral', peripheralKind: 'Монітори', monitor: { brand: 'Philips', diagonal: '27' } } : fixtureProduct
     await page.addInitScript(product => {
-      localStorage.setItem('compzona:favorites', JSON.stringify([product]))
-      localStorage.setItem('compzona:compare', JSON.stringify([product]))
+      localStorage.setItem('hardora:favorites', JSON.stringify([product]))
+      localStorage.setItem('hardora:compare', JSON.stringify([product]))
     }, product)
     await frontendFixture(page, { products: route === '/' ? [product, ...[43, 44, 45].map(id => ({ ...product, id, title: 'HARDORA Studio ' + id }))] : [product] })
     await page.goto(route)

@@ -15,9 +15,9 @@ for (const scenario of cases) {
       mainImage: '/assets/placeholder.png', ...scenario.fields,
     }
     await page.addInitScript(snapshot => {
-      localStorage.setItem('compzona:favorites', JSON.stringify([snapshot]))
+      localStorage.setItem('hardora:favorites', JSON.stringify([snapshot]))
       // A cleared server sale must replace a stale comparison snapshot.
-      localStorage.setItem('compzona:compare', JSON.stringify([{ ...snapshot, salePrice: 70 }]))
+      localStorage.setItem('hardora:compare', JSON.stringify([{ ...snapshot, salePrice: 70 }]))
     }, product)
     await page.route('**/*', async route => {
       const url = new URL(route.request().url())

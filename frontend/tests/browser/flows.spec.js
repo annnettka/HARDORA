@@ -154,8 +154,8 @@ test('admin rejects a failed login and keeps an accepted token in tab storage', 
   await expect(page.getByText(product.title, { exact: true })).toBeVisible()
 
   const storage = await page.evaluate(() => ({
-    persisted: localStorage.getItem('compzona_admin_token'),
-    tab: sessionStorage.getItem('compzona_admin_token'),
+    persisted: localStorage.getItem('hardora_admin_token'),
+    tab: sessionStorage.getItem('hardora_admin_token'),
   }))
   expect(storage).toEqual({ persisted: null, tab: 'synthetic-browser-token' })
 })

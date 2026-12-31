@@ -14,7 +14,7 @@ def git(*args, payload=None):
 
 
 def manifest():
-    version = ET.fromstring(git('show', 'HEAD:backend/CompZona.Api/CompZona.Api.csproj')).findtext('./PropertyGroup/Version')
+    version = ET.fromstring(git('show', 'HEAD:backend/Hardora.Api/Hardora.Api.csproj')).findtext('./PropertyGroup/Version')
     if version != '1.0.0':
         raise ValueError('API release version must be reviewed as 1.0.0.')
     for folder in ['frontend', 'frontend/admin']:

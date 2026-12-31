@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test'
 import { frontendFixture, fixtureProduct } from './fixtures/frontend.js'
 
 test('saved configurator selections restore supported legacy CPU and motherboard aliases', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('compzona_cfg_v3', JSON.stringify({ cpu: 42, mobo: 43 })))
+  await page.addInitScript(() => localStorage.setItem('hardora_cfg_v3', JSON.stringify({ cpu: 42, mobo: 43 })))
   const products = [
     { ...fixtureProduct, id: 42, title: 'Legacy CPU fixture', productType: 'part', partKind: 'cpu', cpu: { socket: 'AM5' } },
     { ...fixtureProduct, id: 43, title: 'Legacy board fixture', productType: 'part', partKind: 'motherboard', motherboard: { socket: 'AM5' } },
@@ -40,7 +40,7 @@ test('configurator requests only an opened category and cancels a closed picker'
 
 test('a delayed saved build cannot undo a reset made while restoration was loading', async ({ page }) => {
   let finish
-  await page.addInitScript(() => localStorage.setItem('compzona_cfg_v3', JSON.stringify({ cpu: 42 })))
+  await page.addInitScript(() => localStorage.setItem('hardora_cfg_v3', JSON.stringify({ cpu: 42 })))
   await frontendFixture(page, {
     handler: async (route, path) => {
       if (path !== '/api/products/42') return false
@@ -69,7 +69,7 @@ test('editing a promo code prevents a late quote from restoring a stale discount
   })
   await page.goto('/checkout')
   const input = page.getByPlaceholder('Введіть код')
-  await input.fill('COMPZONA7')
+  await input.fill('HARDORA7')
   await page.getByRole('button', { name: 'ОК', exact: true }).click()
   await expect.poll(() => !!finish).toBe(true)
   await input.fill('NEW')
@@ -106,9 +106,9 @@ test('confirmed checkout arriving after navigation is recovered without another 
   await page.getByRole('link', { name: '← Назад до покупок', exact: true }).click()
   finish()
   await expect(page).toHaveURL(/\/$/)
-  await expect.poll(() => page.evaluate(() => sessionStorage.getItem('compzona_checkout_idem_key:confirmed'))).toBeTruthy()
+  await expect.poll(() => page.evaluate(() => sessionStorage.getItem('hardora_checkout_idem_key:confirmed'))).toBeTruthy()
   await page.getByRole('link', { name: 'Кошик', exact: true }).first().click()
   await expect(page.getByRole('heading', { name: 'Дякуємо за ваше замовлення' })).toBeVisible()
   expect(posts).toBe(1)
-  await expect.poll(() => page.evaluate(() => sessionStorage.getItem('compzona_checkout_idem_key:confirmed'))).toBeNull()
+  await expect.poll(() => page.evaluate(() => sessionStorage.getItem('hardora_checkout_idem_key:confirmed'))).toBeNull()
 })

@@ -100,7 +100,7 @@ test('comparison limit applies before adding another product', () => {
 
 test('configurator restores saved IDs and removes an incompatible board after a CPU switch', async () => {
   globalThis.localStorage = storage()
-  localStorage.setItem('compzona_cfg_v3', JSON.stringify({ cpu: 1, mobo: 2 }))
+  localStorage.setItem('hardora_cfg_v3', JSON.stringify({ cpu: 1, mobo: 2 }))
   const scope = effectScope()
   let notices = 0
   const build = scope.run(() => useBuildSelection([{ key: 'cpu' }, { key: 'mobo' }], () => notices++))

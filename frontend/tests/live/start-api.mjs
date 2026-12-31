@@ -5,11 +5,11 @@ import { apiOrigin, username, fixtureConnection } from './fixture.mjs'
 import { provisionDemo } from '../../../scripts/provision-demo.mjs'
 
 const connection = fixtureConnection()
-const password = process.env.COMPZONA_LIVE_ADMIN_PASSWORD
+const password = process.env.HARDORA_LIVE_ADMIN_PASSWORD
 if (!password) throw new Error('Start through npm run test:live.')
 
-const project = fileURLToPath(new URL('../../../backend/CompZona.Api/', import.meta.url))
-const assembly = process.env.COMPZONA_LIVE_API_DLL || fileURLToPath(new URL('bin/Debug/net10.0/CompZona.Api.dll', new URL('../../../backend/CompZona.Api/', import.meta.url)))
+const project = fileURLToPath(new URL('../../../backend/Hardora.Api/', import.meta.url))
+const assembly = process.env.HARDORA_LIVE_API_DLL || fileURLToPath(new URL('bin/Debug/net10.0/Hardora.Api.dll', new URL('../../../backend/Hardora.Api/', import.meta.url)))
 const processEnv = {
   ...process.env,
   ASPNETCORE_ENVIRONMENT: 'Production',

@@ -23,7 +23,7 @@ for (const asset of approved) {
     findings.push(asset.path + ' [active or externally loaded SVG content]')
   }
 }
-const files = ['frontend/src', 'frontend/admin', 'frontend/shared', 'frontend/public/css', 'backend/CompZona.Api/Data']
+const files = ['frontend/src', 'frontend/admin', 'frontend/shared', 'frontend/public/css', 'backend/Hardora.Api/Data']
   .flatMap(name => walk(join(root, name))).concat(join(root, 'frontend/index.html'))
 for (const file of files) {
   if (!['.js', '.ts', '.vue', '.html', '.css', '.cs'].includes(extname(file))) continue
