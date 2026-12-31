@@ -49,7 +49,7 @@ jobs:
       - run: dotnet ef migrations script --idempotent --project backend/Hardora.Api --output migration-review.sql
       - run: dotnet list Hardora.sln package --vulnerable --include-transitive --format json > nuget-audit.json
       - run: node scripts/check-nuget-audit.mjs nuget-audit.json
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: backend-test-results
@@ -125,7 +125,7 @@ jobs:
       - run: python3 scripts/test-release-hygiene.py
       - name: Verify version and record exact current source manifest
         run: python3 scripts/release-source-manifest.py --output "$RUNNER_TEMP/hardora-source-manifest.json"
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: source-manifest-${{ github.sha }}
           path: ${{ runner.temp }}/hardora-source-manifest.json
@@ -146,7 +146,7 @@ jobs:
       - run: npm --prefix frontend ci
       - name: Offline Semgrep CE and positive/negative rule regressions
         run: bash scripts/run-sast.sh
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: local-sast-results
@@ -186,7 +186,7 @@ jobs:
           tar -czf hardora.tgz -C release .
         env:
           REVISION: ${{ github.sha }}
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: hardora-${{ github.sha }}
           path: hardora.tgz
