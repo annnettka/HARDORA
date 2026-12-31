@@ -30,13 +30,31 @@ Local results are recorded separately from hosted results. Initial/final logs an
 - Live API/browser/PostgreSQL: nine passed, zero failed/skipped on disposable infrastructure; final rerun passed.
 - Cross-version upgrade: the captured base API created a synthetic database/account/product/chat; the renamed API reported no pending migrations and a repeated migration left the full schema/data dump unchanged. The existing password hash, issued JWT/revocable session, guest cookie and product were accepted. Explicit issuer/audience settings were retained. Both disposable clusters were stopped.
 - Dependency graphs: lockfile comparison proves only the root package names changed. Deterministic installs and official npm audits run for both applications; no dependency update is bundled into the rebrand.
-- Visual preservation: no Vue templates, CSS, public images, fonts or screenshot expectations are changed. All 146 checked public/visual/release-record paths match their base hashes. Canonical Linux comparisons must pass on the pinned hosted runner; local Docker is unavailable, so no local canonical comparison pass is claimed.
+- Visual preservation: no Vue templates, CSS, public images, fonts or screenshot expectations are changed. All 146 checked public/visual/release-record paths match their base hashes. Pinned hosted canonical comparisons pass: 50 tests (44 image comparisons and six controls), zero failures/skips. Downloaded evidence verifies all 44 approved image hashes/readiness records, zero missing glyphs, failed assets or pixel-failure images. Local Docker is unavailable, so no local canonical comparison or local Semgrep container pass is claimed.
 - Security: source/history Gitleaks, structured historical-configuration review and accessible ignored-tree scan found no confirmed real credentials. Detailed scope and owner actions are in [the redacted security report](../security/TECHNICAL_REBRAND_HYGIENE.md).
 
-Hosted PR checks, canonical comparisons and manual verification/package workflow results are pending. No completion is claimed until observed completed checks pass. The PR must stay open for owner review.
+### Observed hosted verification
+
+Implementation commit: `bae79c4ca3d437abbdd7f4e9a68628a0b2e7484f`.
+
+| Gate | Observed result |
+|---|---|
+| [PR verification](https://github.com/annnettka/HARDORA/actions/runs/53014588597) | Completed **success**: backend, frontend, security, SAST, canonical visuals. |
+| [Manual verification and package](https://github.com/annnettka/HARDORA/actions/runs/53014589145) | Completed **success**, including the required-dependency-gated package job. |
+| Backend | **78 passed / 0 failed / 0 skipped**, from hosted TRX and complete job log; Debug/Release and Roslyn security builds, formatting, EF checks and NuGet audit pass. |
+| Frontend | **86 unit + 96 browser fixture + 9 live tests passed**, zero failed/skipped; lint, Vue type checks, formatting, deterministic installs and both npm audits pass. |
+| Visual | **50 passed / 0 failed / 0 skipped** in the approved pinned Linux/Chromium environment. No expectation update. |
+| Semgrep CE | Seven reviewed rules, 153 application source files expanded to 207 scan targets; **0 application findings / 0 parser errors**. All 13 expected positive-control findings validated. Network/metrics disabled. This is focused rule coverage, not full vulnerability coverage. |
+| Packaging | Both production SPAs and `Hardora.Api` publish successfully. Downloaded archive has 105 regular files, 104 verified content checksums, no private/debug/source-map paths or populated runtime secrets. All 591 source-manifest entries match the exact committed Git blobs; GitHub artifact digests match. Extracted package Gitleaks and release hygiene pass. No deployment. |
+| Source/history | Current source, bundles and archive: no leaks. Local all-ref history: 51 reachable commits, no leaks. Structured configuration history and redacted contact review of 704 text versions found no unexplained credential/contact values. |
+| Windows local startup | Fresh Git archive, both `npm ci` installs and `node scripts/dev.mjs --smoke` pass with isolated demo PostgreSQL. Initial attempt safely refused an occupied test port; retry after fixture teardown passed. No unrelated process was stopped. |
+
+The Windows historical visual job is **conditionally skipped**, because the owner selected Linux as canonical. The PR package job is **conditionally skipped** by policy; the manual package job above actually ran and passed. These are workflow conditions, not passed tests. Private native CodeQL remains unavailable (API 403, Free account/code scanning not enabled); it is not reported as passed.
+
+A report-only follow-up commit records this completed evidence; its GitHub checks must also finish before the final task handoff. The PR stays open for owner review.
 
 ## Boundaries and remaining release actions
 
-The [exact residual inventory](LEGACY_REFERENCE_INVENTORY.json) contains compatibility identities, regression inputs, immutable publication provenance and historical documentation only. No active build/project/deployment/UI brand reference is left unexplained.
+The case-insensitive scan found 305 reviewed occurrences across 19 files and zero legacy file/directory names, including an additional filename walk through ignored generated/vendor directories. The [exact residual inventory](LEGACY_REFERENCE_INVENTORY.json) contains compatibility identities, regression inputs, immutable publication provenance and historical documentation only. No active build/project/deployment/UI brand reference is left unexplained.
 
 The existing `v1.0.0` draft and release-note/checklist files remain unchanged. The rebrand does not approve media licensing, revoke historically exposed operational credentials, enable paid private CodeQL, configure protected environments or certify a production deployment. Those existing owner release blockers remain. Current clean scans are not evidence of revocation in the excluded private predecessor.
